@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Request_Head" targetNamespace="http://tempuri.org/Request_Head.xsd" xmlns:mstns="http://tempuri.org/Request_Head.xsd" xmlns="http://tempuri.org/Request_Head.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="UserAccessManagement_UATConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="UserAccessManagement_UATConnectionString (MySettings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.My.MySettings.GlobalReference.Default.UserAccessManagement_UATConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Request_Head" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Request_Head" msprop:Generator_UserDSName="Request_Head">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dt_Request_Head" msprop:Generator_TableClassName="dt_Request_HeadDataTable" msprop:Generator_TableVarName="tabledt_Request_Head" msprop:Generator_RowChangedName="dt_Request_HeadRowChanged" msprop:Generator_TablePropName="dt_Request_Head" msprop:Generator_RowDeletingName="dt_Request_HeadRowDeleting" msprop:Generator_RowChangingName="dt_Request_HeadRowChanging" msprop:Generator_RowEvHandlerName="dt_Request_HeadRowChangeEventHandler" msprop:Generator_RowDeletedName="dt_Request_HeadRowDeleted" msprop:Generator_RowClassName="dt_Request_HeadRow" msprop:Generator_UserTableName="dt_Request_Head" msprop:Generator_RowEvArgName="dt_Request_HeadRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="System_Code" msprop:Generator_ColumnVarNameInTable="columnSystem_Code" msprop:Generator_ColumnPropNameInRow="System_Code" msprop:Generator_ColumnPropNameInTable="System_CodeColumn" msprop:Generator_UserColumnName="System_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="System_Description" msprop:Generator_ColumnVarNameInTable="columnSystem_Description" msprop:Generator_ColumnPropNameInRow="System_Description" msprop:Generator_ColumnPropNameInTable="System_DescriptionColumn" msprop:Generator_UserColumnName="System_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="80" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="System_CompanyName" msprop:Generator_ColumnVarNameInTable="columnSystem_CompanyName" msprop:Generator_ColumnPropNameInRow="System_CompanyName" msprop:Generator_ColumnPropNameInTable="System_CompanyNameColumn" msprop:Generator_UserColumnName="System_CompanyName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="80" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="System_Owner" msprop:Generator_ColumnVarNameInTable="columnSystem_Owner" msprop:Generator_ColumnPropNameInRow="System_Owner" msprop:Generator_ColumnPropNameInTable="System_OwnerColumn" msprop:Generator_UserColumnName="System_Owner" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Creation_Date" msprop:Generator_ColumnVarNameInTable="columnCreation_Date" msprop:Generator_ColumnPropNameInRow="Creation_Date" msprop:Generator_ColumnPropNameInTable="Creation_DateColumn" msprop:Generator_UserColumnName="Creation_Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Created_By" msprop:Generator_ColumnVarNameInTable="columnCreated_By" msprop:Generator_ColumnPropNameInRow="Created_By" msprop:Generator_ColumnPropNameInTable="Created_ByColumn" msprop:Generator_UserColumnName="Created_By" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Created_By_Name" msprop:Generator_ColumnVarNameInTable="columnCreated_By_Name" msprop:Generator_ColumnPropNameInRow="Created_By_Name" msprop:Generator_ColumnPropNameInTable="Created_By_NameColumn" msprop:Generator_UserColumnName="Created_By_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Request_ID" msprop:Generator_ColumnVarNameInTable="columnRequest_ID" msprop:Generator_ColumnPropNameInRow="Request_ID" msprop:Generator_ColumnPropNameInTable="Request_IDColumn" msprop:Generator_UserColumnName="Request_ID">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Request_Type" msprop:Generator_ColumnVarNameInTable="columnRequest_Type" msprop:Generator_ColumnPropNameInRow="Request_Type" msprop:Generator_ColumnPropNameInTable="Request_TypeColumn" msprop:Generator_UserColumnName="Request_Type" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Request_Type_Desc" msprop:Generator_ColumnVarNameInTable="columnRequest_Type_Desc" msprop:Generator_ColumnPropNameInRow="Request_Type_Desc" msprop:Generator_ColumnPropNameInTable="Request_Type_DescColumn" msprop:Generator_UserColumnName="Request_Type_Desc" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Effective_Date" msprop:Generator_ColumnVarNameInTable="columnEffective_Date" msprop:Generator_ColumnPropNameInRow="Effective_Date" msprop:Generator_ColumnPropNameInTable="Effective_DateColumn" msprop:Generator_UserColumnName="Effective_Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Emp_Name" msprop:Generator_ColumnVarNameInTable="columnEmp_Name" msprop:Generator_ColumnPropNameInRow="Emp_Name" msprop:Generator_ColumnPropNameInTable="Emp_NameColumn" msprop:Generator_UserColumnName="Emp_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Emp_ID" msprop:Generator_ColumnVarNameInTable="columnEmp_ID" msprop:Generator_ColumnPropNameInRow="Emp_ID" msprop:Generator_ColumnPropNameInTable="Emp_IDColumn" msprop:Generator_UserColumnName="Emp_ID" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Joined_Date" msprop:Generator_ColumnVarNameInTable="columnJoined_Date" msprop:Generator_ColumnPropNameInRow="Joined_Date" msprop:Generator_ColumnPropNameInTable="Joined_DateColumn" msprop:Generator_UserColumnName="Joined_Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Dept_Code" msprop:Generator_ColumnVarNameInTable="columnDept_Code" msprop:Generator_ColumnPropNameInRow="Dept_Code" msprop:Generator_ColumnPropNameInTable="Dept_CodeColumn" msprop:Generator_UserColumnName="Dept_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Dept_Description" msprop:Generator_ColumnVarNameInTable="columnDept_Description" msprop:Generator_ColumnPropNameInRow="Dept_Description" msprop:Generator_ColumnPropNameInTable="Dept_DescriptionColumn" msprop:Generator_UserColumnName="Dept_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrgStruct_Code" msprop:Generator_ColumnVarNameInTable="columnOrgStruct_Code" msprop:Generator_ColumnPropNameInRow="OrgStruct_Code" msprop:Generator_ColumnPropNameInTable="OrgStruct_CodeColumn" msprop:Generator_UserColumnName="OrgStruct_Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrgStruct_Description" msprop:Generator_ColumnVarNameInTable="columnOrgStruct_Description" msprop:Generator_ColumnPropNameInRow="OrgStruct_Description" msprop:Generator_ColumnPropNameInTable="OrgStruct_DescriptionColumn" msprop:Generator_UserColumnName="OrgStruct_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Email" msprop:Generator_ColumnVarNameInTable="columnEmail" msprop:Generator_ColumnPropNameInRow="Email" msprop:Generator_ColumnPropNameInTable="EmailColumn" msprop:Generator_UserColumnName="Email" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HOD_ID" msprop:Generator_ColumnVarNameInTable="columnHOD_ID" msprop:Generator_ColumnPropNameInRow="HOD_ID" msprop:Generator_ColumnPropNameInTable="HOD_IDColumn" msprop:Generator_UserColumnName="HOD_ID" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="HOD_Name" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnHOD_Name" msprop:Generator_ColumnPropNameInRow="HOD_Name" msprop:Generator_ColumnPropNameInTable="HOD_NameColumn" msprop:Generator_UserColumnName="HOD_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Approver1_By" msprop:Generator_ColumnVarNameInTable="columnApprover1_By" msprop:Generator_ColumnPropNameInRow="Approver1_By" msprop:Generator_ColumnPropNameInTable="Approver1_ByColumn" msprop:Generator_UserColumnName="Approver1_By" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Approver1_By_Name" msprop:Generator_ColumnVarNameInTable="columnApprover1_By_Name" msprop:Generator_ColumnPropNameInRow="Approver1_By_Name" msprop:Generator_ColumnPropNameInTable="Approver1_By_NameColumn" msprop:Generator_UserColumnName="Approver1_By_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_UserColumnName="Remarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Request_By" msprop:Generator_ColumnVarNameInTable="columnRequest_By" msprop:Generator_ColumnPropNameInRow="Request_By" msprop:Generator_ColumnPropNameInTable="Request_ByColumn" msprop:Generator_UserColumnName="Request_By" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="User_Name" msprop:Generator_ColumnVarNameInTable="columnUser_Name" msprop:Generator_ColumnPropNameInRow="User_Name" msprop:Generator_ColumnPropNameInTable="User_NameColumn" msprop:Generator_UserColumnName="User_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Request_By_Name" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnRequest_By_Name" msprop:Generator_ColumnPropNameInRow="Request_By_Name" msprop:Generator_ColumnPropNameInTable="Request_By_NameColumn" msprop:Generator_UserColumnName="Request_By_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="AccessValue" msprop:Generator_TableClassName="AccessValueDataTable" msprop:Generator_TableVarName="tableAccessValue" msprop:Generator_TablePropName="AccessValue" msprop:Generator_RowDeletingName="AccessValueRowDeleting" msprop:Generator_RowChangingName="AccessValueRowChanging" msprop:Generator_RowEvHandlerName="AccessValueRowChangeEventHandler" msprop:Generator_RowDeletedName="AccessValueRowDeleted" msprop:Generator_UserTableName="AccessValue" msprop:Generator_RowChangedName="AccessValueRowChanged" msprop:Generator_RowEvArgName="AccessValueRowChangeEvent" msprop:Generator_RowClassName="AccessValueRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RoleId" msprop:Generator_ColumnVarNameInTable="columnRoleId" msprop:Generator_ColumnPropNameInRow="RoleId" msprop:Generator_ColumnPropNameInTable="RoleIdColumn" msprop:Generator_UserColumnName="RoleId" type="xs:string" minOccurs="0" />
+              <xs:element name="RoleName" msprop:Generator_ColumnVarNameInTable="columnRoleName" msprop:Generator_ColumnPropNameInRow="RoleName" msprop:Generator_ColumnPropNameInTable="RoleNameColumn" msprop:Generator_UserColumnName="RoleName" type="xs:string" minOccurs="0" />
+              <xs:element name="RoleCode" msprop:Generator_ColumnVarNameInTable="columnRoleCode" msprop:Generator_ColumnPropNameInRow="RoleCode" msprop:Generator_ColumnPropNameInTable="RoleCodeColumn" msprop:Generator_UserColumnName="RoleCode" type="xs:string" minOccurs="0" />
+              <xs:element name="AccessValue_Id" msprop:Generator_ColumnVarNameInTable="columnAccessValue_Id" msprop:Generator_ColumnPropNameInRow="AccessValue_Id" msprop:Generator_ColumnPropNameInTable="AccessValue_IdColumn" msprop:Generator_UserColumnName="AccessValue_Id" type="xs:int" minOccurs="0" />
+              <xs:element name="rootNode_Id" msprop:Generator_ColumnVarNameInTable="columnrootNode_Id" msprop:Generator_ColumnPropNameInRow="rootNode_Id" msprop:Generator_ColumnPropNameInTable="rootNode_IdColumn" msprop:Generator_UserColumnName="rootNode_Id" type="xs:int" minOccurs="0" />
+              <xs:element name="Selected" msprop:Generator_ColumnVarNameInTable="columnSelected" msprop:Generator_ColumnPropNameInRow="Selected" msprop:Generator_ColumnPropNameInTable="SelectedColumn" msprop:Generator_UserColumnName="Selected" type="xs:boolean" default="false" minOccurs="0" />
+              <xs:element name="Existing" msprop:Generator_ColumnVarNameInTable="columnExisting" msprop:Generator_ColumnPropNameInRow="Existing" msprop:Generator_ColumnPropNameInTable="ExistingColumn" msprop:Generator_UserColumnName="Existing" type="xs:boolean" default="false" minOccurs="0" />
+              <xs:element name="RoleDesc" msprop:Generator_ColumnVarNameInTable="columnRoleDesc" msprop:Generator_ColumnPropNameInRow="RoleDesc" msprop:Generator_ColumnPropNameInTable="RoleDescColumn" msprop:Generator_UserColumnName="RoleDesc" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="BuDept" msprop:Generator_TableClassName="BuDeptDataTable" msprop:Generator_TableVarName="tableBuDept" msprop:Generator_TablePropName="BuDept" msprop:Generator_RowDeletingName="BuDeptRowDeleting" msprop:Generator_RowChangingName="BuDeptRowChanging" msprop:Generator_RowEvHandlerName="BuDeptRowChangeEventHandler" msprop:Generator_RowDeletedName="BuDeptRowDeleted" msprop:Generator_UserTableName="BuDept" msprop:Generator_RowChangedName="BuDeptRowChanged" msprop:Generator_RowEvArgName="BuDeptRowChangeEvent" msprop:Generator_RowClassName="BuDeptRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Bu" msprop:Generator_ColumnVarNameInTable="columnBu" msprop:Generator_ColumnPropNameInRow="Bu" msprop:Generator_ColumnPropNameInTable="BuColumn" msprop:Generator_UserColumnName="Bu" type="xs:string" minOccurs="0" />
+              <xs:element name="BuDept_Id" msprop:Generator_ColumnVarNameInTable="columnBuDept_Id" msprop:Generator_ColumnPropNameInRow="BuDept_Id" msprop:Generator_ColumnPropNameInTable="BuDept_IdColumn" msprop:Generator_UserColumnName="BuDept_Id" type="xs:int" minOccurs="0" />
+              <xs:element name="AccessValue_Id" msprop:Generator_ColumnVarNameInTable="columnAccessValue_Id" msprop:Generator_ColumnPropNameInRow="AccessValue_Id" msprop:Generator_ColumnPropNameInTable="AccessValue_IdColumn" msprop:Generator_UserColumnName="AccessValue_Id" type="xs:int" minOccurs="0" />
+              <xs:element name="Bu_Desc" msprop:Generator_ColumnVarNameInTable="columnBu_Desc" msprop:Generator_ColumnPropNameInRow="Bu_Desc" msprop:Generator_ColumnPropNameInTable="Bu_DescColumn" msprop:Generator_UserColumnName="Bu_Desc" type="xs:string" minOccurs="0" />
+              <xs:element name="RoleId" msprop:Generator_ColumnVarNameInTable="columnRoleId" msprop:Generator_ColumnPropNameInRow="RoleId" msprop:Generator_ColumnPropNameInTable="RoleIdColumn" msprop:Generator_UserColumnName="RoleId" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Dept" msprop:Generator_TableClassName="DeptDataTable" msprop:Generator_TableVarName="tableDept" msprop:Generator_TablePropName="Dept" msprop:Generator_RowDeletingName="DeptRowDeleting" msprop:Generator_RowChangingName="DeptRowChanging" msprop:Generator_RowEvHandlerName="DeptRowChangeEventHandler" msprop:Generator_RowDeletedName="DeptRowDeleted" msprop:Generator_UserTableName="Dept" msprop:Generator_RowChangedName="DeptRowChanged" msprop:Generator_RowEvArgName="DeptRowChangeEvent" msprop:Generator_RowClassName="DeptRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Dept_Text" msprop:Generator_ColumnVarNameInTable="columnDept_Text" msprop:Generator_ColumnPropNameInRow="Dept_Text" msprop:Generator_ColumnPropNameInTable="Dept_TextColumn" msprop:Generator_UserColumnName="Dept_Text" type="xs:string" minOccurs="0" />
+              <xs:element name="BuDept_Id" msprop:Generator_ColumnVarNameInTable="columnBuDept_Id" msprop:Generator_ColumnPropNameInRow="BuDept_Id" msprop:Generator_ColumnPropNameInTable="BuDept_IdColumn" msprop:Generator_UserColumnName="BuDept_Id" type="xs:int" minOccurs="0" />
+              <xs:element name="Bu" msprop:Generator_ColumnVarNameInTable="columnBu" msprop:Generator_ColumnPropNameInRow="Bu" msprop:Generator_ColumnPropNameInTable="BuColumn" msprop:Generator_UserColumnName="Bu" type="xs:string" minOccurs="0" />
+              <xs:element name="Bu_Desc" msprop:Generator_ColumnVarNameInTable="columnBu_Desc" msprop:Generator_ColumnPropNameInRow="Bu_Desc" msprop:Generator_ColumnPropNameInTable="Bu_DescColumn" msprop:Generator_UserColumnName="Bu_Desc" type="xs:string" minOccurs="0" />
+              <xs:element name="Selected" msprop:Generator_ColumnVarNameInTable="columnSelected" msprop:Generator_ColumnPropNameInRow="Selected" msprop:Generator_ColumnPropNameInTable="SelectedColumn" msprop:Generator_UserColumnName="Selected" type="xs:boolean" default="false" minOccurs="0" />
+              <xs:element name="Existing" msprop:Generator_ColumnVarNameInTable="columnExisting" msprop:Generator_ColumnPropNameInRow="Existing" msprop:Generator_ColumnPropNameInTable="ExistingColumn" msprop:Generator_UserColumnName="Existing" type="xs:boolean" default="false" minOccurs="0" />
+              <xs:element name="Dept_Desc" msprop:Generator_ColumnVarNameInTable="columnDept_Desc" msprop:Generator_ColumnPropNameInRow="Dept_Desc" msprop:Generator_ColumnPropNameInTable="Dept_DescColumn" msprop:Generator_UserColumnName="Dept_Desc" type="xs:string" minOccurs="0" />
+              <xs:element name="RoleId" msprop:Generator_ColumnVarNameInTable="columnRoleId" msprop:Generator_ColumnPropNameInRow="RoleId" msprop:Generator_ColumnPropNameInTable="RoleIdColumn" msprop:Generator_UserColumnName="RoleId" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="AuthorisationCodeIndividualRoles" msprop:Generator_TableClassName="AuthorisationCodeIndividualRolesDataTable" msprop:Generator_TableVarName="tableAuthorisationCodeIndividualRoles" msprop:Generator_TablePropName="AuthorisationCodeIndividualRoles" msprop:Generator_RowDeletingName="AuthorisationCodeIndividualRolesRowDeleting" msprop:Generator_RowChangingName="AuthorisationCodeIndividualRolesRowChanging" msprop:Generator_RowEvHandlerName="AuthorisationCodeIndividualRolesRowChangeEventHandler" msprop:Generator_RowDeletedName="AuthorisationCodeIndividualRolesRowDeleted" msprop:Generator_UserTableName="AuthorisationCodeIndividualRoles" msprop:Generator_RowChangedName="AuthorisationCodeIndividualRolesRowChanged" msprop:Generator_RowEvArgName="AuthorisationCodeIndividualRolesRowChangeEvent" msprop:Generator_RowClassName="AuthorisationCodeIndividualRolesRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AuthorisationCodeIndividualRoles_Text" msprop:Generator_ColumnVarNameInTable="columnAuthorisationCodeIndividualRoles_Text" msprop:Generator_ColumnPropNameInRow="AuthorisationCodeIndividualRoles_Text" msprop:Generator_ColumnPropNameInTable="AuthorisationCodeIndividualRoles_TextColumn" msprop:Generator_UserColumnName="AuthorisationCodeIndividualRoles_Text" type="xs:string" minOccurs="0" />
+              <xs:element name="AccessValue_Id" msprop:Generator_ColumnVarNameInTable="columnAccessValue_Id" msprop:Generator_ColumnPropNameInRow="AccessValue_Id" msprop:Generator_ColumnPropNameInTable="AccessValue_IdColumn" msprop:Generator_UserColumnName="AccessValue_Id" type="xs:int" minOccurs="0" />
+              <xs:element name="Selected" msprop:Generator_ColumnVarNameInTable="columnSelected" msprop:Generator_ColumnPropNameInRow="Selected" msprop:Generator_ColumnPropNameInTable="SelectedColumn" msprop:Generator_UserColumnName="Selected" type="xs:boolean" default="false" minOccurs="0" />
+              <xs:element name="Existing" msprop:Generator_ColumnVarNameInTable="columnExisting" msprop:Generator_ColumnPropNameInRow="Existing" msprop:Generator_ColumnPropNameInTable="ExistingColumn" msprop:Generator_UserColumnName="Existing" type="xs:boolean" default="false" minOccurs="0" />
+              <xs:element name="AuthorisationCodeIndividualRoles_Name" msprop:Generator_ColumnVarNameInTable="columnAuthorisationCodeIndividualRoles_Name" msprop:Generator_ColumnPropNameInRow="AuthorisationCodeIndividualRoles_Name" msprop:Generator_ColumnPropNameInTable="AuthorisationCodeIndividualRoles_NameColumn" msprop:Generator_UserColumnName="AuthorisationCodeIndividualRoles_Name" type="xs:string" minOccurs="0" />
+              <xs:element name="RoleId" msprop:Generator_ColumnVarNameInTable="columnRoleId" msprop:Generator_ColumnPropNameInRow="RoleId" msprop:Generator_ColumnPropNameInTable="RoleIdColumn" msprop:Generator_UserColumnName="RoleId" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="AuthoriserCodeIndividualRoles" msprop:Generator_TableClassName="AuthoriserCodeIndividualRolesDataTable" msprop:Generator_TableVarName="tableAuthoriserCodeIndividualRoles" msprop:Generator_TablePropName="AuthoriserCodeIndividualRoles" msprop:Generator_RowDeletingName="AuthoriserCodeIndividualRolesRowDeleting" msprop:Generator_RowChangingName="AuthoriserCodeIndividualRolesRowChanging" msprop:Generator_RowEvHandlerName="AuthoriserCodeIndividualRolesRowChangeEventHandler" msprop:Generator_RowDeletedName="AuthoriserCodeIndividualRolesRowDeleted" msprop:Generator_UserTableName="AuthoriserCodeIndividualRoles" msprop:Generator_RowChangedName="AuthoriserCodeIndividualRolesRowChanged" msprop:Generator_RowEvArgName="AuthoriserCodeIndividualRolesRowChangeEvent" msprop:Generator_RowClassName="AuthoriserCodeIndividualRolesRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AuthoriserCodeIndividualRoles_Text" msprop:Generator_ColumnVarNameInTable="columnAuthoriserCodeIndividualRoles_Text" msprop:Generator_ColumnPropNameInRow="AuthoriserCodeIndividualRoles_Text" msprop:Generator_ColumnPropNameInTable="AuthoriserCodeIndividualRoles_TextColumn" msprop:Generator_UserColumnName="AuthoriserCodeIndividualRoles_Text" type="xs:string" minOccurs="0" />
+              <xs:element name="AccessValue_Id" msprop:Generator_ColumnVarNameInTable="columnAccessValue_Id" msprop:Generator_ColumnPropNameInRow="AccessValue_Id" msprop:Generator_ColumnPropNameInTable="AccessValue_IdColumn" msprop:Generator_UserColumnName="AccessValue_Id" type="xs:int" minOccurs="0" />
+              <xs:element name="Selected" msprop:Generator_ColumnVarNameInTable="columnSelected" msprop:Generator_ColumnPropNameInRow="Selected" msprop:Generator_ColumnPropNameInTable="SelectedColumn" msprop:Generator_UserColumnName="Selected" type="xs:boolean" default="false" minOccurs="0" />
+              <xs:element name="Existing" msprop:Generator_ColumnVarNameInTable="columnExisting" msprop:Generator_ColumnPropNameInRow="Existing" msprop:Generator_ColumnPropNameInTable="ExistingColumn" msprop:Generator_UserColumnName="Existing" type="xs:boolean" default="false" minOccurs="0" />
+              <xs:element name="AuthoriserCodeIndividualRoles_Name" msprop:Generator_ColumnVarNameInTable="columnAuthoriserCodeIndividualRoles_Name" msprop:Generator_ColumnPropNameInRow="AuthoriserCodeIndividualRoles_Name" msprop:Generator_ColumnPropNameInTable="AuthoriserCodeIndividualRoles_NameColumn" msprop:Generator_UserColumnName="AuthoriserCodeIndividualRoles_Name" type="xs:string" minOccurs="0" />
+              <xs:element name="RoleId" msprop:Generator_ColumnVarNameInTable="columnRoleId" msprop:Generator_ColumnPropNameInRow="RoleId" msprop:Generator_ColumnPropNameInTable="RoleIdColumn" msprop:Generator_UserColumnName="RoleId" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="AuthCodeSectionSetupDTO" msprop:Generator_TableClassName="AuthCodeSectionSetupDTODataTable" msprop:Generator_TableVarName="tableAuthCodeSectionSetupDTO" msprop:Generator_TablePropName="AuthCodeSectionSetupDTO" msprop:Generator_RowDeletingName="AuthCodeSectionSetupDTORowDeleting" msprop:Generator_RowChangingName="AuthCodeSectionSetupDTORowChanging" msprop:Generator_RowEvHandlerName="AuthCodeSectionSetupDTORowChangeEventHandler" msprop:Generator_RowDeletedName="AuthCodeSectionSetupDTORowDeleted" msprop:Generator_UserTableName="AuthCodeSectionSetupDTO" msprop:Generator_RowChangedName="AuthCodeSectionSetupDTORowChanged" msprop:Generator_RowEvArgName="AuthCodeSectionSetupDTORowChangeEvent" msprop:Generator_RowClassName="AuthCodeSectionSetupDTORow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RoleCode" msprop:Generator_ColumnVarNameInTable="columnRoleCode" msprop:Generator_ColumnPropNameInRow="RoleCode" msprop:Generator_ColumnPropNameInTable="RoleCodeColumn" msprop:Generator_UserColumnName="RoleCode" type="xs:string" minOccurs="0" />
+              <xs:element name="RoleDesc" msprop:Generator_ColumnVarNameInTable="columnRoleDesc" msprop:Generator_ColumnPropNameInRow="RoleDesc" msprop:Generator_ColumnPropNameInTable="RoleDescColumn" msprop:Generator_UserColumnName="RoleDesc" type="xs:string" minOccurs="0" />
+              <xs:element name="RoleName" msprop:Generator_ColumnVarNameInTable="columnRoleName" msprop:Generator_ColumnPropNameInRow="RoleName" msprop:Generator_ColumnPropNameInTable="RoleNameColumn" msprop:Generator_UserColumnName="RoleName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

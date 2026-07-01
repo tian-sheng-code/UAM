@@ -1,0 +1,868 @@
+﻿Imports System.IO
+Imports System.Data
+Imports System.Collections.Generic
+
+Partial Class UserGroupAccessControlEntry
+
+  Inherits BasePage
+
+#Region "Page Standard"
+
+  Protected Sub Page_Load(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Load
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. Called when the page is being loaded.                                         ---
+    '-----------------------------------------------------------------------------------------
+
+    Call CheckSecurity()
+    Call CheckParameter()
+    Call SetHandler()
+
+  End Sub
+
+  Private Sub CheckSecurity()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section ensures security is taken care.                                   ---
+    '---  2. Object authorization will be handled by SetAuthorization sub.                 ---
+    '-----------------------------------------------------------------------------------------
+
+    Call UserManager.CheckSecurity()
+
+  End Sub
+
+  Private Sub CheckParameter()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section ensures parameters are correctly passed.                          ---
+    '-----------------------------------------------------------------------------------------
+
+    If Not Page.IsPostBack Then
+      If (Request.QueryString("t") IsNot Nothing) Then
+        If Request.QueryString("id") IsNot Nothing And Request.QueryString("t") IsNot Nothing Then
+          If (HttpUtility.UrlEncode(Request.QueryString("id")) = Request.QueryString("id") And HttpUtility.UrlEncode(Request.QueryString("t")) = Request.QueryString("t")) Then
+            frmMaster.DefaultMode = FormViewMode.Edit
+            frmMaster.DataBind()
+          Else
+            GeneralManager.RedirectToErrorPage()
+          End If
+        Else
+          frmMaster.DefaultMode = FormViewMode.Insert
+        End If
+      Else
+        GeneralManager.RedirectToErrorPage()
+      End If
+      If (frmMaster.DefaultMode = FormViewMode.Edit) And (frmMaster.DataItemCount = 0) Then
+        GeneralManager.RedirectToErrorPage()
+      End If
+    End If
+
+  End Sub
+
+  Private Sub SetHandler()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section loads init box.                                                  ---
+    '-----------------------------------------------------------------------------------------
+
+    If (frmMaster.CurrentMode = FormViewMode.Edit) Then
+      AddHandler popShowSessionExpirationPopup.btnOK_Click, AddressOf SessionExpirationOK
+      AddHandler popShowSessionExtensionPopup.btnOK_Click, AddressOf SessionExtensionOK
+    End If
+
+  End Sub
+
+  Protected Sub frmMaster_DataBound() Handles frmMaster.DataBound
+
+    '--- To Set-Up Source Table for the First Time
+    Dim strSourceTable As String = HttpUtility.UrlEncode(Request.QueryString("t"))
+    Dim txtSourceTable As HiddenField = CType(frmMaster.FindControl("txtSourceTable"), HiddenField)
+    txtSourceTable.Value = strSourceTable
+    '--- End of Setting-up Source Table for the First Time
+
+    Call SetUserInterfaceLanguage()
+    Call SetBrowserCompatibility()
+    Call SetObjectProperty(strSourceTable)
+    Call SetAuthorization()
+    Call ExecutePageLoad()
+
+  End Sub
+
+  Private Sub SetUserInterfaceLanguage()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section ensures all texts are properly set in proper language.            ---
+    '-----------------------------------------------------------------------------------------
+
+    If (GeneralManager.GetIsMultiLanguageStatusConfig) Then
+
+      '--- Control Declarations
+      Dim lblPageTitle As Label = CType(frmMaster.FindControl("lblPageTitle"), Label)
+      Dim lblCode As Label = CType(frmMaster.FindControl("lblCode"), Label)
+      Dim lblDescription As Label = CType(frmMaster.FindControl("lblDescription"), Label)
+      Dim lblDescriptionLocal As Label = CType(frmMaster.FindControl("lblDescriptionLocal"), Label)
+      Dim btnSaveMaster As Button = CType(frmMaster.FindControl("btnSaveMaster"), Button)
+      Dim btnSaveNewMaster As Button = CType(frmMaster.FindControl("btnSaveNewMaster"), Button)
+      Dim btnCloseMaster As Button = CType(frmMaster.FindControl("btnCloseMaster"), Button)
+      Dim rfvDescription As RequiredFieldValidator = CType(frmMaster.FindControl("rfvDescription"), RequiredFieldValidator)
+      Dim lblStatus As Label = CType(frmMaster.FindControl("lblStatus"), Label)
+      Dim txtSourceTable As HiddenField = CType(frmMaster.FindControl("txtSourceTable"), HiddenField)
+
+      '--- Set Language
+      lblCode.Text = Resources.Caption.Code
+      lblDescription.Text = Resources.Caption.Description
+      lblDescriptionLocal.Text = Resources.Caption.DescriptionLocal
+      lblStatus.Text = Resources.Caption.Status
+      btnSaveMaster.Text = Resources.Caption.ButtonSave
+      btnSaveNewMaster.Text = Resources.Caption.ButtonSaveNew
+      btnCloseMaster.Text = Resources.Caption.ButtonClose
+      rfvDescription.ErrorMessage = Resources.Message.DescriptionRequired
+      lblPageTitle.Text = Resources.Caption.ResourceManager.GetString(MasterManager.GetMasterObjectProperty(txtSourceTable.Value).Screen_Entry)
+
+      If (frmMaster.CurrentMode = FormViewMode.Edit) Then '--- EDIT
+
+        '--- Control Declarations
+        Dim litDeleteMasterConfirmation As Literal = CType(frmMaster.FindControl("litDeleteMasterConfirmation"), Literal)
+        Dim btnDeleteMaster As Button = CType(frmMaster.FindControl("btnDeleteMaster"), Button)
+        Dim btnAddNewMaster As Button = CType(frmMaster.FindControl("btnAddNewMaster"), Button)
+        Dim btnDeleteMasterOK As Button = CType(frmMaster.FindControl("btnDeleteMasterOK"), Button)
+        Dim btnDeleteMasterCancel As Button = CType(frmMaster.FindControl("btnDeleteMasterCancel"), Button)
+        Dim btnAuditMaster As Button = CType(frmMaster.FindControl("btnAuditMaster"), Button)
+        Dim btnPrintMaster As Button = CType(frmMaster.FindControl("btnPrintMaster"), Button)
+        Dim btnAccessRight As Button = CType(frmMaster.FindControl("btnAccessRight"), Button)
+        Dim rfvSequence As RequiredFieldValidator = CType(frmMaster.FindControl("rfvSequence"), RequiredFieldValidator)
+        Dim rvdSequence As RangeValidator = CType(frmMaster.FindControl("rvdSequence"), RangeValidator)
+        Dim lblSequence As Label = CType(frmMaster.FindControl("lblSequence"), Label)
+        Dim lblDeleteMasterTitle As Label = CType(frmMaster.FindControl("lblDeleteMasterTitle"), Label)
+       
+        '--- Set Language
+        litDeleteMasterConfirmation.Text = Resources.Message.DeleteConfirmation
+        btnDeleteMaster.Text = Resources.Caption.ButtonDelete
+        btnAddNewMaster.Text = Resources.Caption.ButtonAddNew
+        btnDeleteMasterOK.Text = Resources.Caption.ButtonDelete
+        btnDeleteMasterCancel.Text = Resources.Caption.ButtonCancel
+        btnAuditMaster.Text = Resources.Caption.ButtonAudit
+        btnPrintMaster.Text = Resources.Caption.ButtonPrint
+        btnAccessRight.Text = Resources.Caption.ButtonAccessRights
+        lblDeleteMasterTitle.Text = Resources.Caption.Confirmation
+        rfvSequence.ErrorMessage = Resources.Message.SequenceNoRequired
+        rvdSequence.ErrorMessage = Resources.Message.SequenceNoRequired
+        lblSequence.Text = Resources.Caption.SequenceNo
+      
+      Else '--- NEW
+
+        '--- Control Declarations
+        Dim rfvCode As RequiredFieldValidator = CType(frmMaster.FindControl("rfvCode"), RequiredFieldValidator)
+        Dim revCode As RegularExpressionValidator = CType(frmMaster.FindControl("revCode"), RegularExpressionValidator)
+
+        '--- Set Language
+        rfvCode.ErrorMessage = Resources.Message.CodeRequired
+        revCode.ErrorMessage = Resources.Message.RegularExpressionValidatorURL
+
+      End If
+
+    End If
+
+  End Sub
+
+  Private Sub SetBrowserCompatibility()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section ensures all objects are properly set nicely on browsers.          ---
+    '-----------------------------------------------------------------------------------------
+
+    If (GeneralManager.CheckBrowser(Request.Browser) = "IE") Then
+      '--- Put special treatment for IE here
+    Else
+      '--- Put special treatment for Non-IE here
+    End If
+
+  End Sub
+
+  Private Sub SetAuthorization()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section ensures enablement of objects are set properly.                   ---
+    '---  2. Please note that the rest of the Check Restriction are controlled in          ---
+    '---     Sub btnLockModeMaster_Click                                                   ---
+    '-----------------------------------------------------------------------------------------
+
+    If (frmMaster.CurrentMode = FormViewMode.Edit) Then '--- EDIT
+
+      Call CheckRestriction_EditMode_Screen()
+      Call SetEnableLockUnlockButton(False) '--- this sub must be executed before CheckRestriction
+      Call CheckRestriction_EditMode_LockModeMasterButton()
+      Call CheckRestriction_EditMode_AddNewMasterButton()
+      Call CheckRestriction_EditMode_AuditMasterButton()
+      Call CheckRestriction_EditMode_PrintMasterButton()
+      Call CheckRestriction_EditMode_DeleteMasterButton()
+      Call CheckRestriction_EditMode_SaveMasterButton()
+      Call CheckRestriction_EditMode_SaveNewMasterButton()
+
+    Else '--- NEW
+
+      Call CheckRestriction_InsertMode_Screen()
+      Call CheckRestriction_EditMode_SaveMasterButton()
+      Call CheckRestriction_EditMode_SaveNewMasterButton()
+
+    End If
+
+  End Sub
+
+  Private Sub ExecutePageLoad()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. Codes to be executed after page load.                                         ---
+    '-----------------------------------------------------------------------------------------
+
+    If (frmMaster.CurrentMode = FormViewMode.Edit) Then '--- EDIT
+      If Not IsPostBack Then
+      End If
+      Dim ctrUserBrowse As UserListBrowse = CType(frmMaster.FindControl("ctrUserBrowse"), UserListBrowse)
+      ctrUserBrowse.UserGroup_ID = Request.QueryString("id")
+      Dim blnEditMode As Boolean = IIf(Session("gSessionLogin").LockedSection_ID = "", False, True)
+
+      If (blnEditMode) Then
+        Call CheckLockedRecord()
+      End If
+    Else '--- NEW
+
+      '--- Control Declarations
+      Dim revCode As RegularExpressionValidator = CType(frmMaster.FindControl("revCode"), RegularExpressionValidator)
+
+      '--- Set expression
+      revCode.ValidationExpression = GeneralManager.GetRegularExpressionValidatorURLConfig
+
+    End If
+
+    '--- Collect all access control accessed by user then set to session
+    Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+    Dim lstAccessObjects As List(Of String) = AccessControlObjectManager.GetControlObjectListByUserGroup(txtCode.Text, "G", GeneralManager.GetYesCode, New MessageObject)
+    ViewState("AccessControls") = lstAccessObjects
+    Session.Remove("lstAccess_G_" & txtCode.Text)
+  End Sub
+
+#End Region
+
+#Region "Item Inserting, Updating, Deleting"
+
+  Protected Sub frmMaster_ItemInserting(ByVal sender As Object, ByVal e As System.Web.UI.WebControls.FormViewInsertEventArgs) Handles frmMaster.ItemInserting
+
+    Dim txtSaveNew As HiddenField = CType(frmMaster.FindControl("txtSaveNew"), HiddenField)
+    Dim lstStatusCode As DropDownList = CType(frmMaster.FindControl("lstStatusCode"), DropDownList)
+
+    txtSaveNew.Value = e.CommandArgument
+
+    e.Values("Action") = "INSERT"
+    e.Values("Company_Code") = GeneralManager.GetCurrentCompanyCode
+    e.Values("Source_Table") = Request.QueryString("t")
+    e.Values("Status") = lstStatusCode.SelectedValue
+
+    Dim txtCommon_TextBoxField As HiddenField = CType(frmMaster.FindControl("txtCommon_TextBoxField"), HiddenField)
+    Dim txtCommon_TextBoxFlag As HiddenField = CType(frmMaster.FindControl("txtCommon_TextBoxFlag"), HiddenField)
+    e.Values("Common1_TextBox_Field") = txtCommon_TextBoxField.Value
+    e.Values("Common1_TextBox_Flag") = txtCommon_TextBoxFlag.Value
+
+    Dim lstCommon_DropDownCode As DropDownList = CType(frmMaster.FindControl("lstCommon_DropDownCode"), DropDownList)
+    Dim txtCommon_DropDownCodeField As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCodeField"), HiddenField)
+    Dim txtCommon_DropDownCodeFlag As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCodeFlag"), HiddenField)
+    e.Values("Common1_DropDown_Code") = lstCommon_DropDownCode.SelectedValue
+    e.Values("Common1_DropDown_Code_Field") = txtCommon_DropDownCodeField.Value
+    e.Values("Common1_DropDown_Code_Flag") = txtCommon_DropDownCodeFlag.Value
+
+  End Sub
+
+  Protected Sub frmMaster_ItemUpdating(ByVal sender As Object, ByVal e As System.Web.UI.WebControls.FormViewUpdateEventArgs) Handles frmMaster.ItemUpdating
+
+    Dim txtSaveNew As HiddenField = CType(frmMaster.FindControl("txtSaveNew"), HiddenField)
+    Dim lstStatusCode As DropDownList = CType(frmMaster.FindControl("lstStatusCode"), DropDownList)
+
+    txtSaveNew.Value = e.CommandArgument
+
+    e.NewValues("Action") = "UPDATE"
+    e.NewValues("Status") = lstStatusCode.SelectedValue
+
+    Dim txtCommon_TextBoxField As HiddenField = CType(frmMaster.FindControl("txtCommon_TextBoxField"), HiddenField)
+    Dim txtCommon_TextBoxFlag As HiddenField = CType(frmMaster.FindControl("txtCommon_TextBoxFlag"), HiddenField)
+    e.NewValues("Common1_TextBox_Field") = txtCommon_TextBoxField.Value
+    e.NewValues("Common1_TextBox_Flag") = txtCommon_TextBoxFlag.Value
+
+    Dim lstCommon_DropDownCode As DropDownList = CType(frmMaster.FindControl("lstCommon_DropDownCode"), DropDownList)
+    Dim txtCommon_DropDownCodeField As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCodeField"), HiddenField)
+    Dim txtCommon_DropDownCodeFlag As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCodeFlag"), HiddenField)
+    e.NewValues("Common1_DropDown_Code") = lstCommon_DropDownCode.SelectedValue
+    e.NewValues("Common1_DropDown_Code_Field") = txtCommon_DropDownCodeField.Value
+    e.NewValues("Common1_DropDown_Code_Flag") = txtCommon_DropDownCodeFlag.Value
+
+
+
+
+  End Sub
+
+
+  Protected Sub frmMaster_ItemDeleting(ByVal sender As Object, ByVal e As System.Web.UI.WebControls.FormViewDeleteEventArgs) Handles frmMaster.ItemDeleting
+
+    Dim txtSourceTable As HiddenField = CType(frmMaster.FindControl("txtSourceTable"), HiddenField)
+    Dim txtCompanyCode As HiddenField = CType(frmMaster.FindControl("txtCompanyCode"), HiddenField)
+    Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+    Dim txtSectionID As HiddenField = CType(frmMaster.FindControl("txtSectionID"), HiddenField)
+
+    e.Keys("Action") = "DELETE"
+    e.Keys("Source_Table") = txtSourceTable.Value
+    e.Keys("Company_Code") = txtCompanyCode.Value
+    e.Keys("Code") = txtCode.Text
+    e.Keys("Section_ID") = txtSectionID.Value
+
+  End Sub
+
+#End Region
+
+#Region "Item Inserted, Updated, Deleted"
+
+  Protected Sub frmMaster_ItemInserted(ByVal sender As Object, ByVal e As System.Web.UI.WebControls.FormViewInsertedEventArgs) Handles frmMaster.ItemInserted
+
+    GeneralManager.PreservedInsertedData(frmMaster, e)
+
+  End Sub
+
+  Protected Sub frmMaster_ItemUpdated(ByVal sender As Object, ByVal e As System.Web.UI.WebControls.FormViewUpdatedEventArgs) Handles frmMaster.ItemUpdated
+
+    GeneralManager.PreservedUpdatedData(frmMaster, e)
+
+  End Sub
+
+  Protected Sub dtsMaster_Inserted(ByVal sender As Object, ByVal e As ObjectDataSourceStatusEventArgs) Handles dtsMaster.Inserted
+
+    If (e.ReturnValue.MsgCode = "") Then '--- Check For Error
+      Dim txtSaveNew As HiddenField = CType(frmMaster.FindControl("txtSaveNew"), HiddenField)
+      If (txtSaveNew.Value = "SaveNew") Then
+        Call btnAddNewMaster_Click()
+      Else
+        Call BackToBrowsePage()
+      End If
+    Else
+      If (e.ReturnValue.MsgType = "W") Then '--- Duplication of Record
+        Call ShowPopupMessage(Resources.Message.ResourceManager.GetString(e.ReturnValue.MsgCode), e.ReturnValue.MsgType)
+      Else '--- Other Errors
+        Call ShowPopupMessage(Resources.ErrorMsg.ResourceManager.GetString(e.ReturnValue.MsgCode), e.ReturnValue.MsgType)
+      End If
+    End If
+
+  End Sub
+
+  Protected Sub dtsMaster_Updated(ByVal sender As Object, ByVal e As ObjectDataSourceStatusEventArgs) Handles dtsMaster.Updated
+
+    If (e.ReturnValue.MsgCode = "") Then '--- Check For Error      
+      Dim txtSaveNew As HiddenField = CType(frmMaster.FindControl("txtSaveNew"), HiddenField)
+      If (txtSaveNew.Value = "SaveNew") Then
+        Call btnAddNewMaster_Click()
+      Else
+        Call BackToBrowsePage()
+      End If
+    Else
+      Call ShowPopupMessage(Resources.ErrorMsg.ResourceManager.GetString(e.ReturnValue.MsgCode), e.ReturnValue.MsgType)
+    End If
+
+  End Sub
+
+  Protected Sub dtsMaster_Deleted(ByVal sender As Object, ByVal e As ObjectDataSourceStatusEventArgs) Handles dtsMaster.Deleted
+
+    If (e.ReturnValue.MsgCode = "") Then '--- Check For Error  
+
+      '--- Delete user access
+      Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+      Dim objMessage As MessageObject = New MessageObject()
+      Dim objUser As User = New User
+      objUser.Company_Code = GeneralManager.GetCurrentCompanyCode
+      objUser.UserGroup_ID = txtCode.Text
+      objUser.UserGroup_Type = "G"
+      objMessage = UserManager.DeleteUserAccessControl(objUser)
+
+      Call BackToBrowsePage()
+    Else
+      Call ShowPopupMessage(Resources.ErrorMsg.ResourceManager.GetString(e.ReturnValue.MsgCode), e.ReturnValue.MsgType)
+    End If
+
+  End Sub
+
+  Protected Sub dtsMaster_Selected(ByVal sender As Object, ByVal e As ObjectDataSourceStatusEventArgs) Handles dtsMaster.Selected
+
+    If (e.OutputParameters("rObjMessage").MsgCode <> "") Then '--- Check For Error
+      Response.Redirect("MessagePage.aspx?msgcode=" & e.OutputParameters("rObjMessage").MsgCode)
+    End If
+
+  End Sub
+
+#End Region
+
+#Region "Button Action"
+
+  Protected Sub btnCloseMaster_Click(ByVal sender As Object, ByVal e As System.EventArgs)
+    Call BackToBrowsePage()
+  End Sub
+
+  Protected Sub btnAddNewMaster_Click()
+    Response.Redirect("UserGroupAccessControlEntry.aspx?t=MASTERUSERGROUP")
+  End Sub
+
+  Protected Sub btnLockModeMaster_Click()
+
+    Dim btnLockModeMaster As Button = CType(frmMaster.FindControl("btnLockModeMaster"), Button)
+
+    If (btnLockModeMaster.CommandArgument = "View") Then
+      Call SetEnableLockUnlockButton(False)
+      Call UnlockRecord()
+      Call CheckRestriction_EditMode_AddNewMasterButton()
+      Call CheckRestriction_EditMode_AuditMasterButton()
+      Call CheckRestriction_EditMode_PrintMasterButton()
+    Else
+      Call CheckLockedRecord()
+      Call CheckRestriction_EditMode_SaveMasterButton()
+      Call CheckRestriction_EditMode_SaveNewMasterButton()
+      Call CheckRestriction_EditMode_DeleteMasterButton()
+    End If
+
+  End Sub
+
+  Protected Sub btnAuditMaster_Click()
+
+    Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+    Dim txtSourceTable As HiddenField = CType(frmMaster.FindControl("txtSourceTable"), HiddenField)
+
+    'Response.Redirect("MasterAudit.aspx?id=" & txtCode.Text & "&t=" & txtSourceTable.Value)
+    Response.Redirect("UserGroupAccessControlAudit.aspx?id=" & txtCode.Text & "&t=" & txtSourceTable.Value)
+
+  End Sub
+
+  Protected Sub btnPrintMaster_Click()
+
+    Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+    Dim txtSourceTable As HiddenField = CType(frmMaster.FindControl("txtSourceTable"), HiddenField)
+
+  End Sub
+
+  Protected Sub btnAccessRights_Click()
+    Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+    Response.Redirect("AccessControlEntry.aspx?id=" & txtCode.Text & "&t=G")
+  End Sub
+
+#End Region
+
+#Region "Sub / Function"
+
+  Private Sub SetObjectProperty(ByVal rStrSourceTable As String)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section ensures all objects are properly set nicely.                      ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+    Dim txtDescription As TextBox = CType(frmMaster.FindControl("txtDescription"), TextBox)
+    Dim txtDescriptionLocal As TextBox = CType(frmMaster.FindControl("txtDescriptionLocal"), TextBox)
+
+    Dim objMaster = MasterManager.GetMasterObjectProperty(rStrSourceTable)
+
+    If (objMaster.Common1_TextBox_Flag = "Y") Then
+      Dim pnlCommon_TextBox As Panel = CType(frmMaster.FindControl("pnlCommon_TextBox"), Panel)
+      Dim lblCommon_TextBox As Label = CType(frmMaster.FindControl("lblCommon_TextBox"), Label)
+      Dim txtCommon_TextBoxField As HiddenField = CType(frmMaster.FindControl("txtCommon_TextBoxField"), HiddenField)
+      Dim txtCommon_TextBoxFlag As HiddenField = CType(frmMaster.FindControl("txtCommon_TextBoxFlag"), HiddenField)
+      Dim rfvCommon_TextBox As RequiredFieldValidator = CType(frmMaster.FindControl("rfvCommon_TextBox"), RequiredFieldValidator)
+      Dim txtCommon_TextBox As TextBox = CType(frmMaster.FindControl("txtCommon_TextBox"), TextBox)
+      pnlCommon_TextBox.Visible = True
+      lblCommon_TextBox.Text = Resources.Caption.ResourceManager.GetString(objMaster.Common1_TextBox_Label)
+      txtCommon_TextBoxField.Value = objMaster.Common1_TextBox_Field
+      txtCommon_TextBoxFlag.Value = objMaster.Common1_TextBox_Flag
+      rfvCommon_TextBox.Enabled = IIf(objMaster.Common1_TextBox_Mandatory = "Y", True, False)
+      txtCommon_TextBox.CssClass = IIf(objMaster.Common1_TextBox_Mandatory = "Y", "cssTextBoxMandatory", "cssTextBox")
+      rfvCommon_TextBox.ErrorMessage = IIf(objMaster.Common1_TextBox_Mandatory = "Y", Resources.Message.ResourceManager.GetString(objMaster.Common1_TextBox_Mandatory_Text), "")
+      txtCommon_TextBox.MaxLength = objMaster.Common1_TextBox_MaxLength
+      txtCommon_TextBox.Width = objMaster.Common1_TextBox_Width
+    End If
+
+    If (objMaster.Common1_DropDown_Code_Flag = "Y") Then
+      Dim pnlCommon_DropDownCode As Panel = CType(frmMaster.FindControl("pnlCommon_DropDownCode"), Panel)
+      Dim lblCommon_DropDownCode As Label = CType(frmMaster.FindControl("lblCommon_DropDownCode"), Label)
+      Dim txtCommon_DropDownCodeTable As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCodeTable"), HiddenField)
+      Dim txtCommon_DropDownCodeField As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCodeField"), HiddenField)
+      Dim txtCommon_DropDownCodeFlag As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCodeFlag"), HiddenField)
+      Dim rfvCommon_DropDownCode As RequiredFieldValidator = CType(frmMaster.FindControl("rfvCommon_DropDownCode"), RequiredFieldValidator)
+      Dim lstCommon_DropDownCode As DropDownList = CType(frmMaster.FindControl("lstCommon_DropDownCode"), DropDownList)
+      pnlCommon_DropDownCode.Visible = True
+      lblCommon_DropDownCode.Text = Resources.Caption.ResourceManager.GetString(objMaster.Common1_DropDown_Code_Label)
+      txtCommon_DropDownCodeTable.Value = objMaster.Common1_DropDown_Code_Table
+      txtCommon_DropDownCodeField.Value = objMaster.Common1_DropDown_Code_Field
+      txtCommon_DropDownCodeFlag.Value = objMaster.Common1_DropDown_Code_Flag
+      rfvCommon_DropDownCode.Enabled = IIf(objMaster.Common1_DropDown_Code_Mandatory = "Y", True, False)
+      lstCommon_DropDownCode.CssClass = IIf(objMaster.Common1_DropDown_Code_Mandatory = "Y", "cssDropdownMandatory", "cssDropdown")
+      rfvCommon_DropDownCode.ErrorMessage = IIf(objMaster.Common1_DropDown_Code_Mandatory = "Y", Resources.Message.ResourceManager.GetString(objMaster.Common1_DropDown_Code_Mandatory_Text), "")
+      lstCommon_DropDownCode.Width = objMaster.Common1_DropDown_Code_Width
+    End If
+
+    txtCode.MaxLength = objMaster.Code_MaxLength
+    txtDescription.MaxLength = objMaster.Description_MaxLength
+    txtDescriptionLocal.MaxLength = objMaster.Description_Local_MaxLength
+
+  End Sub
+
+  Private Sub BackToBrowsePage()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section returns to Browser Page.                                          ---
+    '-----------------------------------------------------------------------------------------
+
+    Response.Redirect("UserGroupAccessControlBrowse.aspx")
+
+  End Sub
+
+  Private Sub SetEnableLockUnlockButton(ByVal rBlnValue As Boolean)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section controls Lock Unlock Button Enablement.                           ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim btnSaveMaster As Button = CType(frmMaster.FindControl("btnSaveMaster"), Button)
+    Dim btnSaveNewMaster As Button = CType(frmMaster.FindControl("btnSaveNewMaster"), Button)
+    Dim btnDeleteMaster As Button = CType(frmMaster.FindControl("btnDeleteMaster"), Button)
+    Dim btnLockModeMaster As Button = CType(frmMaster.FindControl("btnLockModeMaster"), Button)
+    Dim btnAddNewMaster As Button = CType(frmMaster.FindControl("btnAddNewMaster"), Button)
+    Dim btnAuditMaster As Button = CType(frmMaster.FindControl("btnAuditMaster"), Button)
+    Dim btnPrintMaster As Button = CType(frmMaster.FindControl("btnPrintMaster"), Button)
+    Dim btnCloseMaster As Button = CType(frmMaster.FindControl("btnCloseMaster"), Button)
+
+    btnSaveMaster.Visible = rBlnValue
+    btnSaveNewMaster.Visible = rBlnValue
+    btnDeleteMaster.Visible = rBlnValue
+    btnAddNewMaster.Visible = Not rBlnValue
+    btnAuditMaster.Visible = Not rBlnValue
+    btnPrintMaster.Visible = Not rBlnValue
+    btnCloseMaster.Visible = Not rBlnValue
+
+    btnSaveMaster.CssClass = IIf(rBlnValue, "cssButton", "cssButtonDisabled")
+    btnSaveNewMaster.CssClass = IIf(rBlnValue, "cssButtonMid", "cssButtonMidDisabled")
+    btnDeleteMaster.CssClass = IIf(rBlnValue, "cssButton", "cssButtonDisabled")
+    btnAddNewMaster.CssClass = IIf(rBlnValue, "cssButtonDisabled", "cssButton")
+    btnAuditMaster.CssClass = IIf(rBlnValue, "cssButtonDisabled", "cssButton")
+    btnPrintMaster.CssClass = IIf(rBlnValue, "cssButtonDisabled", "cssButton")
+    btnCloseMaster.CssClass = IIf(rBlnValue, "cssButtonDisabled", "cssButton")
+
+    If (rBlnValue) Then
+      btnLockModeMaster.CommandArgument = "View"
+      btnLockModeMaster.Text = Resources.Caption.ViewMode
+      btnLockModeMaster.CssClass = "cssButtonMid"
+    Else
+      btnLockModeMaster.CommandArgument = "Edit"
+      btnLockModeMaster.Text = Resources.Caption.EditMode
+      btnLockModeMaster.CssClass = "cssButton"
+    End If
+    LockingManager.SetEnableDisableMenu(Me.Master, Not rBlnValue)
+    LockingManager.SetEnableDisableObjectOnForm(Me.Controls(0), rBlnValue)
+  End Sub
+
+  Private Sub ShowPopupMessage(ByVal rStrMessage As String, ByVal rStrMsgType As String)
+    Dim mstCommonPage As CommonMasterPage = Me.Master
+    mstCommonPage.ShowPopup(rStrMessage, rStrMsgType)
+  End Sub
+
+#End Region
+
+#Region "Other Events"
+
+  Protected Sub dtsMasterCommon_DropDownCodeList_Selecting(ByVal sender As Object, ByVal e As ObjectDataSourceSelectingEventArgs) Handles dtsMasterCommon_DropDownCodeList.Selecting
+
+    Dim strSourceTable As String = HttpUtility.UrlEncode(Request.QueryString("t"))
+    Dim objMaster = MasterManager.GetMasterObjectProperty(strSourceTable)
+    Dim lstCommon_DropDownCode As DropDownList = CType(frmMaster.FindControl("lstCommon_DropDownCode"), DropDownList)
+
+    If (objMaster.Common1_DropDown_Code_Flag <> "Y") Then
+      e.Cancel = True
+    Else
+      e.InputParameters("rStrSourceTable") = objMaster.Common1_DropDown_Code_Table
+    End If
+
+  End Sub
+
+  Protected Sub lstCommon_DropDownCode_DataBound()
+
+    Dim lstCommon_DropDownCode As DropDownList = CType(frmMaster.FindControl("lstCommon_DropDownCode"), DropDownList)
+    Dim txtCommon_DropDownCode As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCode"), HiddenField)
+    Dim txtCommon_DropDownCodeTable As HiddenField = CType(frmMaster.FindControl("txtCommon_DropDownCodeTable"), HiddenField)
+
+    Dim strSourceTable As String = HttpUtility.UrlEncode(Request.QueryString("t"))
+    Dim objMaster = MasterManager.GetMasterObjectProperty(strSourceTable)
+
+    Dim strDropDownTable As String = objMaster.Common1_DropDown_Code_Table
+    Dim strDropDownValue As String = txtCommon_DropDownCode.Value
+
+    'AR change 8/3/2012
+    If (lstCommon_DropDownCode.Items.Count > 0 And strDropDownTable IsNot String.Empty) Then
+
+      Try
+        'Binding with active item inside AddBlankDropDown
+        Call GeneralManager.AddBlankDropDown(lstCommon_DropDownCode, strDropDownValue)
+      Catch ex As Exception
+        Dim objMessage As MessageObject = Nothing
+        'Dim strDescription As String = MasterManager.GetMaster(strDropDownValue, strDropDownTable, objMessage).Description
+        Dim objMasterItem As Master = MasterManager.GetMaster(strDropDownValue, strDropDownTable, objMessage)
+        Dim strDescription As String = String.Empty
+        If objMasterItem Is Nothing Then
+          strDescription = strDropDownValue
+        Else
+          strDescription = objMasterItem.Description
+        End If
+        'Binding with INACTIVE item below
+        Dim objTemp As ListItem = New ListItem(strDescription, strDropDownValue)
+        lstCommon_DropDownCode.Items.Add(objTemp)
+        lstCommon_DropDownCode.Items.FindByValue(txtCommon_DropDownCode.Value).Selected = True
+      End Try
+
+    End If
+
+  End Sub
+
+  Protected Sub lblCommon_DropDownCode_PreRender()
+
+    Dim lstCommon_DropDownCode As DropDownList = CType(frmMaster.FindControl("lstCommon_DropDownCode"), DropDownList)
+
+    If lstCommon_DropDownCode.Items.Count = 0 Then
+      lstCommon_DropDownCode.Items.Insert(0, New ListItem(Resources.Caption.DropDownSelectOneRecord, ""))
+    Else
+      If (lstCommon_DropDownCode.Items(0).Value <> "") Then
+        lstCommon_DropDownCode.Items.Insert(0, New ListItem(Resources.Caption.DropDownSelectOneRecord, ""))
+      Else
+        lstCommon_DropDownCode.Items(0).Text = Resources.Caption.DropDownSelectOneRecord
+      End If
+    End If
+
+  End Sub
+
+#End Region
+
+#Region "Locking & Timers"
+
+  Protected Sub tmrSessionExpiration_onTick(ByVal sender As System.Object, ByVal e As System.EventArgs)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section is triggered when session expiration timer is up.                 ---
+    '-----------------------------------------------------------------------------------------
+
+    tmrSessionExpiration.Enabled = False
+    popShowSessionExtensionPopup.Hide()
+    popShowSessionExpirationPopup.Show(Resources.Message.SessionExpiration, "I")
+    Call UnlockRecord()
+
+  End Sub
+
+  Protected Sub tmrSessionExtension_onTick(ByVal sender As System.Object, ByVal e As System.EventArgs)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section is triggered when session extension / warning popup timer is up.  ---
+    '-----------------------------------------------------------------------------------------
+
+    tmrSessionExtension.Enabled = False
+    popShowSessionExtensionPopup.Show(Resources.Message.SessionExtension, "C")
+
+  End Sub
+
+  Protected Sub SessionExpirationOK(ByVal sender As Object, ByVal e As System.EventArgs)
+
+    '---------------------------------------------------------------------------------------------
+    '---  1. This section will be triggered when user clicks on OK button (expiration prompt).  ---
+    '---------------------------------------------------------------------------------------------
+
+    Call BackToBrowsePage()
+
+  End Sub
+
+  Protected Sub SessionExtensionOK(ByVal sender As Object, ByVal e As System.EventArgs)
+
+    '--------------------------------------------------------------------------------------------
+    '---  1. This section will be triggered when user clicks on OK button (extension prompt).  ---
+    '--------------------------------------------------------------------------------------------
+
+    Dim txtCompanyCode As HiddenField = CType(frmMaster.FindControl("txtCompanyCode"), HiddenField)
+    Dim txtSourceTable As HiddenField = CType(frmMaster.FindControl("txtSourceTable"), HiddenField)
+    Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+    Dim objMessage As MessageObject = Nothing
+
+    objMessage = New MessageObject()
+    Call LockingManager.ExtendLockRecord(txtCompanyCode.Value, MasterManager.GetMasterObjectProperty(txtSourceTable.Value).Section_ID, txtCode.Text, tmrSessionExpiration, txtStartSessionExpiration, objMessage)
+
+  End Sub
+
+  Private Sub CheckLockedRecord()
+
+    '--------------------------------------------------------------------------------------------
+    '---  1. This section checks whether or not record is being locked.                       ---
+    '---  2. If not locked, then lock the record now.                                         ---
+    '---  3. If locked, check whether was it locked by the same user. if yes then reactivate. ---
+    '---  4. If locked by other people then check the expiration, if expire then release.     ---
+    '---  5. If locked by other people and not expire, then pop-up a message.                 ---
+    '--------------------------------------------------------------------------------------------
+
+    Dim objMessage As MessageObject = Nothing
+
+    Try
+
+      Dim objLocking As Locking = Nothing
+      Dim txtCompanyCode As HiddenField = CType(frmMaster.FindControl("txtCompanyCode"), HiddenField)
+      Dim txtSourceTable As HiddenField = CType(frmMaster.FindControl("txtSourceTable"), HiddenField)
+      Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+      Dim strLockedMessage As String = ""
+
+      Dim strSessionID As String = MasterManager.GetMasterObjectProperty(txtSourceTable.Value).Section_ID
+      Dim strRecordID As String = txtCode.Text
+
+
+      objLocking = LockingManager.GetLocking(strSessionID, strRecordID, objMessage)
+
+      If (objLocking Is Nothing) Then '--- Lock the record
+        Call SetEnableLockUnlockButton(True)
+        Call LockingManager.LockRecord(txtCompanyCode.Value, MasterManager.GetMasterObjectProperty(txtSourceTable.Value).Section_ID, txtCode.Text, tmrSessionExpiration, tmrSessionExtension, txtStartSessionExpiration, objMessage)
+      Else '--- Reactivate previous locked-record
+        If (objLocking.Using_Previous_Session = "Y") Then
+          Call SetEnableLockUnlockButton(True)
+          Call LockingManager.ReactivatePreviousLockRecord(objLocking.Company_Code, objLocking.Section_ID, objLocking.Record_ID, tmrSessionExpiration, tmrSessionExtension, txtStartSessionExpiration, objMessage)
+        Else '--- Show locked-record message
+          strLockedMessage = strLockedMessage & Resources.Message.LockLine01 & " " & objLocking.User_Name & " " & Resources.Message.LockLine02 & " " & Format(Convert.ToDateTime(objLocking.Locked_Date), GeneralManager.GetDateTimeReadOnlyFormatConfig)
+          Call ShowPopupMessage(strLockedMessage, "I")
+        End If
+      End If
+
+    Catch ex As Exception
+
+      Response.Redirect("MessagePage.aspx?msgcode=" & objMessage.MsgCode)
+
+    End Try
+
+  End Sub
+
+  Private Sub UnlockRecord()
+
+    '--------------------------------------------------------------------------------------------
+    '---  1. This section unlocks locked-record.                                               ---
+    '--------------------------------------------------------------------------------------------
+
+    Dim objMessage As MessageObject = Nothing
+
+    Try
+
+      Dim txtCompanyCode As HiddenField = CType(frmMaster.FindControl("txtCompanyCode"), HiddenField)
+      Dim txtSourceTable As HiddenField = CType(frmMaster.FindControl("txtSourceTable"), HiddenField)
+      Dim txtCode As TextBox = CType(frmMaster.FindControl("txtCode"), TextBox)
+
+      Call LockingManager.UnlockRecord(txtCompanyCode.Value, MasterManager.GetMasterObjectProperty(txtSourceTable.Value).Section_ID, txtCode.Text, tmrSessionExpiration, tmrSessionExtension, objMessage)
+
+    Catch ex As Exception
+
+      Response.Redirect("MessagePage.aspx?msgcode=" & objMessage.MsgCode)
+
+    End Try
+
+  End Sub
+
+#End Region
+
+#Region "Restricted Objects"
+
+  Private Sub CheckRestriction_InsertMode_Screen()
+
+    Call UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ScreenEntryInsert, False)
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_Screen()
+
+    Call UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ScreenEntryEdit, False)
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_LockModeMasterButton()
+
+    Dim btnLockModeMaster As Button = CType(frmMaster.FindControl("btnLockModeMaster"), Button)
+
+    If (UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ButtonLockMode, True)) Then
+      btnLockModeMaster.Visible = False
+    End If
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_SaveMasterButton()
+
+    Dim btnSaveMaster As Button = CType(frmMaster.FindControl("btnSaveMaster"), Button)
+
+    If (UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ButtonSave, True)) Then
+      btnSaveMaster.Visible = False
+    End If
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_SaveNewMasterButton()
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. Combination of AddNewMasterButton and SaveMasterButton.                       ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim btnSaveNewMaster As Button = CType(frmMaster.FindControl("btnSaveNewMaster"), Button)
+
+    If (UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ButtonAddNew, True)) Or (UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ButtonSave, True)) Then
+      btnSaveNewMaster.Visible = False
+    End If
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_DeleteMasterButton()
+
+    Dim btnDeleteMaster As Button = CType(frmMaster.FindControl("btnDeleteMaster"), Button)
+
+    If (UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ButtonDelete, True)) Then
+      btnDeleteMaster.Visible = False
+    End If
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_AddNewMasterButton()
+
+    Dim btnAddNewMaster As Button = CType(frmMaster.FindControl("btnAddNewMaster"), Button)
+
+    If (UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ButtonAddNew, True)) Then
+      btnAddNewMaster.Visible = False
+    End If
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_AuditMasterButton()
+
+    Dim btnAuditMaster As Button = CType(frmMaster.FindControl("btnAuditMaster"), Button)
+
+    If (UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ButtonAudit, True)) Then
+      btnAuditMaster.Visible = False
+    End If
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_PrintMasterButton()
+
+    Dim btnPrintMaster As Button = CType(frmMaster.FindControl("btnPrintMaster"), Button)
+
+    If (UserManager.GetIsRestrictedAccess(MasterManager.GetMasterObjectProperty(Request.QueryString("t")).AccessControl_ButtonPrint, True)) Then
+      btnPrintMaster.Visible = False
+    End If
+
+  End Sub
+
+  Private Sub CheckRestriction_EditMode_AccessRightButton()
+
+    Dim btnAccessRight As Button = CType(frmMaster.FindControl("btnAccessRight"), Button)
+
+    If (UserManager.GetIsRestrictedAccess("USAC003", True)) Then
+      btnAccessRight.Visible = False
+    End If
+
+  End Sub
+
+#End Region
+
+
+End Class
+

@@ -1,0 +1,124 @@
+﻿.cssCal .ajax__calendar_container 
+{
+    background-color:#f2f2f2;
+    border:solid 1px #808080;
+    font-family:arial,helvetica,clean,sans-serif;
+    cursor:default;
+    width:245px;
+    font-size:12px;
+    text-align:center;
+    padding:0px;
+}
+
+.cssCal .ajax__calendar_body 
+{
+    height:149px;
+    width:245px;
+    position:relative;
+    overflow:hidden;
+}
+
+.cssCal .ajax__calendar_days, .cssCal .ajax__calendar_months, .cssCal .ajax__calendar_years 
+{
+    top:0px; 
+    left:0px;
+    height:129px;
+    width:235px;    
+    padding:5px;
+    position:absolute;
+    text-align:center;
+}
+
+.cssCal .ajax__calendar_days table
+{
+    border-spacing:0;
+    border-collapse:collapse;
+    font:100% sans-serif;
+    text-align:center;    
+}
+
+.cssCal .ajax__calendar_header 
+{
+    background:url('../images/calendar/sprite.png') repeat-x 0 0; 
+    height:22px;
+    width:100%;
+    font-size:10pt;
+    font-weight:bold;
+    text-align:center;
+    padding-top:3px;
+}
+
+.cssCal .ajax__calendar_prev 
+{
+    margin-top:2px;
+    margin-left:4px;
+    height:15px;
+    width:25px;
+    cursor:pointer;
+    float:left;
+    background:url('../images/calendar/sprite.png') 0px -450px no-repeat;
+}
+
+.cssCal .ajax__calendar_next 
+{
+    margin-top:2px;
+    margin-right:4px;
+    height:15px;
+    width:25px;    
+    cursor:pointer;
+    float:right;
+    background:url('../images/calendar/sprite.png') 0px -500px no-repeat;
+}
+
+.cssCal .ajax__calendar_title 
+{
+    cursor:pointer;
+    font-weight:bold;
+    text-align:center;
+}
+
+.cssCal .ajax__calendar_footer, .cssCal .ajax__calendar_today 
+{
+    margin-top:-15px;
+    margin-bottom:15px;
+    color:Blue;
+}
+
+.cssCal .ajax__calendar_dayname 
+{
+    padding-left:3px;
+    padding-right:3px;
+    margin-bottom:5px;
+    margin-left:2px;
+    margin-right:2px;
+    text-align:center;
+    font-weight:700;
+    font-size:10pt;
+    color:#000;
+    border-bottom:solid 1px #a6a6a6;
+    width: 24px;
+}
+
+.cssCal .ajax__calendar_day, .cssCal .ajax__calendar_month, .cssCal .ajax__calendar_year
+{
+    padding:0px;
+    color:#000;
+    text-align:center;  
+    padding:0pt 2px;
+}
+
+.cssCal .ajax__calendar_hover .ajax__calendar_day, .cssCal .ajax__calendar_hover .ajax__calendar_month, .cssCal .ajax__calendar_hover .ajax__calendar_year, .cssCal .ajax__calendar_hover .ajax__calendar_title
+{
+    color:#0066cc;
+}
+
+.cssCal .ajax__calendar_other .ajax__calendar_day, .cssCal .ajax__calendar_other .ajax__calendar_year
+{
+    color:#a6a6a6;   
+}
+
+.cssCal .ajax__calendar_active .ajax__calendar_day
+{
+    color:#0066cc;   
+}
+

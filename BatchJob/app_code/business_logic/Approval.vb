@@ -1,0 +1,580 @@
+﻿Imports Microsoft.VisualBasic
+
+Public Class Approval
+
+#Region "Constructors"
+
+  Public Sub New()
+
+  End Sub
+
+  Public Sub New(ByVal rStrSystemDescription As String)
+    Me._system_description = rStrSystemDescription
+  End Sub
+
+#End Region
+
+#Region "Private Variables (Approval)"
+
+  Private _unikey As Long = 0
+  Private _company_code As String = String.Empty
+
+  Private _user_id As String = String.Empty
+  Private _user_name As String = String.Empty
+  Private _system_code As String = String.Empty
+  Private _system_companyname As String = String.Empty
+  Private _system_description As String = String.Empty
+  Private _system_owner As String = String.Empty
+  Private _request_type As String = String.Empty
+  Private _request_type_desc As String = String.Empty
+  Private _status As String = String.Empty
+  Private _status_desc As String = String.Empty
+  Private _navigate_url As String = String.Empty
+
+  Private _request_id As String = String.Empty
+
+  Private _approval_condition_code As String = String.Empty
+  Private _approval_condition_description As String = String.Empty
+  Private _approver1_id As String = String.Empty
+  Private _approver2_id As String = String.Empty
+  Private _delegatee1_id As String = String.Empty
+  Private _delegatee2_id As String = String.Empty
+  Private _hodapprover_id As String = String.Empty
+  Private _hoddelegatee_id As String = String.Empty
+
+  Private _lastmodified_date As String = String.Empty
+  Private _lastmodified_by As String = String.Empty
+  Private _lastmodified_byname As String = String.Empty
+
+  Private _created_by As String = String.Empty
+  Private _created_byname As String = String.Empty
+  Private _creation_date As String = String.Empty
+
+#End Region
+
+#Region "Private Variables (History) "
+  Private _approver1_by As String = String.Empty
+  Private _approver1_byname As String = String.Empty
+  Private _approver1_date As String = String.Empty
+  Private _approver1_remark As String = String.Empty
+  Private _approver2_by As String = String.Empty
+  Private _approver2_byname As String = String.Empty
+  Private _approver2_date As String = String.Empty
+  Private _approver2_remark As String = String.Empty
+  Private _hodapprover_by As String = String.Empty
+  Private _hodapprover_byname As String = String.Empty
+  Private _hodapprover_date As String = String.Empty
+  Private _hodapprover_remark As String = String.Empty
+
+  Private _notsent_count As Integer = 0
+  Private _pending_count As Integer = 0
+  Private _rejected_count As Integer = 0
+#End Region
+
+#Region "Private Variables (Delegation)"
+
+  Private _approver_id As String = String.Empty
+  Private _approver_name As String = String.Empty
+  Private _delegatee_id As String = String.Empty
+  Private _delegatee_name As String = String.Empty
+  Private _delegate_period_from As String = String.Empty
+  Private _delegate_period_to As String = String.Empty
+
+#End Region
+
+#Region "Private Variables (Supporting)"
+
+  Private _section_id As String = String.Empty
+  Private _action As String = String.Empty
+  Private _provider_comment_count As Integer = 0
+
+#End Region
+
+#Region "Public Properties (Approval)"
+
+  Public Property Unikey() As Long
+    Get
+      Return _unikey
+    End Get
+    Set(ByVal rLngValue As Long)
+      _unikey = rLngValue
+    End Set
+  End Property
+
+  Public Property Company_Code() As String
+    Get
+      Return _company_code
+    End Get
+    Set(ByVal rStrValue As String)
+      _company_code = rStrValue
+    End Set
+  End Property
+
+  Public Property User_ID() As String
+    Get
+      Return _user_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _user_id = rStrValue
+    End Set
+  End Property
+
+  Public Property User_Name() As String
+    Get
+      Return _user_name
+    End Get
+    Set(ByVal rStrValue As String)
+      _user_name = rStrValue
+    End Set
+  End Property
+
+  Public Property System_Code() As String
+    Get
+      Return _system_code
+    End Get
+    Set(ByVal rStrValue As String)
+      _system_code = rStrValue
+    End Set
+  End Property
+
+  Public Property System_CompanyName() As String
+    Get
+      Return _system_companyname
+    End Get
+    Set(ByVal rStrValue As String)
+      _system_companyname = rStrValue
+    End Set
+  End Property
+
+  Public Property System_Description() As String
+    Get
+      Return _system_description
+    End Get
+    Set(ByVal rStrValue As String)
+      _system_description = rStrValue
+    End Set
+  End Property
+
+
+  Public Property System_Owner() As String
+    Get
+      Return _system_owner
+    End Get
+    Set(ByVal rStrValue As String)
+      _system_owner = rStrValue
+    End Set
+  End Property
+
+  Public Property Request_Type() As String
+    Get
+      Return _request_type
+    End Get
+    Set(ByVal rStrValue As String)
+      _request_type = rStrValue
+    End Set
+  End Property
+
+  Public Property Request_Type_Desc() As String
+    Get
+      Return _request_type_desc
+    End Get
+    Set(ByVal rStrValue As String)
+      _request_type_desc = rStrValue
+    End Set
+  End Property
+
+  Public Property Status() As String
+    Get
+      Return _status
+    End Get
+    Set(ByVal rStrValue As String)
+      _status = rStrValue
+    End Set
+  End Property
+
+  Public Property Status_Desc() As String
+    Get
+      Return _status_desc
+    End Get
+    Set(ByVal rStrValue As String)
+      _status_desc = rStrValue
+    End Set
+  End Property
+
+  Public Property Navigate_Url() As String
+    Get
+      Return _navigate_url
+    End Get
+    Set(ByVal rStrValue As String)
+      _navigate_url = rStrValue
+    End Set
+  End Property
+
+  Public Property Request_ID() As String
+    Get
+      Return _request_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _request_id = rStrValue
+    End Set
+  End Property
+
+  Public Property Approval_Condition_Code() As String
+    Get
+      Return _approval_condition_code
+    End Get
+    Set(ByVal rStrValue As String)
+      _approval_condition_code = rStrValue
+    End Set
+  End Property
+
+  Public Property Approval_Condition_Description() As String
+    Get
+      Return _approval_condition_description
+    End Get
+    Set(ByVal rStrValue As String)
+      _approval_condition_description = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver1_ID() As String
+    Get
+      Return _approver1_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver1_id = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver2_ID() As String
+    Get
+      Return _approver2_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver2_id = rStrValue
+    End Set
+  End Property
+
+  Public Property Delegatee1_ID() As String
+    Get
+      Return _delegatee1_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _delegatee1_id = rStrValue
+    End Set
+  End Property
+
+  Public Property Delegatee2_ID() As String
+    Get
+      Return _delegatee2_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _delegatee2_id = rStrValue
+    End Set
+  End Property
+
+  Public Property HODApprover_ID() As String
+    Get
+      Return _hodapprover_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _hodapprover_id = rStrValue
+    End Set
+  End Property
+
+  Public Property HODDelegatee_ID() As String
+    Get
+      Return _hoddelegatee_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _hoddelegatee_id = rStrValue
+    End Set
+  End Property
+
+  Public Property Created_By() As String
+    Get
+      Return _created_by
+    End Get
+    Set(ByVal rStrValue As String)
+      _created_by = rStrValue
+    End Set
+  End Property
+
+  Public Property Created_ByName() As String
+    Get
+      Return _created_byname
+    End Get
+    Set(ByVal rStrValue As String)
+      _created_byname = rStrValue
+    End Set
+  End Property
+
+  Public Property Creation_Date() As String
+    Get
+      Return _creation_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _creation_date = rStrValue
+    End Set
+  End Property
+
+  Public Property LastModified_By() As String
+    Get
+      Return _lastmodified_by
+    End Get
+    Set(ByVal rStrValue As String)
+      _lastmodified_by = rStrValue
+    End Set
+  End Property
+
+  Public Property LastModified_ByName() As String
+    Get
+      Return _lastmodified_byname
+    End Get
+    Set(ByVal rStrValue As String)
+      _lastmodified_byname = rStrValue
+    End Set
+  End Property
+
+  Public Property LastModified_Date() As String
+    Get
+      Return _lastmodified_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _lastmodified_date = rStrValue
+    End Set
+  End Property
+
+#End Region
+
+#Region "Public Properties (History)"
+  Public Property Approver1_By() As String
+    Get
+      Return _approver1_by
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver1_by = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver1_ByName() As String
+    Get
+      Return _approver1_byname
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver1_byname = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver1_Date() As String
+    Get
+      Return _approver1_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver1_date = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver1_Remark() As String
+    Get
+      Return _approver1_remark
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver1_remark = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver2_By() As String
+    Get
+      Return _approver2_by
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver2_by = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver2_ByName() As String
+    Get
+      Return _approver2_byname
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver2_byname = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver2_Date() As String
+    Get
+      Return _approver2_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver2_date = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver2_Remark() As String
+    Get
+      Return _approver2_remark
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver2_remark = rStrValue
+    End Set
+  End Property
+
+  Public Property HODApprover_By() As String
+    Get
+      Return _hodapprover_by
+    End Get
+    Set(ByVal rStrValue As String)
+      _hodapprover_by = rStrValue
+    End Set
+  End Property
+
+  Public Property HODApprover_ByName() As String
+    Get
+      Return _hodapprover_byname
+    End Get
+    Set(ByVal rStrValue As String)
+      _hodapprover_byname = rStrValue
+    End Set
+  End Property
+
+  Public Property HODApprover_Date() As String
+    Get
+      Return _hodapprover_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _hodapprover_date = rStrValue
+    End Set
+  End Property
+
+  Public Property HODApprover_Remark() As String
+    Get
+      Return _hodapprover_remark
+    End Get
+    Set(ByVal rStrValue As String)
+      _hodapprover_remark = rStrValue
+    End Set
+  End Property
+
+  Public Property NotSent_Count() As Integer
+    Get
+      Return _notsent_count
+    End Get
+    Set(ByVal rIntValue As Integer)
+      _notsent_count = rIntValue
+    End Set
+  End Property
+
+  Public Property Pending_Count() As Integer
+    Get
+      Return _pending_count
+    End Get
+    Set(ByVal rIntValue As Integer)
+      _pending_count = rIntValue
+    End Set
+  End Property
+
+  Public Property Rejected_Count() As Integer
+    Get
+      Return _rejected_count
+    End Get
+    Set(ByVal rIntValue As Integer)
+      _rejected_count = rIntValue
+    End Set
+  End Property
+
+#End Region
+
+#Region "Public Properties (Delegation)"
+
+  Public Property Approver_ID() As String
+    Get
+      Return _approver_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver_id = rStrValue
+    End Set
+  End Property
+
+  Public Property Approver_Name() As String
+    Get
+      Return _approver_name
+    End Get
+    Set(ByVal rStrValue As String)
+      _approver_name = rStrValue
+    End Set
+  End Property
+
+  Public Property Delegatee_ID() As String
+    Get
+      Return _delegatee_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _delegatee_id = rStrValue
+    End Set
+  End Property
+
+  Public Property Delegatee_Name() As String
+    Get
+      Return _delegatee_name
+    End Get
+    Set(ByVal rStrValue As String)
+      _delegatee_name = rStrValue
+    End Set
+  End Property
+
+  Public Property Delegate_Period_From() As String
+    Get
+      Return _delegate_period_from
+    End Get
+    Set(ByVal rStrValue As String)
+      _delegate_period_from = rStrValue
+    End Set
+  End Property
+
+  Public Property Delegate_Period_To() As String
+    Get
+      Return _delegate_period_to
+    End Get
+    Set(ByVal rStrValue As String)
+      _delegate_period_to = rStrValue
+    End Set
+  End Property
+
+#End Region
+
+#Region "Public Properties (Supporting)"
+
+  Public Property Section_ID() As String
+    Get
+      Return _section_id
+    End Get
+    Set(ByVal rStrValue As String)
+      _section_id = rStrValue
+    End Set
+  End Property
+
+  Public Property Action() As String
+    Get
+      Return _action
+    End Get
+
+    Set(ByVal rStrValue As String)
+      _action = rStrValue
+    End Set
+  End Property
+
+  Public Property Provider_Comment_Count() As String
+    Get
+      Return _provider_comment_count
+    End Get
+
+    Set(ByVal rStrValue As String)
+      _provider_comment_count = rStrValue
+    End Set
+  End Property
+
+
+#End Region
+
+End Class

@@ -1,0 +1,69 @@
+<%@ Master Language="VB" CodeFile="CommonMasterPage.master.vb" Inherits="CommonMasterPage" %>
+<%@ Register Src="~/controls/MasterMenuTop.ascx"  TagName="MasterMenuTop"  TagPrefix="UserDefined" %>
+<%@ Register Src="~/controls/ShowPopup.ascx" TagName="ShowPopup" TagPrefix="UserDefined" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+
+<head runat="server">
+  <title>System Name</title>
+  <link href="~/css/basic.css"    rel="stylesheet" type="text/css"/>
+  <link href="~/css/textbox.css"  rel="stylesheet" type="text/css"/>
+  <link href="~/css/button.css"   rel="stylesheet" type="text/css"/>
+  <link href="~/css/grid.css"     rel="stylesheet" type="text/css"/>
+  <link href="~/css/panel.css"    rel="stylesheet" type="text/css"/>
+  <link href="~/css/menu.css?v=2"     rel="stylesheet" type="text/css"/>
+  <link href="~/css/calendar.css" rel="stylesheet" type="text/css"/>
+  <script type="text/javascript"  src="scripts/common.js"></script>
+  <script type="text/javascript"  src="scripts/jquery-1.10.2.js"></script>
+  <script type="text/javascript"  src="scripts/jquery-1.6.1.min.js"></script>
+  <script type="text/javascript"  src="scripts/jquery-ui-1.10.4.js"></script>
+  <script type="text/javascript"  src="scripts/jquery-ui-1.8.13.custom.min.js"></script>
+  <script type="text/javascript"  src="scripts/jquery.noty.packaged.min.js"></script>
+  <script type="text/javascript"  src="scripts/jquery.validate.js"></script>
+</head>
+
+<body style="margin:0px; padding: 0; left:0; top:0; ">
+  <center>
+    <form id="frmMaster" runat="server" defaultbutton="btnDummyDefault" style ="width:100%;">
+              
+      
+
+        <%-- Header / Logo --%>
+        <div style="position:fixed;width:100%;background-color:white; margin-top :0px;margin-left :0px;border :none ;">  
+
+          <UserDefined:MasterMenuTop ID="mnuMasterMenuTop" runat="server" />
+            <asp:Button ID="btnDummyDefault" runat="server" style="display:none"  />  
+       </div> 
+
+
+        <div id="cssPageWrapper" >  
+        <table style="width:100%;">
+          <tr> 
+            <td style="vertical-align:top;">
+              <asp:panel runat="server"  id= "pnlContent" class ="cssContent">
+                <asp:contentplaceholder id="cphBody" runat="server"/>
+              </asp:panel>
+            </td>
+          </tr>
+        </table>   
+      </div>              
+      
+      <%-- Footer --%>        
+      <div id="cssFooter">
+  
+          <asp:contentplaceholder id="cphFooter" runat="server">
+            <asp:literal runat="server" ID="litFooterCopyright" Text="Copyright 2015"/><br /><br />
+          </asp:contentplaceholder>
+ 
+      </div>
+      
+      <%-- Others --%>      
+      <UserDefined:ShowPopup ID="popShowPopup" runat="server" />
+       
+    </form>
+  </center>
+</body>
+
+</html>

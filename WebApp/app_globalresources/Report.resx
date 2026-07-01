@@ -1,0 +1,998 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessInformation" xml:space="preserve">
+    <value>ACCESS INFORMATION</value>
+  </data>
+  <data name="AccessInformationAdmin" xml:space="preserve">
+    <value>ACCESS INFORMATION (ADMIN)</value>
+  </data>
+  <data name="AccessInformationRequester" xml:space="preserve">
+    <value>ACCESS INFORMATION (REQUESTER)</value>
+  </data>
+  <data name="AccessRight" xml:space="preserve">
+    <value>Access Right</value>
+  </data>
+  <data name="AccountNo" xml:space="preserve">
+    <value>Account No</value>
+  </data>
+  <data name="AccountStatus" xml:space="preserve">
+    <value>Account Status</value>
+  </data>
+  <data name="AcknowledgementOfMobileDeviceSecurityPolicy" xml:space="preserve">
+    <value>ACKNOWLEDGEMENT OF MOBILE DEVICE SECURITY POLICY</value>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="ActionBy" xml:space="preserve">
+    <value>Action By</value>
+  </data>
+  <data name="ActionDate" xml:space="preserve">
+    <value>Action Date</value>
+  </data>
+  <data name="ActivatedByApplicationOwner" xml:space="preserve">
+    <value>Activated By Application Owner</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="ADAccount" xml:space="preserve">
+    <value>AD Account</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Admin</value>
+  </data>
+  <data name="AdminItem" xml:space="preserve">
+    <value>Admin Item:</value>
+  </data>
+  <data name="AliasName" xml:space="preserve">
+    <value>Alias Name</value>
+  </data>
+  <data name="Application" xml:space="preserve">
+    <value>Application</value>
+  </data>
+  <data name="ApplicationName" xml:space="preserve">
+    <value>ApplicationName</value>
+  </data>
+  <data name="ApplicationOwner" xml:space="preserve">
+    <value>Application Owner</value>
+  </data>
+  <data name="ApprovalInformation" xml:space="preserve">
+    <value>APPROVAL INFORMATION</value>
+  </data>
+  <data name="ApprovalOfficer" xml:space="preserve">
+    <value>Approval Officer</value>
+  </data>
+  <data name="ApprovedByHOD" xml:space="preserve">
+    <value>Approved By HOD:</value>
+  </data>
+  <data name="ApprovedbyTopManagement" xml:space="preserve">
+    <value>Approved by Top Management</value>
+  </data>
+  <data name="ApprovedviaUAMunderRequestNo" xml:space="preserve">
+    <value>Approved via UAM under Request No</value>
+  </data>
+  <data name="ApprverOne" xml:space="preserve">
+    <value>Approver 1</value>
+  </data>
+  <data name="AuthorizedSignatureDate" xml:space="preserve">
+    <value>Authorized Signature &amp; Date</value>
+  </data>
+  <data name="BankAccountName" xml:space="preserve">
+    <value>Bank Account Name</value>
+  </data>
+  <data name="BankTokenReport" xml:space="preserve">
+    <value>Bank Token Report</value>
+  </data>
+  <data name="BatchPrinting" xml:space="preserve">
+    <value>Batch Printing</value>
+  </data>
+  <data name="Brokers" xml:space="preserve">
+    <value>Brokers</value>
+  </data>
+  <data name="ByProcurementDept" xml:space="preserve">
+    <value>(by procurement dept)</value>
+  </data>
+  <data name="CarParkList" xml:space="preserve">
+    <value>Car Park List</value>
+  </data>
+  <data name="CarPlateNo" xml:space="preserve">
+    <value>Car Plate No</value>
+  </data>
+  <data name="ClaimSurveyBy" xml:space="preserve">
+    <value>Claim Survey By</value>
+  </data>
+  <data name="ClassofInsurance" xml:space="preserve">
+    <value>Class of Insurance</value>
+  </data>
+  <data name="Company" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="COMPANYASSETITEMSRETURNED" xml:space="preserve">
+    <value>COMPANY ASSET/ITEMS RETURNED</value>
+  </data>
+  <data name="CompanyGroup" xml:space="preserve">
+    <value>Company Group</value>
+  </data>
+  <data name="CorporateSecretaryItem" xml:space="preserve">
+    <value>Corporate Secretary Item:</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="DeactivateDate" xml:space="preserve">
+    <value>Deactivate Date</value>
+  </data>
+  <data name="DeactivatedBy" xml:space="preserve">
+    <value>Deactivated By</value>
+  </data>
+  <data name="Declaration" xml:space="preserve">
+    <value>Declaration</value>
+  </data>
+  <data name="DeclarationNote" xml:space="preserve">
+    <value>I undertake to keep the Mobile Phone in good and working condition and will indemnify the Company against all losses suffered by it in connection with or arising from my usage of the Mobile Phone or any damage caused thereto as a result of my negligence. I further undertake that upon the Company’s request or the termination of my employment with the Company whether voluntarily or involuntarily, I shall return the Mobile Phone in good working condition.</value>
+  </data>
+  <data name="Department" xml:space="preserve">
+    <value>Department</value>
+  </data>
+  <data name="DepartmentGroup" xml:space="preserve">
+    <value>Department Group</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="DescriptionSpecification" xml:space="preserve">
+    <value>Description / Specification</value>
+  </data>
+  <data name="Designation" xml:space="preserve">
+    <value>Designation</value>
+  </data>
+  <data name="DID" xml:space="preserve">
+    <value>DID</value>
+  </data>
+  <data name="DIDNo" xml:space="preserve">
+    <value>DID No</value>
+  </data>
+  <data name="EffectiveDate" xml:space="preserve">
+    <value>Effective Date</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>Email Address</value>
+  </data>
+  <data name="Employee" xml:space="preserve">
+    <value>Employee</value>
+  </data>
+  <data name="EmployeeAccessRightsClearanceReport" xml:space="preserve">
+    <value>Employee Access Rights Clearance Report</value>
+  </data>
+  <data name="EmployeeExitClearanceForm" xml:space="preserve">
+    <value>Employee Exit Clearance Form</value>
+  </data>
+  <data name="EmployeeID" xml:space="preserve">
+    <value>Employee ID</value>
+  </data>
+  <data name="EmployeeIDNo" xml:space="preserve">
+    <value>Employee ID No</value>
+  </data>
+  <data name="EmployeeInformation" xml:space="preserve">
+    <value>Employee Information</value>
+  </data>
+  <data name="EmployeeItemReport" xml:space="preserve">
+    <value>Employee Item Report</value>
+  </data>
+  <data name="EmployeeName" xml:space="preserve">
+    <value>Employee Name</value>
+  </data>
+  <data name="EndDate" xml:space="preserve">
+    <value>End Date</value>
+  </data>
+  <data name="ExistingAccessGranted" xml:space="preserve">
+    <value>Existing Access Granted:</value>
+  </data>
+  <data name="ExistingUserAccessRights" xml:space="preserve">
+    <value>Existing User Access Rights</value>
+  </data>
+  <data name="ExitDeclarationNote" xml:space="preserve">
+    <value>I confirm that all items issued to me during the course of my employment have been returned and i authorise the Company to deduct from my pay whatever losses/damages that may have risen out of any omission or false statement made by me. I also confirm that I did not take any assets (source codes, software programs, hardware, documents, emails) of the company. Any clarification needed, I can be contacted at
+
+mobile no. _______________________ and/or email address: ______________________________.</value>
+  </data>
+  <data name="Ext" xml:space="preserve">
+    <value>Ext</value>
+  </data>
+  <data name="Floor" xml:space="preserve">
+    <value>Floor</value>
+  </data>
+  <data name="GroupDepartment" xml:space="preserve">
+    <value>Group Department</value>
+  </data>
+  <data name="HandoverBy" xml:space="preserve">
+    <value>Handover By</value>
+  </data>
+  <data name="HandoverFormNo" xml:space="preserve">
+    <value>Handover Form No</value>
+  </data>
+  <data name="HandoverItems" xml:space="preserve">
+    <value>Handover Items</value>
+  </data>
+  <data name="HandoverRefNo" xml:space="preserve">
+    <value>Handover Ref No</value>
+  </data>
+  <data name="HOD" xml:space="preserve">
+    <value>HOD</value>
+  </data>
+  <data name="HODApproval" xml:space="preserve">
+    <value>HOD Approval</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+  <data name="Insurance" xml:space="preserve">
+    <value>Insurance</value>
+  </data>
+  <data name="InvoiceApprovalOfficer" xml:space="preserve">
+    <value>Invoice Approval Officer</value>
+  </data>
+  <data name="InvolveinContract" xml:space="preserve">
+    <value>Involve in Contract</value>
+  </data>
+  <data name="InvolveinFDLoan" xml:space="preserve">
+    <value>Involve in FD/Loan</value>
+  </data>
+  <data name="IssueDate" xml:space="preserve">
+    <value>Issue Date</value>
+  </data>
+  <data name="IssuedDate" xml:space="preserve">
+    <value>Issued Date</value>
+  </data>
+  <data name="IssuedItemReport" xml:space="preserve">
+    <value>Issued Item Report (Physical Item)</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="ItemCategory" xml:space="preserve">
+    <value>Item Category</value>
+  </data>
+  <data name="ItemDescription" xml:space="preserve">
+    <value>Item Description</value>
+  </data>
+  <data name="ItemHandoverForm" xml:space="preserve">
+    <value>Item Handover Form</value>
+  </data>
+  <data name="ItemInfo" xml:space="preserve">
+    <value>Item Info</value>
+  </data>
+  <data name="ItemListReport" xml:space="preserve">
+    <value>Item List Report</value>
+  </data>
+  <data name="ItemRequestForm" xml:space="preserve">
+    <value>Item Request Form</value>
+  </data>
+  <data name="ITItem" xml:space="preserve">
+    <value>IT Item:</value>
+  </data>
+  <data name="IUCode" xml:space="preserve">
+    <value>IU Code</value>
+  </data>
+  <data name="JoinedDate" xml:space="preserve">
+    <value>Joined Date</value>
+  </data>
+  <data name="LastUpdatedBy" xml:space="preserve">
+    <value>Last Updated By</value>
+  </data>
+  <data name="LastUpdatedDate" xml:space="preserve">
+    <value>Last Updated Date</value>
+  </data>
+  <data name="LimitedAccess" xml:space="preserve">
+    <value>Limited Access</value>
+  </data>
+  <data name="LimitedAdmin" xml:space="preserve">
+    <value>Limited Admin</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Location</value>
+  </data>
+  <data name="ManagementApproval" xml:space="preserve">
+    <value>Management Approval</value>
+  </data>
+  <data name="MobilePlanList" xml:space="preserve">
+    <value>Mobile Plan List</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="NewUserAccessRights" xml:space="preserve">
+    <value>New User Access Rights</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No.</value>
+  </data>
+  <data name="NormalUser" xml:space="preserve">
+    <value>Normal User</value>
+  </data>
+  <data name="OfficialLastDate" xml:space="preserve">
+    <value>Official Last Date</value>
+  </data>
+  <data name="OtherComments" xml:space="preserve">
+    <value>Other comments (for example Detail Tech spec, budgeted amount, packing and delivery modes, etc)</value>
+  </data>
+  <data name="OutstandingAccessRequested" xml:space="preserve">
+    <value>Outstanding Access Requested:</value>
+  </data>
+  <data name="PhysicalLastDate" xml:space="preserve">
+    <value>Physical Last Date</value>
+  </data>
+  <data name="PolicyACK" xml:space="preserve">
+    <value>I acknowledge receipt of the Mobile Device Security Policy ("MDSP") and understand that I am required to return the Mobile Device Policy upon termination of my Employment Contract whether voluntary or not.</value>
+  </data>
+  <data name="PolicyFive" xml:space="preserve">
+    <value>5. Employees should exercise due care and diligence in handling their company mobile device at all times. If any Company's mobile device is reported damaged or lost, a Mobile Device Damage/Lost Report is submitted by the employee concerned to HR Department, so that the phone service provider is notified immediately to bar usage of the phone number and account. The decision to replace damaged or lost company mobile phones is at the discretion of the Management on merits of each individual case.</value>
+  </data>
+  <data name="PolicyFour" xml:space="preserve">
+    <value>4. The Company mobile device is strictly to be used for Company related matters and not for personal use. Users will be expected to reimburse the Company for private/personal calls.</value>
+  </data>
+  <data name="PolicyOne" xml:space="preserve">
+    <value>1. The Company mobile device is provided primarily to enable the user to do their job, i.e. to keep the Company informed at the earliest opportunity of matters which it needs to know about and to be similarly contactable by the Company, or to contact customer/client when working away from base. Therefore, it is the user's responsibility to ensure that the mobile device is kept charged and switched on whilst on duty.</value>
+  </data>
+  <data name="PolicyThree" xml:space="preserve">
+    <value>3. The SIM card from Company mobile device should not be placed into any other mobile device, unless to another Company issued mobile device. Neither should the camera facility be used for anything other than an emergency, e.g. company car accident where evidence may be required or any other work related matters.</value>
+  </data>
+  <data name="PolicyTwo" xml:space="preserve">
+    <value>2. The use of the internet on Company mobule phones is strictly prohibited except to access Company emails and for other essential Company use.</value>
+  </data>
+  <data name="PositionType" xml:space="preserve">
+    <value>Position Type</value>
+  </data>
+  <data name="ProcurementDepartmentAcknowledgment" xml:space="preserve">
+    <value>PROCUREMENT DEPARTMENT ACKNOWLEDGMENT</value>
+  </data>
+  <data name="Provider" xml:space="preserve">
+    <value>Provider</value>
+  </data>
+  <data name="PurchaseNote" xml:space="preserve">
+    <value>Note: for purchase more than S$100,000, two approval needed.</value>
+  </data>
+  <data name="PurchaseRequestForm" xml:space="preserve">
+    <value>Purchase Request Form</value>
+  </data>
+  <data name="Qty" xml:space="preserve">
+    <value>Qty</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="ReceivedBy" xml:space="preserve">
+    <value>Received By</value>
+  </data>
+  <data name="ReceivedByDate" xml:space="preserve">
+    <value>Received By &amp; Date</value>
+  </data>
+  <data name="RecontractDate" xml:space="preserve">
+    <value>Recontract Date</value>
+  </data>
+  <data name="RegulationList" xml:space="preserve">
+    <value>Further to the terms and conditions spelt out in the MDSP, I understand and will abide by the following regulations:</value>
+  </data>
+  <data name="RelatedCompanySetting" xml:space="preserve">
+    <value>Related Company Setting</value>
+  </data>
+  <data name="Remark" xml:space="preserve">
+    <value>Remark</value>
+  </data>
+  <data name="Remarks" xml:space="preserve">
+    <value>Remarks</value>
+  </data>
+  <data name="Report1" xml:space="preserve">
+    <value>Report1</value>
+  </data>
+  <data name="ReportingTo" xml:space="preserve">
+    <value>Reporting To</value>
+  </data>
+  <data name="RequestBy" xml:space="preserve">
+    <value>Request By</value>
+  </data>
+  <data name="RequestDate" xml:space="preserve">
+    <value>Request Date</value>
+  </data>
+  <data name="RequestDetails" xml:space="preserve">
+    <value>Request Details</value>
+  </data>
+  <data name="RequestedEffectiveDate" xml:space="preserve">
+    <value>Requested Effective Date</value>
+  </data>
+  <data name="RequesterEffectiveDate" xml:space="preserve">
+    <value>Requester Effective Date</value>
+  </data>
+  <data name="RequestFlowReport" xml:space="preserve">
+    <value>RequestFlowReport</value>
+  </data>
+  <data name="RequestFormNo" xml:space="preserve">
+    <value>Request Form No</value>
+  </data>
+  <data name="RequestFulfillment" xml:space="preserve">
+    <value>Request Fulfillment</value>
+  </data>
+  <data name="RequestID" xml:space="preserve">
+    <value>Request ID</value>
+  </data>
+  <data name="RequestNumber" xml:space="preserve">
+    <value>Request Number</value>
+  </data>
+  <data name="RequestRefNo" xml:space="preserve">
+    <value>Request Ref No</value>
+  </data>
+  <data name="RequestStatus" xml:space="preserve">
+    <value>Request Status</value>
+  </data>
+  <data name="RequestType" xml:space="preserve">
+    <value>Request Type</value>
+  </data>
+  <data name="ReturnDate" xml:space="preserve">
+    <value>Return Date</value>
+  </data>
+  <data name="ReturnedByDate" xml:space="preserve">
+    <value>Returned By &amp; Date</value>
+  </data>
+  <data name="ReturnLostDamageDate" xml:space="preserve">
+    <value>Return/Lost/Damage Date</value>
+  </data>
+  <data name="ReversePrinting" xml:space="preserve">
+    <value>Reverse Printing</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="Sellers" xml:space="preserve">
+    <value>Sellers</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Serial Number</value>
+  </data>
+  <data name="Services" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="SignatureofResignee" xml:space="preserve">
+    <value>Signature of Resignee</value>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Start Date</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusDate" xml:space="preserve">
+    <value>Status Date</value>
+  </data>
+  <data name="StatusRemarks" xml:space="preserve">
+    <value>Status Remarks</value>
+  </data>
+  <data name="Supervisor" xml:space="preserve">
+    <value>Supervisor</value>
+  </data>
+  <data name="SWClaimBillEdit" xml:space="preserve">
+    <value>Short Weight Claim - Claim Bill Edit</value>
+  </data>
+  <data name="SWClaimBillVerify" xml:space="preserve">
+    <value>Short Weight Claim - Claim Bill Verify</value>
+  </data>
+  <data name="SysDesc" xml:space="preserve">
+    <value>Sys Desc</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="SystemDescription" xml:space="preserve">
+    <value>System Description</value>
+  </data>
+  <data name="SystemListReport" xml:space="preserve">
+    <value>System List Report</value>
+  </data>
+  <data name="SystemSetup" xml:space="preserve">
+    <value>System Setup</value>
+  </data>
+  <data name="TelephoneExtensionList" xml:space="preserve">
+    <value>Telephone Extension List</value>
+  </data>
+  <data name="TotalAvailableSlotCarPark" xml:space="preserve">
+    <value>Total Available Slot Car Park</value>
+  </data>
+  <data name="TotalDeductAmount" xml:space="preserve">
+    <value>Total Amount to be deducted for items not returned = S$_____________</value>
+  </data>
+  <data name="TotalIssuedSlotCarPark" xml:space="preserve">
+    <value>Total Issued Slot Car Park</value>
+  </data>
+  <data name="TotalSlotCarPark" xml:space="preserve">
+    <value>Total Slot Car Park</value>
+  </data>
+  <data name="TrackingInformation" xml:space="preserve">
+    <value>Tracking Information</value>
+  </data>
+  <data name="uamapproval" xml:space="preserve">
+    <value>UAM APPROVAL</value>
+  </data>
+  <data name="UpdateDate" xml:space="preserve">
+    <value>Update Date</value>
+  </data>
+  <data name="UserAccessManagementApprovalForm" xml:space="preserve">
+    <value>USER ACCESS MANAGEMENT APPROVAL FORM</value>
+  </data>
+  <data name="UserAccount" xml:space="preserve">
+    <value>User Account</value>
+  </data>
+  <data name="UserGroup" xml:space="preserve">
+    <value>User Group</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>User ID</value>
+  </data>
+  <data name="UserRole" xml:space="preserve">
+    <value>User Role:</value>
+  </data>
+  <data name="UserSystemAccessReport" xml:space="preserve">
+    <value>User System Access Report</value>
+  </data>
+  <data name="VerificationSupervisor" xml:space="preserve">
+    <value>Verification Supervisor</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="CreationDate" xml:space="preserve">
+    <value>Creation Date</value>
+  </data>
+  <data name="DateofRequest" xml:space="preserve">
+    <value>Date of Request</value>
+  </data>
+  <data name="DeactivatedDate" xml:space="preserve">
+    <value>Deactivated Date</value>
+  </data>
+  <data name="Division" xml:space="preserve">
+    <value>Division</value>
+  </data>
+  <data name="ExtensionNo" xml:space="preserve">
+    <value>Extension No</value>
+  </data>
+  <data name="ItemProvider" xml:space="preserve">
+    <value>Item Provider</value>
+  </data>
+  <data name="ItemRequiredDate" xml:space="preserve">
+    <value>Item Required Date</value>
+  </data>
+  <data name="LastDayOfServic" xml:space="preserve">
+    <value>Last Day Of Service</value>
+  </data>
+  <data name="PreparedBy" xml:space="preserve">
+    <value>Prepared By</value>
+  </data>
+  <data name="PRNo" xml:space="preserve">
+    <value>PR No</value>
+  </data>
+  <data name="PurchaseItem" xml:space="preserve">
+    <value>Purchase Item</value>
+  </data>
+  <data name="Requestor" xml:space="preserve">
+    <value>Requestor</value>
+  </data>
+  <data name="VerifiedBy" xml:space="preserve">
+    <value>Verified By</value>
+  </data>
+  <data name="EmployeeDetails" xml:space="preserve">
+    <value>Employee Details</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>After</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Before</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Company Name</value>
+  </data>
+  <data name="Field" xml:space="preserve">
+    <value>Field</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="Bank" xml:space="preserve">
+    <value>Bank</value>
+  </data>
+  <data name="GroupID" xml:space="preserve">
+    <value>Group ID</value>
+  </data>
+  <data name="CheckItem" xml:space="preserve">
+    <value>Check Item</value>
+  </data>
+  <data name="ClearBy" xml:space="preserve">
+    <value>Clear By</value>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="ItemRemarks" xml:space="preserve">
+    <value>Item Remarks</value>
+  </data>
+  <data name="PhoneNo" xml:space="preserve">
+    <value>Phone No</value>
+  </data>
+  <data name="SystemAccessHistoryReport" xml:space="preserve">
+    <value>System Access History Report</value>
+  </data>
+  <data name="AccountNoHeader" xml:space="preserve">
+    <value>Account No</value>
+  </data>
+  <data name="ActionByHeader" xml:space="preserve">
+    <value>Action By</value>
+  </data>
+  <data name="ActionDateHeader" xml:space="preserve">
+    <value>Action Date</value>
+  </data>
+  <data name="ActionHeader" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="ApplicationHeader" xml:space="preserve">
+    <value>Application</value>
+  </data>
+  <data name="ApplicationOwnerHeader" xml:space="preserve">
+    <value>Application Owner</value>
+  </data>
+  <data name="Approval" xml:space="preserve">
+    <value>Approval</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Approved</value>
+  </data>
+  <data name="ApprverOneHeader" xml:space="preserve">
+    <value>Approver 1</value>
+  </data>
+  <data name="By" xml:space="preserve">
+    <value>By</value>
+  </data>
+  <data name="CarPlateNoHeader" xml:space="preserve">
+    <value>Car Plate No</value>
+  </data>
+  <data name="CheckItemHeader" xml:space="preserve">
+    <value>Check Item</value>
+  </data>
+  <data name="ClearByHeader" xml:space="preserve">
+    <value>Clear By</value>
+  </data>
+  <data name="CodeHeader" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="CompanyHeader" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="DateHeader" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="DepartmentHeader" xml:space="preserve">
+    <value>Department</value>
+  </data>
+  <data name="DescriptionHeader" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="DescriptionSpecificationHeader" xml:space="preserve">
+    <value>Description/Specification</value>
+  </data>
+  <data name="DesignationHeader" xml:space="preserve">
+    <value>Designation</value>
+  </data>
+  <data name="DIDNoHeader" xml:space="preserve">
+    <value>DID No</value>
+  </data>
+  <data name="EmployeeHeader" xml:space="preserve">
+    <value>Employee</value>
+  </data>
+  <data name="EmployeeIDHeader" xml:space="preserve">
+    <value>Employee ID</value>
+  </data>
+  <data name="EmployeeNameHeader" xml:space="preserve">
+    <value>Employee Name</value>
+  </data>
+  <data name="EndDateHeader" xml:space="preserve">
+    <value>End Date</value>
+  </data>
+  <data name="ExtensionNoHeader" xml:space="preserve">
+    <value>Extension No</value>
+  </data>
+  <data name="FloorHeader" xml:space="preserve">
+    <value>Floor</value>
+  </data>
+  <data name="FulfilledBy" xml:space="preserve">
+    <value>Fulfilled By</value>
+  </data>
+  <data name="FulfilledDate" xml:space="preserve">
+    <value>Fulfilled Date</value>
+  </data>
+  <data name="FulfilledRemarks" xml:space="preserve">
+    <value>Fulfilled Remarks</value>
+  </data>
+  <data name="HandoverRefNoHeader" xml:space="preserve">
+    <value>Handover Ref No</value>
+  </data>
+  <data name="IssueDateHeader" xml:space="preserve">
+    <value>Issue Date</value>
+  </data>
+  <data name="IssuedDateHeader" xml:space="preserve">
+    <value>Issued Date</value>
+  </data>
+  <data name="ItemCategoryHeader" xml:space="preserve">
+    <value>Item Category</value>
+  </data>
+  <data name="ItemDescriptionHeader" xml:space="preserve">
+    <value>Item Description</value>
+  </data>
+  <data name="ItemInfoHeader" xml:space="preserve">
+    <value>Item Info</value>
+  </data>
+  <data name="ItemRemarksHeader" xml:space="preserve">
+    <value>Item Remarks</value>
+  </data>
+  <data name="IUCodeHeader" xml:space="preserve">
+    <value>IU Code</value>
+  </data>
+  <data name="LastUpdatedByHeader" xml:space="preserve">
+    <value>Last Updated By</value>
+  </data>
+  <data name="LastUpdatedDateHeader" xml:space="preserve">
+    <value>Last Updated Date</value>
+  </data>
+  <data name="NoHeader" xml:space="preserve">
+    <value>No.</value>
+  </data>
+  <data name="PhoneNoHeader" xml:space="preserve">
+    <value>Phone No</value>
+  </data>
+  <data name="ProviderHeader" xml:space="preserve">
+    <value>Provider</value>
+  </data>
+  <data name="QtyHeader" xml:space="preserve">
+    <value>Qty</value>
+  </data>
+  <data name="RecontractDateHeader" xml:space="preserve">
+    <value>Recontract Date</value>
+  </data>
+  <data name="RemarksHeader" xml:space="preserve">
+    <value>Remarks</value>
+  </data>
+  <data name="ReportingToHeader" xml:space="preserve">
+    <value>Reporting To</value>
+  </data>
+  <data name="RequestAction" xml:space="preserve">
+    <value>Request Action</value>
+  </data>
+  <data name="RequesterEffectiveDateHeader" xml:space="preserve">
+    <value>Requester Effective Date</value>
+  </data>
+  <data name="RequestIDHeader" xml:space="preserve">
+    <value>Request ID</value>
+  </data>
+  <data name="RequestRefNoHeader" xml:space="preserve">
+    <value>Request Ref No</value>
+  </data>
+  <data name="RequestTypeHeader" xml:space="preserve">
+    <value>Request Type</value>
+  </data>
+  <data name="ReturnLostDamageDateHeader" xml:space="preserve">
+    <value>Return/Lost/Damage Date</value>
+  </data>
+  <data name="RoleHeader" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="ServicesHeader" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="StartDateHeader" xml:space="preserve">
+    <value>Start Date</value>
+  </data>
+  <data name="StatusHeader" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusRemarksHeader" xml:space="preserve">
+    <value>Status Remarks</value>
+  </data>
+  <data name="SysDescHeader" xml:space="preserve">
+    <value>Sys Desc</value>
+  </data>
+  <data name="UserIDHeader" xml:space="preserve">
+    <value>User ID</value>
+  </data>
+  <data name="ItemHeader" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="AccessRights" xml:space="preserve">
+    <value>Access Rights</value>
+  </data>
+  <data name="BankAccessCode" xml:space="preserve">
+    <value>Bank Access Code</value>
+  </data>
+  <data name="BankLocation" xml:space="preserve">
+    <value>Bank Location</value>
+  </data>
+  <data name="BankTokenSerialNo" xml:space="preserve">
+    <value>Bank Token Serial No</value>
+  </data>
+  <data name="RequestRefNoHandoverRefNo" xml:space="preserve">
+    <value>Request Ref. No/Handover Ref. No</value>
+  </data>
+  <data name="ReturnDisposeDate" xml:space="preserve">
+    <value>Return/Dispose Date</value>
+  </data>
+  <data name="BankTokenSerialNoBankAccessCode" xml:space="preserve">
+    <value>Bank Token Serial No/Bank Access Code</value>
+  </data>
+  <data name="AcknowledgeByDate" xml:space="preserve">
+    <value>Acknowledge By &amp; Date</value>
+  </data>
+  <data name="BankHeader" xml:space="preserve">
+    <value>Bank</value>
+  </data>
+  <data name="BankLocationHeader" xml:space="preserve">
+    <value>Bank Location</value>
+  </data>
+  <data name="RequestDateHeader" xml:space="preserve">
+    <value>Request Date</value>
+  </data>
+  <data name="RequestStatusHeader" xml:space="preserve">
+    <value>Request Status</value>
+  </data>
+  <data name="SerialNumberBankAccessCode" xml:space="preserve">
+    <value>Serial Number / Bank Access Code</value>
+  </data>
+  <data name="SystemHeader" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="TransferDept" xml:space="preserve">
+    <value>Transfer Department</value>
+  </data>
+  <data name="DeclarationPhoneOne" xml:space="preserve">
+    <value>This is to confirm that I is fully responsible. In respect of the following items issued to me by the Company:</value>
+  </data>
+  <data name="MobileNo" xml:space="preserve">
+    <value>Mobile No </value>
+  </data>
+  <data name="Signature" xml:space="preserve">
+    <value>Signature</value>
+  </data>
+  <data name="DeactivateDateHeader" xml:space="preserve">
+    <value>Deactivate Date</value>
+  </data>
+  <data name="DeactivatedByHeader" xml:space="preserve">
+    <value>Deactivated By</value>
+  </data>
+  <data name="Approver" xml:space="preserve">
+    <value>Approver</value>
+  </data>
+  <data name="ItemRequest" xml:space="preserve">
+    <value>Item Request</value>
+  </data>
+  <data name="DeactivatedByHeader" xml:space="preserve">
+    <value>Deactivated By</value>
+  </data>
+  <data name="DeactivatedDateHeader" xml:space="preserve">
+    <value>Deactivated Date</value>
+  </data>
+</root>

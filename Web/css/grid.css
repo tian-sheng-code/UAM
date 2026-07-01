@@ -1,0 +1,52 @@
+﻿.cssGridView
+{
+  border-bottom-color: #f4b86a;
+  border-left-color:   #f4b86a;
+  border-right-color:  #f4b86a;
+  border-top-color:    #f4b86a;
+  width:               100%;
+}
+
+.cssGridViewNoWidth
+{
+  border-bottom-color: #f4b86a;
+  border-left-color:   #f4b86a;
+  border-right-color:  #f4b86a;
+  border-top-color:    #f4b86a;
+}
+
+.cssGridViewHeader
+{
+  background-color: #f4d028; 
+  height: 40px; 
+}
+
+.cssGridViewRow
+{
+  background-color: #f4e49a;
+  /* To wrap cells contents (IE only) */
+  /*word-break:       break-all; 
+  word-wrap:        break-word; */
+}
+
+.cssGridViewAlternatingRow
+{
+  background-color: #f6edc3;
+  /* To wrap cells contents (IE only) */
+  /*word-break:       break-all; 
+   word-wrap:        break-word;*/
+}
+
+.cssGridViewEmptyDataRow
+{
+  height: 100px;
+  text-align: center;
+}
+
+.cssGridPager span
+{
+   color:#f08910;
+   font-weight:bold; 
+   font-size:13pt; 
+}
+

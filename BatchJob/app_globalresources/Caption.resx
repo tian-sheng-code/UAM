@@ -1,0 +1,1099 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Access" xml:space="preserve">
+    <value>Access</value>
+  </data>
+  <data name="ActiveFrom" xml:space="preserve">
+    <value>Active From</value>
+  </data>
+  <data name="ActiveUntil" xml:space="preserve">
+    <value>Active Until</value>
+  </data>
+  <data name="AutoNum" xml:space="preserve">
+    <value>(auto)</value>
+  </data>
+  <data name="ButtonAccessible" xml:space="preserve">
+    <value>Accessible</value>
+  </data>
+  <data name="ButtonAddNew" xml:space="preserve">
+    <value>Add New</value>
+  </data>
+  <data name="ButtonAssign" xml:space="preserve">
+    <value>Assign</value>
+  </data>
+  <data name="ButtonAudit" xml:space="preserve">
+    <value>Audit</value>
+  </data>
+  <data name="ButtonCancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="ButtonClose" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="ButtonOK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ButtonRestriction" xml:space="preserve">
+    <value>Restriction</value>
+  </data>
+  <data name="ButtonRevoke" xml:space="preserve">
+    <value>Revoke</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="ButtonSaveNew" xml:space="preserve">
+    <value>Save &amp; New</value>
+  </data>
+  <data name="ButtonSearch" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="ButtonSetActiveDate" xml:space="preserve">
+    <value>Set Active Date</value>
+  </data>
+  <data name="ButtonUnlock" xml:space="preserve">
+    <value>Unlock</value>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="CompanyCode" xml:space="preserve">
+    <value>Company Code</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Company Name</value>
+  </data>
+  <data name="Confirmation" xml:space="preserve">
+    <value>Confirmation</value>
+  </data>
+  <data name="CreatedBy" xml:space="preserve">
+    <value>Created By</value>
+  </data>
+  <data name="CreationDate" xml:space="preserve">
+    <value>Creation Date</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="DescriptionLocal" xml:space="preserve">
+    <value>Description (Local)</value>
+  </data>
+  <data name="DropdownAllRecords" xml:space="preserve">
+    <value>(all)</value>
+  </data>
+  <data name="EditMode" xml:space="preserve">
+    <value>Edit Mode</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Functions" xml:space="preserve">
+    <value>Functions</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="GroupCode" xml:space="preserve">
+    <value>Group Code</value>
+  </data>
+  <data name="GroupDescription" xml:space="preserve">
+    <value>Group Description</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="LastUpdatedBy" xml:space="preserve">
+    <value>Last Updated By</value>
+  </data>
+  <data name="LastUpdatedDate" xml:space="preserve">
+    <value>Last Updated Date</value>
+  </data>
+  <data name="LockedDate" xml:space="preserve">
+    <value>Locked Date</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Mode</value>
+    <comment>Access Level Mode</comment>
+  </data>
+  <data name="Section" xml:space="preserve">
+    <value>Section</value>
+    <comment>Access Level Section</comment>
+  </data>
+  <data name="SectionDescription" xml:space="preserve">
+    <value>Section Description</value>
+  </data>
+  <data name="SectionID" xml:space="preserve">
+    <value>Section ID</value>
+  </data>
+  <data name="Object" xml:space="preserve">
+    <value>Object</value>
+    <comment>Access Level Object</comment>
+  </data>
+  <data name="RecordID" xml:space="preserve">
+    <value>Record ID</value>
+  </data>
+  <data name="Screen" xml:space="preserve">
+    <value>Screen</value>
+    <comment>Access Level Screen</comment>
+  </data>
+  <data name="ScreenAccessControlBrowse" xml:space="preserve">
+    <value>Access Control Browse Screen</value>
+  </data>
+  <data name="ScreenAccessControlEntry" xml:space="preserve">
+    <value>Access Control Entry Screen</value>
+  </data>
+  <data name="ScreenAudit" xml:space="preserve">
+    <value>Audit Screen</value>
+  </data>
+  <data name="ScreenBrowse" xml:space="preserve">
+    <value>Browse Screen</value>
+  </data>
+  <data name="ScreenCompanyAudit" xml:space="preserve">
+    <value>Company Audit Screen</value>
+  </data>
+  <data name="ScreenCompanyBrowse" xml:space="preserve">
+    <value>Company Browse Screen</value>
+  </data>
+  <data name="ScreenCompanyEntry" xml:space="preserve">
+    <value>Company Entry Screen</value>
+  </data>
+  <data name="ScreenEntry" xml:space="preserve">
+    <value>Entry Screen</value>
+  </data>
+  <data name="ScreenError" xml:space="preserve">
+    <value>Issue Page</value>
+  </data>
+  <data name="ScreenLockingBrowse" xml:space="preserve">
+    <value>Locking Browse Screen</value>
+  </data>
+  <data name="ScreenMasterCountryAudit" xml:space="preserve">
+    <value>Master Country Audit Screen</value>
+  </data>
+  <data name="ScreenMasterCountryBrowse" xml:space="preserve">
+    <value>Master Country Browse Screen</value>
+  </data>
+  <data name="ScreenMasterCountryEntry" xml:space="preserve">
+    <value>Master Country Entry Screen</value>
+  </data>
+  <data name="ScreenMasterCurrencyAudit" xml:space="preserve">
+    <value>Master Currency Audit Screen</value>
+  </data>
+  <data name="ScreenMasterCurrencyBrowse" xml:space="preserve">
+    <value>Master Currency Browse Screen</value>
+  </data>
+  <data name="ScreenMasterCurrencyEntry" xml:space="preserve">
+    <value>Master Currency Entry Screen</value>
+  </data>
+  <data name="ScreenMasterUserGroupAudit" xml:space="preserve">
+    <value>Master User Group Audit Screen</value>
+  </data>
+  <data name="ScreenMasterUserGroupBrowse" xml:space="preserve">
+    <value>Master User Group Browse Screen</value>
+  </data>
+  <data name="ScreenMasterUserGroupEntry" xml:space="preserve">
+    <value>Master User Group Entry Screen</value>
+  </data>
+  <data name="ScreenUserAudit" xml:space="preserve">
+    <value>User Audit Screen</value>
+  </data>
+  <data name="ScreenUserBrowse" xml:space="preserve">
+    <value>User Browse Screen</value>
+  </data>
+  <data name="ScreenUserEntry" xml:space="preserve">
+    <value>User Entry Screen</value>
+  </data>
+  <data name="ScreenUserGroupAudit" xml:space="preserve">
+    <value>User &amp; Group Audit Screen</value>
+  </data>
+  <data name="ScreenUserGroupBrowse" xml:space="preserve">
+    <value>User &amp; Group Section</value>
+  </data>
+  <data name="ScreenUserGroupEntry" xml:space="preserve">
+    <value>User &amp; Group Entry Screen</value>
+  </data>
+  <data name="ScreenUserSectionOwnerAudit" xml:space="preserve">
+    <value>User &amp; Section Owner Audit Screen</value>
+  </data>
+  <data name="ScreenUserSectionOwnerBrowse" xml:space="preserve">
+    <value>User &amp; Section Owner Section</value>
+  </data>
+  <data name="ScreenUserSectionOwnerEntry" xml:space="preserve">
+    <value>User &amp; Section Owner Entry Screen</value>
+  </data>
+  <data name="SearchFunctions" xml:space="preserve">
+    <value>Search Functions</value>
+  </data>
+  <data name="SearchPanel" xml:space="preserve">
+    <value>Search Panel</value>
+  </data>
+  <data name="SearchUserGroup" xml:space="preserve">
+    <value>Search User or Group</value>
+  </data>
+  <data name="Seq" xml:space="preserve">
+    <value>Seq</value>
+  </data>
+  <data name="SequenceNo" xml:space="preserve">
+    <value>Sequence No.</value>
+  </data>
+  <data name="ShortName" xml:space="preserve">
+    <value>Short Name</value>
+  </data>
+  <data name="SpecialCode" xml:space="preserve">
+    <value>Special Code</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="UserGroupID" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="UserGroupName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="UserGroups" xml:space="preserve">
+    <value>Users / Groups</value>
+  </data>
+  <data name="UserGroupType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>User ID</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>User Name</value>
+  </data>
+  <data name="ViewMode" xml:space="preserve">
+    <value>View Mode</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="ButtonForgotPassword" xml:space="preserve">
+    <value>Forgot Password</value>
+  </data>
+  <data name="ButtonLogin" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="ButtonResetPassword" xml:space="preserve">
+    <value>Reset Password</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Change Password</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Confirm New Password</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>New Password</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="ScreenChangePassword" xml:space="preserve">
+    <value>Change Password</value>
+  </data>
+  <data name="ScreenLogin" xml:space="preserve">
+    <value>Login Screen</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>Welcome</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="ButtonEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="ButtonNoParent" xml:space="preserve">
+    <value>No Parent</value>
+  </data>
+  <data name="Menus" xml:space="preserve">
+    <value>Menus</value>
+  </data>
+  <data name="NavigateUrl" xml:space="preserve">
+    <value>Navigate Url</value>
+  </data>
+  <data name="Parent" xml:space="preserve">
+    <value>Parent</value>
+  </data>
+  <data name="ScreenMenuAudit" xml:space="preserve">
+    <value>Menu Audit Screen</value>
+  </data>
+  <data name="ScreenMenuBrowse" xml:space="preserve">
+    <value>Menu Browse Screen</value>
+  </data>
+  <data name="ScreenMenuEntry" xml:space="preserve">
+    <value>Menu Entry Screen</value>
+  </data>
+  <data name="ScreenSubMenuBrowse" xml:space="preserve">
+    <value>Sub Menu Section</value>
+  </data>
+  <data name="Target" xml:space="preserve">
+    <value>Target</value>
+  </data>
+  <data name="ScreenMasterPortAudit" xml:space="preserve">
+    <value>Master Port Audit Screen</value>
+  </data>
+  <data name="ScreenMasterPortBrowse" xml:space="preserve">
+    <value>Master Port Browse Screen</value>
+  </data>
+  <data name="ScreenMasterPortEntry" xml:space="preserve">
+    <value>Master Port Entry Screen</value>
+  </data>
+  <data name="DropDownSelectOneRecord" xml:space="preserve">
+    <value>(select)</value>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="ButtonPrint" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="ConnPassword" xml:space="preserve">
+    <value>Conn Password</value>
+  </data>
+  <data name="ConnUserID" xml:space="preserve">
+    <value>Conn User ID</value>
+  </data>
+  <data name="Database" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="Remarks" xml:space="preserve">
+    <value>Remarks</value>
+  </data>
+  <data name="ScreenHistory" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="ScreenServerSetup" xml:space="preserve">
+    <value>Server Setup</value>
+  </data>
+  <data name="ScreenDisableUserAccess" xml:space="preserve">
+    <value>Mass User Access Screen</value>
+  </data>
+  <data name="Server" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="StatusField" xml:space="preserve">
+    <value>Status Field</value>
+  </data>
+  <data name="StatusInactiveValue" xml:space="preserve">
+    <value>Status Inactive Value</value>
+  </data>
+  <data name="SystemDesc" xml:space="preserve">
+    <value>System Desc</value>
+  </data>
+  <data name="TableName" xml:space="preserve">
+    <value>Table Name</value>
+  </data>
+  <data name="UserIDField" xml:space="preserve">
+    <value>User ID Field</value>
+  </data>
+  <data name="ConnStatus" xml:space="preserve">
+    <value>Conn Status</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>FAILED</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OldStatusValue" xml:space="preserve">
+    <value>Old Status Value</value>
+  </data>
+  <data name="UserIDValue" xml:space="preserve">
+    <value>User ID Value</value>
+  </data>
+  <data name="DisableAccount" xml:space="preserve">
+    <value>Disable Account(s)</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Select All</value>
+  </data>
+  <data name="DeselectAll" xml:space="preserve">
+    <value>Deselect All</value>
+  </data>
+  <data name="ButtonUpdateConnStatus" xml:space="preserve">
+    <value>Update Conn Status</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="ButtonUserAccountStatus" xml:space="preserve">
+    <value>User Account Status</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+  <data name="AccountStatus" xml:space="preserve">
+    <value>Account Status</value>
+  </data>
+  <data name="ButtonUserAccess" xml:space="preserve">
+    <value>User Access</value>
+  </data>
+  <data name="ScreenSystemUserBrowse" xml:space="preserve">
+    <value>System User Browse</value>
+  </data>
+  <data name="ButtonReactivateUser" xml:space="preserve">
+    <value>Reactivate User</value>
+  </data>
+  <data name="ExistingUser" xml:space="preserve">
+    <value>Existing User</value>
+  </data>
+  <data name="NewUserInformation" xml:space="preserve">
+    <value>New User Information</value>
+  </data>
+  <data name="ScreenCopyProfile" xml:space="preserve">
+    <value>Copy Profile</value>
+  </data>
+  <data name="LoginTitle" xml:space="preserve">
+    <value>User Access Management</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="Approval" xml:space="preserve">
+    <value>Activate</value>
+  </data>
+  <data name="ButtonApproveAll" xml:space="preserve">
+    <value>Activate Selected</value>
+  </data>
+  <data name="ButtonRejectAll" xml:space="preserve">
+    <value>Reject Selected</value>
+  </data>
+  <data name="Company" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="RequestType" xml:space="preserve">
+    <value>Request Type</value>
+  </data>
+  <data name="ScreenApprovalBrowse" xml:space="preserve">
+    <value>Activation Browse Screen</value>
+  </data>
+  <data name="UserNameUserID" xml:space="preserve">
+    <value>User Name (User ID)</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="Approver" xml:space="preserve">
+    <value>Approver</value>
+  </data>
+  <data name="Delegatee" xml:space="preserve">
+    <value>Delegatee</value>
+  </data>
+  <data name="DelegatePeriodFrom" xml:space="preserve">
+    <value>Delegation Period From</value>
+  </data>
+  <data name="DelegatePeriodTo" xml:space="preserve">
+    <value>Delegation Period To</value>
+  </data>
+  <data name="ScreenDelegationBrowse" xml:space="preserve">
+    <value>Approver Delegation Browse Screen</value>
+  </data>
+  <data name="ApprovalCondition" xml:space="preserve">
+    <value>Activation Condition</value>
+  </data>
+  <data name="Approver1" xml:space="preserve">
+    <value>Application Owner</value>
+  </data>
+  <data name="Approver2" xml:space="preserve">
+    <value>Approver 2</value>
+  </data>
+  <data name="EmployeeID" xml:space="preserve">
+    <value>Employee ID</value>
+  </data>
+  <data name="UserAccount" xml:space="preserve">
+    <value>User Account</value>
+  </data>
+  <data name="ApprovalRemark" xml:space="preserve">
+    <value>Activation Remark</value>
+  </data>
+  <data name="ApprovalStatus" xml:space="preserve">
+    <value>Activation Status</value>
+  </data>
+  <data name="NotSent" xml:space="preserve">
+    <value>Not Sent</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Rejected</value>
+  </data>
+  <data name="ViewUserList" xml:space="preserve">
+    <value>View User List</value>
+  </data>
+  <data name="Approver1Date" xml:space="preserve">
+    <value>Approval Date</value>
+  </data>
+  <data name="Approver1Remark" xml:space="preserve">
+    <value>Application Owner Remark</value>
+  </data>
+  <data name="Approver2Date" xml:space="preserve">
+    <value>Approver 2 Date</value>
+  </data>
+  <data name="Approver2Remark" xml:space="preserve">
+    <value>Approver 2 Remark</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Submit</value>
+  </data>
+  <data name="Acknowledge" xml:space="preserve">
+    <value>Acknowledge</value>
+  </data>
+  <data name="DateFrom" xml:space="preserve">
+    <value>Date From</value>
+  </data>
+  <data name="DateTo" xml:space="preserve">
+    <value>Date To</value>
+  </data>
+  <data name="ScreenApprovalSummary" xml:space="preserve">
+    <value>Activation Summary</value>
+  </data>
+  <data name="ApprovalInformation" xml:space="preserve">
+    <value>Activation Information</value>
+  </data>
+  <data name="MasterApprovalSettings" xml:space="preserve">
+    <value>Master Activation Settings</value>
+  </data>
+  <data name="AccessControl" xml:space="preserve">
+    <value>Access Control</value>
+  </data>
+  <data name="ApprovalSummary" xml:space="preserve">
+    <value>Activation Summary</value>
+  </data>
+  <data name="Delegation" xml:space="preserve">
+    <value>Delegation</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="LockingBrowse" xml:space="preserve">
+    <value>Locking Browse</value>
+  </data>
+  <data name="MassUserAccess" xml:space="preserve">
+    <value>Mass User Access</value>
+  </data>
+  <data name="ServerSetup" xml:space="preserve">
+    <value>Server Setup</value>
+  </data>
+  <data name="SystemUserBrowse" xml:space="preserve">
+    <value>System User Browse</value>
+  </data>
+  <data name="UserBrowse" xml:space="preserve">
+    <value>User Browse</value>
+  </data>
+  <data name="UserGroup" xml:space="preserve">
+    <value>User Group</value>
+  </data>
+  <data name="ButtonDisable" xml:space="preserve">
+    <value>Disable</value>
+  </data>
+  <data name="DeleteAccount" xml:space="preserve">
+    <value>Delete Account(s)</value>
+  </data>
+  <data name="ButtonInactive" xml:space="preserve">
+    <value>Deactivate User</value>
+  </data>
+  <data name="EmployeeName" xml:space="preserve">
+    <value>Employee Name</value>
+  </data>
+  <data name="JoinedDate" xml:space="preserve">
+    <value>Joined Date</value>
+  </data>
+  <data name="OrgStructCode" xml:space="preserve">
+    <value>Company Code</value>
+  </data>
+  <data name="OrgStructName" xml:space="preserve">
+    <value>Company Name</value>
+  </data>
+  <data name="PseudoID" xml:space="preserve">
+    <value>Pseudo ID</value>
+  </data>
+  <data name="ScreenMasterOrgStructBrowse" xml:space="preserve">
+    <value>Company Browse Screen</value>
+  </data>
+  <data name="ScreenMasterOrgStructEntry" xml:space="preserve">
+    <value>Company Entry Screen</value>
+  </data>
+  <data name="ScreenMasterOrgStructAudit" xml:space="preserve">
+    <value>Company Audit Screen</value>
+  </data>
+  <data name="ParentOrgStruct" xml:space="preserve">
+    <value>Parent Structure</value>
+  </data>
+  <data name="Level" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="ScreenEmployeeAudit" xml:space="preserve">
+    <value>Employee Audit Screen</value>
+  </data>
+  <data name="ScreenEmployeeBrowse" xml:space="preserve">
+    <value>Employee Browse Screen</value>
+  </data>
+  <data name="ScreenEmployeeEntry" xml:space="preserve">
+    <value>Employee Entry Screen</value>
+  </data>
+  <data name="Primary" xml:space="preserve">
+    <value>Primary</value>
+  </data>
+  <data name="ScreenEmployeeEmailBrowse" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="EffectiveDate" xml:space="preserve">
+    <value>Effective Date</value>
+  </data>
+  <data name="RequestedEffectiveDate" xml:space="preserve">
+    <value>Requested Effective Date</value>
+  </data>
+  <data name="PhoneNo" xml:space="preserve">
+    <value>Phone No</value>
+  </data>
+  <data name="User_GroupID" xml:space="preserve">
+    <value>User / Group ID</value>
+  </data>
+  <data name="User_GroupName" xml:space="preserve">
+    <value>User / Group Name</value>
+  </data>
+  <data name="UserIDFormat" xml:space="preserve">
+    <value>User ID Format</value>
+  </data>
+  <data name="Department" xml:space="preserve">
+    <value>Department</value>
+  </data>
+  <data name="Ext" xml:space="preserve">
+    <value>Ext</value>
+  </data>
+  <data name="Floor" xml:space="preserve">
+    <value>Floor</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="ReportingTo" xml:space="preserve">
+    <value>Reporting To</value>
+  </data>
+  <data name="UserAccessControl" xml:space="preserve">
+    <value>User Access Control</value>
+  </data>
+  <data name="AppDesc" xml:space="preserve">
+    <value>Application Owner</value>
+  </data>
+  <data name="SystemOwner" xml:space="preserve">
+    <value>Application Owner</value>
+  </data>
+  <data name="ScreenSystemEntry" xml:space="preserve">
+    <value>System Entry</value>
+  </data>
+  <data name="ScreenDepartmentSelectionBrowse" xml:space="preserve">
+    <value>Department Selection Browse</value>
+  </data>
+  <data name="ADAccount" xml:space="preserve">
+    <value>AD Account</value>
+  </data>
+  <data name="HOD" xml:space="preserve">
+    <value>HOD</value>
+  </data>
+  <data name="PositionDescription" xml:space="preserve">
+    <value>Position Dscpt</value>
+  </data>
+  <data name="PositionType" xml:space="preserve">
+    <value>Position Type</value>
+  </data>
+  <data name="SameAccessAs" xml:space="preserve">
+    <value>Same Access as</value>
+  </data>
+  <data name="TemplateURL" xml:space="preserve">
+    <value>Template URL</value>
+  </data>
+  <data name="UserRole" xml:space="preserve">
+    <value>User Role</value>
+  </data>
+  <data name="ScreenMasterUserRoleAudit" xml:space="preserve">
+    <value>Master User Role Audit Screen</value>
+  </data>
+  <data name="ScreenMasterUserRoleBrowse" xml:space="preserve">
+    <value>Master User Role Browse Screen</value>
+  </data>
+  <data name="ScreenMasterUserRoleEntry" xml:space="preserve">
+    <value>Master User Role Entry Screen</value>
+  </data>
+  <data name="JoinedDateFrom" xml:space="preserve">
+    <value>Joined Date From</value>
+  </data>
+  <data name="JoinedDateTo" xml:space="preserve">
+    <value>Joined Date To</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Modify</value>
+  </data>
+  <data name="RequesterBy" xml:space="preserve">
+    <value>Request By</value>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>ConnectionFailed</value>
+  </data>
+  <data name="ScreenRequesterDelegationBrowse" xml:space="preserve">
+    <value>Requester Delegation Browse Screen</value>
+  </data>
+  <data name="Requester" xml:space="preserve">
+    <value>Requester</value>
+  </data>
+  <data name="CreateRCSAccount" xml:space="preserve">
+    <value>Create RCS Account.</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value> Full Name:</value>
+  </data>
+  <data name="RequestID" xml:space="preserve">
+    <value>Request ID</value>
+  </data>
+  <data name="LoginName" xml:space="preserve">
+    <value>Login Name</value>
+  </data>
+  <data name="ScreenRequesterDelegationAudit" xml:space="preserve">
+    <value>Requester Delegation Audit Screen</value>
+  </data>
+  <data name="ScreenOutstandingRequestBrowse" xml:space="preserve">
+    <value>Outstanding Request Browse Screen</value>
+  </data>
+  <data name="DefaultSystem" xml:space="preserve">
+    <value>Default System</value>
+  </data>
+  <data name="EmployeeModule" xml:space="preserve">
+    <value>Employee Module</value>
+  </data>
+  <data name="HowToApprove" xml:space="preserve">
+    <value>How to Approve / Reject</value>
+  </data>
+  <data name="HowToCreateNewRequest" xml:space="preserve">
+    <value>How to create New Access Request</value>
+  </data>
+  <data name="HowToDelegation" xml:space="preserve">
+    <value>How to create delegation</value>
+  </data>
+  <data name="HowToModifyRequest" xml:space="preserve">
+    <value>How to create Modify / Deactivate Access Request</value>
+  </data>
+  <data name="HowToNotSubmitted" xml:space="preserve">
+    <value>How to modify [Not Submitted] Request</value>
+  </data>
+  <data name="HowToPrint" xml:space="preserve">
+    <value>How to print Approval Form</value>
+  </data>
+  <data name="HowToReactivateRequest" xml:space="preserve">
+    <value>How to create Reactivation Access Request</value>
+  </data>
+  <data name="HowToRejected" xml:space="preserve">
+    <value>How to modify [Rejected] Request</value>
+  </data>
+  <data name="HR" xml:space="preserve">
+    <value>HR</value>
+  </data>
+  <data name="OutstandingRequest" xml:space="preserve">
+    <value>Outstanding Request</value>
+  </data>
+  <data name="ScreenHelpBrowse" xml:space="preserve">
+    <value>Help Browse Screen</value>
+  </data>
+  <data name="CreateTravelAccount" xml:space="preserve">
+    <value>Create Travel Account.</value>
+  </data>
+  <data name="RequestForm" xml:space="preserve">
+    <value>Request Form</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="AdminStatus" xml:space="preserve">
+    <value>Admin Status</value>
+  </data>
+  <data name="CorpSecStatus" xml:space="preserve">
+    <value>Corp. Sec. Status</value>
+  </data>
+  <data name="FormStatus" xml:space="preserve">
+    <value>Form Status</value>
+  </data>
+  <data name="ITStatus" xml:space="preserve">
+    <value>IT Status</value>
+  </data>
+  <data name="ScreenRequestItemBrowse" xml:space="preserve">
+    <value>Item Request Browse</value>
+  </data>
+  <data name="Owner" xml:space="preserve">
+    <value>Owner</value>
+  </data>
+  <data name="ApprovalManager" xml:space="preserve">
+    <value>Approval Manager</value>
+  </data>
+  <data name="ItemCategory" xml:space="preserve">
+    <value>Item Category</value>
+  </data>
+  <data name="ItemColumn" xml:space="preserve">
+    <value>Item Column</value>
+  </data>
+  <data name="ItemControlType" xml:space="preserve">
+    <value>Item Control Type</value>
+  </data>
+  <data name="ItemForm" xml:space="preserve">
+    <value>Item Form</value>
+  </data>
+  <data name="ItemProvider" xml:space="preserve">
+    <value>Item Provider</value>
+  </data>
+  <data name="Remark_External" xml:space="preserve">
+    <value>Remark External</value>
+  </data>
+  <data name="Remark_Internal" xml:space="preserve">
+    <value>Remark Internal</value>
+  </data>
+  <data name="ScreenItemAudit" xml:space="preserve">
+    <value>Item Audit</value>
+  </data>
+  <data name="ScreenItemBrowse" xml:space="preserve">
+    <value>Item Browse</value>
+  </data>
+  <data name="ScreenItemCategoryAudit" xml:space="preserve">
+    <value>Item Category Audit</value>
+  </data>
+  <data name="ScreenItemCategoryBrowse" xml:space="preserve">
+    <value>Item Category Browse</value>
+  </data>
+  <data name="ScreenItemCategoryEntry" xml:space="preserve">
+    <value>Item Category Entry</value>
+  </data>
+  <data name="ScreenItemEntry" xml:space="preserve">
+    <value>Item Entry</value>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>Total Quantity</value>
+  </data>
+  <data name="OnBoardingForm" xml:space="preserve">
+    <value>On-boarding form</value>
+  </data>
+  <data name="Handler" xml:space="preserve">
+    <value>Handler</value>
+  </data>
+  <data name="Mandatory" xml:space="preserve">
+    <value>Mandatory</value>
+  </data>
+  <data name="ScreenMasterExitClearanceChecklistAudit" xml:space="preserve">
+    <value>Master Exit Clearance Checklist Audit Screen</value>
+  </data>
+  <data name="ScreenMasterExitClearanceChecklistBrowse" xml:space="preserve">
+    <value>Master Exit Clearance Checklist Browse Screen</value>
+  </data>
+  <data name="ScreenMasterExitClearanceChecklistEntry" xml:space="preserve">
+    <value>Master Exit Clearance Checklist Entry Screen</value>
+  </data>
+  <data name="HRStatus" xml:space="preserve">
+    <value>HR Status</value>
+  </data>
+  <data name="LastDayofService" xml:space="preserve">
+    <value>Last Day of Service</value>
+  </data>
+  <data name="Supervisor" xml:space="preserve">
+    <value>Supervisor</value>
+  </data>
+  <data name="SupervisorStatus" xml:space="preserve">
+    <value>Supervisor Status</value>
+  </data>
+  <data name="ScreenExitClearanceBrowse" xml:space="preserve">
+    <value>Exit Clearance Browse Screen</value>
+  </data>
+  <data name="ScreenExitClearanceEntry" xml:space="preserve">
+    <value>Exit Clearance Entry Screen</value>
+  </data>
+  <data name="OfficialLastDate" xml:space="preserve">
+    <value>Official Last Date</value>
+  </data>
+  <data name="PhysicalLastDate" xml:space="preserve">
+    <value>Physical Last Date</value>
+  </data>
+  <data name="HandoverForm" xml:space="preserve">
+    <value>Handover Form</value>
+  </data>
+  <data name="ScreenHandoverItemBrowse" xml:space="preserve">
+    <value>Handover Item Browse Screen</value>
+  </data>
+  <data name="ScreenHandoverItemEntry" xml:space="preserve">
+    <value>Handover Item Entry Screen</value>
+  </data>
+  <data name="ScreenRequestFormSelectionBrowse" xml:space="preserve">
+    <value>Request Form Selection Browse</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="ItemDescription" xml:space="preserve">
+    <value>Item Description</value>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>No.</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="ScreenHandoverItemAudit" xml:space="preserve">
+    <value>Handover Item Audit Screen</value>
+  </data>
+  <data name="ScreenRequestItemAudit" xml:space="preserve">
+    <value>Item Request Audit</value>
+  </data>
+  <data name="ScreenRequestItemEntry" xml:space="preserve">
+    <value>Item Request Entry</value>
+  </data>
+  <data name="BusinessApplications" xml:space="preserve">
+    <value>Business Application(s)</value>
+  </data>
+  <data name="ItemRequestAppsApply" xml:space="preserve">
+    <value>You have chosen the following Business Apploication(s) to be installed. Please apply for access-control for each application.</value>
+  </data>
+  <data name="ItemRemark" xml:space="preserve">
+    <value>Item Remark</value>
+  </data>
+  <data name="StatusRemark" xml:space="preserve">
+    <value>Status Remark</value>
+  </data>
+  <data name="ItemProviderCode" xml:space="preserve">
+    <value>Item Provider Code</value>
+  </data>
+  <data name="ItemProviderDescription" xml:space="preserve">
+    <value>Item Provider Description</value>
+  </data>
+  <data name="UserItemProviderSection" xml:space="preserve">
+    <value>User &amp; Item Provider Section</value>
+  </data>
+  <data name="CommencementDate" xml:space="preserve">
+    <value>Commencement Date</value>
+  </data>
+  <data name="Fulfilled" xml:space="preserve">
+    <value>Fulfilled</value>
+  </data>
+</root>

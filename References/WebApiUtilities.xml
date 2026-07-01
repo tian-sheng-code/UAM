@@ -1,0 +1,212 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WebApiUtilities</name>
+    </assembly>
+    <members>
+        <member name="P:WebApiUtilities.WebApiManager.SessionTimeoutEnabled">
+            <summary>
+            Get or Set property to indicate whether Access Token will be auto refresh when its Refresh Token is expired. Default value is set to <see langword="false"/>.
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.OAuthUrl">
+            <summary>
+            Get the current OAuth Url
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.Username">
+            <summary>
+            Get the current Username
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.Password">
+            <summary>
+            Get the current Password
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.ClientId">
+            <summary>
+            Get the current Client ID 
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.ClientSecret">
+            <summary>
+            Get teh current Client Secret Key
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.LastHttpIsSuccessful">
+            <summary>
+            Get the status of the last WebApi call. Return <see langword="true"/> if successful and <see langword="false"/> if error occurs.
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.LastHttpStatusCode">
+            <summary>
+            Get the <see cref="T:System.Net.HttpStatusCode"/> returned from the last WebApi request
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.LastHttpStatusDescription">
+            <summary>
+            Get the <see cref="P:RestSharp.RestResponseBase.StatusDescription"/> returned from the last WebApi request
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.LastErrorContent">
+            <summary>
+            Get the <see cref="P:RestSharp.RestResponseBase.Content"/> returned from the last WebApi request. 
+            If request is successfull without any error the returned value is empty string.
+            </summary>
+        </member>
+        <member name="P:WebApiUtilities.WebApiManager.SessionExpired">
+            <summary>
+            Get the Refresh Token expiry status. SessionExpired is <see langword="true"/> if Refresh Token has expired and <see langword="false"/> if Refresh Token is
+            stil valid. When SessionExpired is <see langword="true"/> you should call one of the ConfigureWebApi method to setup for new Oauth Token request. 
+            </summary>
+        </member>
+        <member name="T:WebApiUtilities.WebApiManager.GrantTypeEnum">
+            <summary>
+            <see langword="enum"/> for OAuth grant_type. 
+            <para>Valid value for <see langword="GrantType"/> is <see langword="'password'"/> or <see langword="'client_credentials'" /></para>
+            </summary>
+        </member>
+        <member name="F:WebApiUtilities.WebApiManager.GrantTypeEnum.password">
+            <summary>
+            OAuth Password Grant Type
+            </summary>
+        </member>
+        <member name="F:WebApiUtilities.WebApiManager.GrantTypeEnum.client_credentials">
+            <summary>
+            OAuth Client_Credentails Grant Type
+            </summary>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.IsConfigured">
+            <summary>
+            Check if all the required properties such as OAuth Url, Username, Password, ClientId and ClientSecret are setup.
+            Return <see langword="true"/> if properties are setup and <see langword="false"/> if required properties for the Grant Type is not setup.
+            </summary>
+            <returns>boolean</returns>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.ConfigureWebApiClientPassword(System.String,System.String,System.String,System.String)">
+            <summary>
+            Configure properties required to get OAuth Token using 'password' grant_type. 
+            </summary>
+            <param name="OAuthResourceUrl">Url of the OAuth Resourece Server</param>
+            <param name="UserId">User's ID</param>
+            <param name="Password">User's password</param>
+            <param name="ClientId">Client ID</param>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.ConfigureWebApiClientCredentials(System.String,System.String,System.String,System.String)">
+            <summary>
+            Configure properties required to get OAuth Token using 'client_credentials' grant_type.
+            </summary>
+            <param name="OAuthResourceUrl"></param>
+            <param name="UserId"></param>
+            <param name="ClientId">Client Id</param>
+            <param name="ClientSecret">Secret Key assigned to the Client Id</param>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.ConfigureWebApi(System.String,System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            Configure properties required to get OAuth Token based on the <paramref name="GrantType"/> specified.
+            <para>Valid value for <paramref name="GrantType"/> is <see langword="'password'"/> or <see langword="'client_credentials'" /></para>
+            </summary>
+            <param name="OAuthResourceUrl"></param>
+            <param name="UserId"></param>
+            <param name="Password"></param>
+            <param name="ClientId"></param>
+            <param name="ClientSecret"></param>
+            <param name="GrantType"></param>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.ResetToken">
+            <summary>
+            To clear and reset the OAuth Token and Refresh Token.
+            </summary>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.ResetCredentials">
+            <summary>
+            To clear the ClientId, ClientSecret, Username and Password setting.
+            </summary>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.InvokeAnonymousWebApi``1(System.String,RestSharp.Method,System.Collections.Generic.Dictionary{System.String,System.String},System.Collections.Generic.Dictionary{System.String,System.String},System.String)">
+            <summary>
+            Use this method to call WebApi that allows Anonymous or does require an OAuth Token.
+            <para><paramref name="ResourceUrl"/>: Specific the WebApi Url </para>
+            <para><paramref name="HttpMethod"/>: HTTP Method to use when calling the WebApi </para>
+            <para><paramref name="HttpHeaderParam"/>: Contain the HTTP Header in a List of string value pair dictionary object</para>
+            <para><paramref name="RequestQueryData"/>: Contain the WebApi Query string in a List of string value pair dictionary object</para>
+            <para><paramref name="RequestBodyData"/>: The request Body must be in Json format</para>
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="ResourceUrl"></param>
+            <param name="HttpMethod"></param>
+            <param name="HttpHeaderParam"></param>
+            <param name="RequestQueryData"></param>
+            <param name="RequestBodyData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.InvokeWebApi``1(System.String,RestSharp.Method,System.Collections.Generic.Dictionary{System.String,System.String},System.Collections.Generic.Dictionary{System.String,System.String},System.String)">
+            <summary>
+            Use this method to call a secured WebApi that requires an OAuth Token.
+            <para><paramref name="ResourceUrl"/>: Specific the WebApi Url </para>
+            <para><paramref name="HttpMethod"/>: HTTP Method to use when calling the WebApi </para>
+            <para><paramref name="HttpHeaderParam"/>: Contain the HTTP Header in a List of string value pair dictionary object</para>
+            <para><paramref name="RequestQueryData"/>: Contain the WebApi Query string in a List of string value pair dictionary object</para>
+            <para><paramref name="RequestBodyData"/>: The request Body must be in Json format</para>
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="ResourceUrl"></param>
+            <param name="HttpMethod"></param>
+            <param name="HttpHeaderParam"></param>
+            <param name="RequestQueryData"></param>
+            <param name="RequestBodyData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.InvokeSendFileWebApi``1(System.String,RestSharp.Method,System.Collections.Generic.Dictionary{System.String,System.Object},System.String,System.String)">
+            <summary>
+            Use this method to call AttachmentWebApi to upload file.
+            <para><paramref name="ResourceUrl"/>: Specific the WebApi Url </para>
+            <para><paramref name="HttpMethod"/>: HTTP POST or PUT Method when calling the WebApi </para>
+            <para><paramref name="HttpParameters"/>: Contain the HTTP Parameters in a Dictionary of String and Object pair </para>
+            <para><paramref name="ParameterName"/>: The Web Api endpoint parameter name </para>
+            <para><paramref name="FileFullPath"/>: Full path of the file to be sent </para>
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="ResourceUrl"></param>
+            <param name="HttpMethod"></param>
+            <param name="HttpParameters"></param>
+            <param name="ParameterName"></param>
+            <param name="FileFullPath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.InvokeWebApiWithAccessToken``1(System.String,System.String,RestSharp.Method,System.Collections.Generic.Dictionary{System.String,System.String},System.Collections.Generic.Dictionary{System.String,System.String},System.String)">
+            <summary>
+            Use this method to call a secured WebApi with an acquired Access Token. 
+            <para><paramref name="AccessToken"/>: OAuth Access Token</para>
+            <para><paramref name="ResourceUrl"/>: Specific the WebApi Url </para>
+            <para><paramref name="HttpMethod"/>: HTTP Method to use when calling the WebApi </para>
+            <para><paramref name="HttpHeaderParam"/>: Contain the HTTP Header in a List of string value pair dictionary object</para>
+            <para><paramref name="RequestQueryData"/>: Contain the WebApi Query string in a List of string value pair dictionary object</para>
+            <para><paramref name="RequestBodyData"/>: The request Body must be in Json format</para>
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="AccessToken"></param>
+            <param name="ResourceUrl"></param>
+            <param name="HttpMethod"></param>
+            <param name="HttpHeaderParam"></param>
+            <param name="RequestQueryData"></param>
+            <param name="RequestBodyData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebApiUtilities.WebApiManager.InvokeWebApiDownloadFile(System.String,RestSharp.Method,System.String,System.String)">
+            <summary>
+            Use this method to call Attachment WebApi to download file content.
+            <para><paramref name="ResourceUrl"/>: Specific the WebApi Url </para>
+            <para><paramref name="HttpMethod"/>: HTTP Method to use when calling the WebApi </para>
+            <para><paramref name="FileName"/>: Name of the file stored in Attachment WebApi database</para>
+            <para><paramref name="Guid"/>: Unique GUID string identifying the file content stored in Attachment WebApi database</para>
+            </summary>
+            <param name="ResourceUrl"></param>
+            <param name="HttpMethod"></param>
+            <param name="FileName"></param>
+            <param name="Guid"></param>
+            <returns></returns>        
+        </member>
+    </members>
+</doc>

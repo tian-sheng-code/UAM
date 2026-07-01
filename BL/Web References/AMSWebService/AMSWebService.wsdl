@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://tempuri.org/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GetAssetList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrSearch" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrCategoryCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAssetListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAssetListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCompanyList">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetCompanyListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCompanyListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeployAsset">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrAssetID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrDeployedToApps" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrLocationID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrDeployedToEmpID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrDeployedToEmpName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeployAssetResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DeployAssetResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReturnAsset">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrAssetID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrDeployedToApps" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReturnAssetResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ReturnAssetResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetAssetListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAssetList" />
+  </wsdl:message>
+  <wsdl:message name="GetAssetListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAssetListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCompanyListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCompanyList" />
+  </wsdl:message>
+  <wsdl:message name="GetCompanyListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCompanyListResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeployAssetSoapIn">
+    <wsdl:part name="parameters" element="tns:DeployAsset" />
+  </wsdl:message>
+  <wsdl:message name="DeployAssetSoapOut">
+    <wsdl:part name="parameters" element="tns:DeployAssetResponse" />
+  </wsdl:message>
+  <wsdl:message name="ReturnAssetSoapIn">
+    <wsdl:part name="parameters" element="tns:ReturnAsset" />
+  </wsdl:message>
+  <wsdl:message name="ReturnAssetSoapOut">
+    <wsdl:part name="parameters" element="tns:ReturnAssetResponse" />
+  </wsdl:message>
+  <wsdl:portType name="AMSWebServiceSoap">
+    <wsdl:operation name="GetAssetList">
+      <wsdl:input message="tns:GetAssetListSoapIn" />
+      <wsdl:output message="tns:GetAssetListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyList">
+      <wsdl:input message="tns:GetCompanyListSoapIn" />
+      <wsdl:output message="tns:GetCompanyListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeployAsset">
+      <wsdl:input message="tns:DeployAssetSoapIn" />
+      <wsdl:output message="tns:DeployAssetSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ReturnAsset">
+      <wsdl:input message="tns:ReturnAssetSoapIn" />
+      <wsdl:output message="tns:ReturnAssetSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="AMSWebServiceSoap" type="tns:AMSWebServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetAssetList">
+      <soap:operation soapAction="http://tempuri.org/GetAssetList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyList">
+      <soap:operation soapAction="http://tempuri.org/GetCompanyList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeployAsset">
+      <soap:operation soapAction="http://tempuri.org/DeployAsset" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReturnAsset">
+      <soap:operation soapAction="http://tempuri.org/ReturnAsset" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="AMSWebServiceSoap12" type="tns:AMSWebServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetAssetList">
+      <soap12:operation soapAction="http://tempuri.org/GetAssetList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyList">
+      <soap12:operation soapAction="http://tempuri.org/GetCompanyList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeployAsset">
+      <soap12:operation soapAction="http://tempuri.org/DeployAsset" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReturnAsset">
+      <soap12:operation soapAction="http://tempuri.org/ReturnAsset" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="AMSWebService">
+    <wsdl:port name="AMSWebServiceSoap" binding="tns:AMSWebServiceSoap">
+      <soap:address location="https://apdb650ihasit01.icofgroup.coe.local/AMS_SIT/AMSwebservice.asmx" />
+    </wsdl:port>
+    <wsdl:port name="AMSWebServiceSoap12" binding="tns:AMSWebServiceSoap12">
+      <soap12:address location="https://apdb650ihasit01.icofgroup.coe.local/AMS_SIT/AMSwebservice.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

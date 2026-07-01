@@ -1,0 +1,342 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessTROnly" xml:space="preserve">
+    <value>Access TR Only</value>
+  </data>
+  <data name="AddRemoveTRConfirmed" xml:space="preserve">
+    <value>Add/Remove TR to/from Confirmed FOREX</value>
+  </data>
+  <data name="AddRemoveTRDraft" xml:space="preserve">
+    <value>Add/Remove TR to/from Draft/Incomplete FOREX</value>
+  </data>
+  <data name="Audit" xml:space="preserve">
+    <value>Audit</value>
+  </data>
+  <data name="AuditReport" xml:space="preserve">
+    <value>Audit Report</value>
+  </data>
+  <data name="Basis" xml:space="preserve">
+    <value>Basis</value>
+  </data>
+  <data name="BLUpdating" xml:space="preserve">
+    <value>B/L Updating</value>
+  </data>
+  <data name="Budget" xml:space="preserve">
+    <value>Budget</value>
+  </data>
+  <data name="BusinessPartner" xml:space="preserve">
+    <value>Business Partner</value>
+  </data>
+  <data name="ConfirmFXTradesDoneWithBank" xml:space="preserve">
+    <value>Confirm FX Trades Done With Bank</value>
+  </data>
+  <data name="ConfirmTR" xml:space="preserve">
+    <value>Confirm TR</value>
+  </data>
+  <data name="ConfirmTRFOREX" xml:space="preserve">
+    <value>Confirm TR FOREX</value>
+  </data>
+  <data name="ContractListing" xml:space="preserve">
+    <value>Contract Listing</value>
+  </data>
+  <data name="ContractTerms" xml:space="preserve">
+    <value>Contract Terms</value>
+  </data>
+  <data name="CopyPC" xml:space="preserve">
+    <value>Copy PC</value>
+  </data>
+  <data name="CopyTR" xml:space="preserve">
+    <value>Copy TR</value>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="CreateFOREX" xml:space="preserve">
+    <value>Create FOREX and FX Trade Done</value>
+  </data>
+  <data name="CreateUpdateTCPC" xml:space="preserve">
+    <value>Create/Update TC/PC</value>
+  </data>
+  <data name="CreateUpdateTR" xml:space="preserve">
+    <value>Create/Update TR</value>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>Currency</value>
+  </data>
+  <data name="DeclareTCPC" xml:space="preserve">
+    <value>Declare Trade Confirmation/Purchase Contract</value>
+  </data>
+  <data name="DefaultTCPC" xml:space="preserve">
+    <value>Default TC/PC</value>
+  </data>
+  <data name="DefaultTR" xml:space="preserve">
+    <value>Default TR</value>
+  </data>
+  <data name="DefaultValueSetup" xml:space="preserve">
+    <value>Default Value Setup</value>
+  </data>
+  <data name="Deleted" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+  <data name="DeleteFOREX" xml:space="preserve">
+    <value>Delete FOREX</value>
+  </data>
+  <data name="DeleteFXTrades" xml:space="preserve">
+    <value>Delete FX Trades Done With Bank</value>
+  </data>
+  <data name="DeleteTCPC" xml:space="preserve">
+    <value>Delete TC/PC</value>
+  </data>
+  <data name="DeleteTR" xml:space="preserve">
+    <value>Delete TR</value>
+  </data>
+  <data name="Department" xml:space="preserve">
+    <value>Department</value>
+  </data>
+  <data name="FOREX" xml:space="preserve">
+    <value>FOREX</value>
+  </data>
+  <data name="FOREXAccessMode" xml:space="preserve">
+    <value>FOREX Access Mode</value>
+  </data>
+  <data name="GenerateDraftTC" xml:space="preserve">
+    <value>GenerateDraftTC</value>
+  </data>
+  <data name="LinkUnlinkConfirmedTRTCPC" xml:space="preserve">
+    <value>Link/Unlink Confirmed TR/TC/PC</value>
+  </data>
+  <data name="LinkUnlinkDraftTC" xml:space="preserve">
+    <value>Link/Unlink Draft TC</value>
+  </data>
+  <data name="Maintenance" xml:space="preserve">
+    <value>Maintenance</value>
+  </data>
+  <data name="Master" xml:space="preserve">
+    <value>Master</value>
+  </data>
+  <data name="MatchUnmatchedQty" xml:space="preserve">
+    <value>Matching Sales &amp; Purchase with Unmatched Qty</value>
+  </data>
+  <data name="OutstandingTR" xml:space="preserve">
+    <value>Outstanding TRs Not Link to FOREX Trade</value>
+  </data>
+  <data name="PaymentTerms" xml:space="preserve">
+    <value>Payment Terms</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="Product" xml:space="preserve">
+    <value>Product</value>
+  </data>
+  <data name="Report" xml:space="preserve">
+    <value>Report</value>
+  </data>
+  <data name="ResetUserPassword" xml:space="preserve">
+    <value>Reset User Password</value>
+  </data>
+  <data name="Setup" xml:space="preserve">
+    <value>Setup</value>
+  </data>
+  <data name="ShipmentSchedule" xml:space="preserve">
+    <value>Shipment Schedule (Export to FPS)</value>
+  </data>
+  <data name="SplitTCPC" xml:space="preserve">
+    <value>Split TC/PC</value>
+  </data>
+  <data name="SplitTR" xml:space="preserve">
+    <value>Split TR</value>
+  </data>
+  <data name="TCPC" xml:space="preserve">
+    <value>TC/PC</value>
+  </data>
+  <data name="ThirdPartyPurchaseReport" xml:space="preserve">
+    <value>Third Party Purchase Report</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>Tools</value>
+  </data>
+  <data name="TR" xml:space="preserve">
+    <value>TR</value>
+  </data>
+  <data name="TradeConcluded" xml:space="preserve">
+    <value>Trade Concluded For ICOF SG</value>
+  </data>
+  <data name="TradeOffice" xml:space="preserve">
+    <value>Trade Office</value>
+  </data>
+  <data name="Trader" xml:space="preserve">
+    <value>Trader</value>
+  </data>
+  <data name="TradeReport" xml:space="preserve">
+    <value>Trade Report</value>
+  </data>
+  <data name="TradeReportAccessMode" xml:space="preserve">
+    <value>Trade Report Access Mode</value>
+  </data>
+  <data name="TradeReportEnquiry" xml:space="preserve">
+    <value>Trade Report Enquiry</value>
+  </data>
+  <data name="UnlockTRfromFOREX" xml:space="preserve">
+    <value>Unlock TR from FOREX</value>
+  </data>
+  <data name="UpdateFXTrades" xml:space="preserve">
+    <value>Update FX Trades Done With Bank</value>
+  </data>
+  <data name="UpdateGoldenRulesPrice" xml:space="preserve">
+    <value>Update 5 Golden Rules, Supplier &amp; Price</value>
+  </data>
+  <data name="UpdateTRFOREX" xml:space="preserve">
+    <value>Update TR Forex</value>
+  </data>
+  <data name="UserGroup" xml:space="preserve">
+    <value>User Group</value>
+  </data>
+  <data name="UserGroupAccessRight" xml:space="preserve">
+    <value>User Group Access Rights</value>
+  </data>
+  <data name="UserSetup" xml:space="preserve">
+    <value>User Setup</value>
+  </data>
+  <data name="Vessel" xml:space="preserve">
+    <value>Vessel</value>
+  </data>
+  <data name="VesselRegister" xml:space="preserve">
+    <value>Vessel Register</value>
+  </data>
+  <data name="VesselRegisterAccessMode" xml:space="preserve">
+    <value>Vessel Register Access Mode</value>
+  </data>
+  <data name="WeightQuality" xml:space="preserve">
+    <value>Weight/Quality</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Admin</value>
+  </data>
+  <data name="LimitedAdmin" xml:space="preserve">
+    <value>Limited Admin</value>
+  </data>
+  <data name="UserSetupAccessMode" xml:space="preserve">
+    <value>User Setup AccessMode</value>
+  </data>
+  <data name="GroupSetting" xml:space="preserve">
+    <value>Group Setting</value>
+  </data>
+</root>

@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://tempuri.org/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GetItemData">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrItemCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrItemName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrGroupCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrCategoryID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetItemDataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetItemDataResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetOpenedPRList">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetOpenedPRListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetOpenedPRListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetOpenedPQList">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetOpenedPQListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetOpenedPQListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetOpenedPOList">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetOpenedPOListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetOpenedPOListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGroupList">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetGroupListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetGroupListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCategoryList">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetCategoryListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCategoryListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStatusTrackList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrPRNo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStatusTrackListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStatusTrackListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CheckPRProcessFlag">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrPRNo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CheckPRProcessFlagResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CheckPRProcessFlagResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CancellationRequest">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrPRNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrReason" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CancellationRequestResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CancellationRequestResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CancelPR">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrPRNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrReason" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CancelPRResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CancelPRResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateRepurchasedPR">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrPRNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrItemID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateRepurchasedPRResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateRepurchasedPRResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertNewPR">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrUAMRefNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrUAMHandOverNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrCustomerCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrRemarks" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="dtItems">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertNewPRResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="InsertNewPRResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertUpdateProject">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrSAPCompCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrProjectCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rStrProjectName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertUpdateProjectResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="InsertUpdateProjectResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertNewGRN">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="dtPOItems">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="0" maxOccurs="1" name="rStrReceivedDate" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertNewGRNResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="InsertNewGRNResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetItemDataSoapIn">
+    <wsdl:part name="parameters" element="tns:GetItemData" />
+  </wsdl:message>
+  <wsdl:message name="GetItemDataSoapOut">
+    <wsdl:part name="parameters" element="tns:GetItemDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetOpenedPRListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetOpenedPRList" />
+  </wsdl:message>
+  <wsdl:message name="GetOpenedPRListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetOpenedPRListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetOpenedPQListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetOpenedPQList" />
+  </wsdl:message>
+  <wsdl:message name="GetOpenedPQListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetOpenedPQListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetOpenedPOListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetOpenedPOList" />
+  </wsdl:message>
+  <wsdl:message name="GetOpenedPOListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetOpenedPOListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetGroupList" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetGroupListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCategoryListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCategoryList" />
+  </wsdl:message>
+  <wsdl:message name="GetCategoryListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCategoryListResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStatusTrackListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetStatusTrackList" />
+  </wsdl:message>
+  <wsdl:message name="GetStatusTrackListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetStatusTrackListResponse" />
+  </wsdl:message>
+  <wsdl:message name="CheckPRProcessFlagSoapIn">
+    <wsdl:part name="parameters" element="tns:CheckPRProcessFlag" />
+  </wsdl:message>
+  <wsdl:message name="CheckPRProcessFlagSoapOut">
+    <wsdl:part name="parameters" element="tns:CheckPRProcessFlagResponse" />
+  </wsdl:message>
+  <wsdl:message name="CancellationRequestSoapIn">
+    <wsdl:part name="parameters" element="tns:CancellationRequest" />
+  </wsdl:message>
+  <wsdl:message name="CancellationRequestSoapOut">
+    <wsdl:part name="parameters" element="tns:CancellationRequestResponse" />
+  </wsdl:message>
+  <wsdl:message name="CancelPRSoapIn">
+    <wsdl:part name="parameters" element="tns:CancelPR" />
+  </wsdl:message>
+  <wsdl:message name="CancelPRSoapOut">
+    <wsdl:part name="parameters" element="tns:CancelPRResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateRepurchasedPRSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateRepurchasedPR" />
+  </wsdl:message>
+  <wsdl:message name="UpdateRepurchasedPRSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateRepurchasedPRResponse" />
+  </wsdl:message>
+  <wsdl:message name="InsertNewPRSoapIn">
+    <wsdl:part name="parameters" element="tns:InsertNewPR" />
+  </wsdl:message>
+  <wsdl:message name="InsertNewPRSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertNewPRResponse" />
+  </wsdl:message>
+  <wsdl:message name="InsertUpdateProjectSoapIn">
+    <wsdl:part name="parameters" element="tns:InsertUpdateProject" />
+  </wsdl:message>
+  <wsdl:message name="InsertUpdateProjectSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertUpdateProjectResponse" />
+  </wsdl:message>
+  <wsdl:message name="InsertNewGRNSoapIn">
+    <wsdl:part name="parameters" element="tns:InsertNewGRN" />
+  </wsdl:message>
+  <wsdl:message name="InsertNewGRNSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertNewGRNResponse" />
+  </wsdl:message>
+  <wsdl:portType name="LPSWebServiceSoap">
+    <wsdl:operation name="GetItemData">
+      <wsdl:input message="tns:GetItemDataSoapIn" />
+      <wsdl:output message="tns:GetItemDataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPRList">
+      <wsdl:input message="tns:GetOpenedPRListSoapIn" />
+      <wsdl:output message="tns:GetOpenedPRListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPQList">
+      <wsdl:input message="tns:GetOpenedPQListSoapIn" />
+      <wsdl:output message="tns:GetOpenedPQListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPOList">
+      <wsdl:input message="tns:GetOpenedPOListSoapIn" />
+      <wsdl:output message="tns:GetOpenedPOListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupList">
+      <wsdl:input message="tns:GetGroupListSoapIn" />
+      <wsdl:output message="tns:GetGroupListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCategoryList">
+      <wsdl:input message="tns:GetCategoryListSoapIn" />
+      <wsdl:output message="tns:GetCategoryListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStatusTrackList">
+      <wsdl:input message="tns:GetStatusTrackListSoapIn" />
+      <wsdl:output message="tns:GetStatusTrackListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckPRProcessFlag">
+      <wsdl:input message="tns:CheckPRProcessFlagSoapIn" />
+      <wsdl:output message="tns:CheckPRProcessFlagSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CancellationRequest">
+      <wsdl:input message="tns:CancellationRequestSoapIn" />
+      <wsdl:output message="tns:CancellationRequestSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CancelPR">
+      <wsdl:input message="tns:CancelPRSoapIn" />
+      <wsdl:output message="tns:CancelPRSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateRepurchasedPR">
+      <wsdl:input message="tns:UpdateRepurchasedPRSoapIn" />
+      <wsdl:output message="tns:UpdateRepurchasedPRSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertNewPR">
+      <wsdl:input message="tns:InsertNewPRSoapIn" />
+      <wsdl:output message="tns:InsertNewPRSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertUpdateProject">
+      <wsdl:input message="tns:InsertUpdateProjectSoapIn" />
+      <wsdl:output message="tns:InsertUpdateProjectSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertNewGRN">
+      <wsdl:input message="tns:InsertNewGRNSoapIn" />
+      <wsdl:output message="tns:InsertNewGRNSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="LPSWebServiceSoap" type="tns:LPSWebServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetItemData">
+      <soap:operation soapAction="http://tempuri.org/GetItemData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPRList">
+      <soap:operation soapAction="http://tempuri.org/GetOpenedPRList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPQList">
+      <soap:operation soapAction="http://tempuri.org/GetOpenedPQList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPOList">
+      <soap:operation soapAction="http://tempuri.org/GetOpenedPOList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupList">
+      <soap:operation soapAction="http://tempuri.org/GetGroupList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCategoryList">
+      <soap:operation soapAction="http://tempuri.org/GetCategoryList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStatusTrackList">
+      <soap:operation soapAction="http://tempuri.org/GetStatusTrackList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckPRProcessFlag">
+      <soap:operation soapAction="http://tempuri.org/CheckPRProcessFlag" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancellationRequest">
+      <soap:operation soapAction="http://tempuri.org/CancellationRequest" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancelPR">
+      <soap:operation soapAction="http://tempuri.org/CancelPR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateRepurchasedPR">
+      <soap:operation soapAction="http://tempuri.org/UpdateRepurchasedPR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertNewPR">
+      <soap:operation soapAction="http://tempuri.org/InsertNewPR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertUpdateProject">
+      <soap:operation soapAction="http://tempuri.org/InsertUpdateProject" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertNewGRN">
+      <soap:operation soapAction="http://tempuri.org/InsertNewGRN" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="LPSWebServiceSoap12" type="tns:LPSWebServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetItemData">
+      <soap12:operation soapAction="http://tempuri.org/GetItemData" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPRList">
+      <soap12:operation soapAction="http://tempuri.org/GetOpenedPRList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPQList">
+      <soap12:operation soapAction="http://tempuri.org/GetOpenedPQList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOpenedPOList">
+      <soap12:operation soapAction="http://tempuri.org/GetOpenedPOList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupList">
+      <soap12:operation soapAction="http://tempuri.org/GetGroupList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCategoryList">
+      <soap12:operation soapAction="http://tempuri.org/GetCategoryList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStatusTrackList">
+      <soap12:operation soapAction="http://tempuri.org/GetStatusTrackList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckPRProcessFlag">
+      <soap12:operation soapAction="http://tempuri.org/CheckPRProcessFlag" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancellationRequest">
+      <soap12:operation soapAction="http://tempuri.org/CancellationRequest" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancelPR">
+      <soap12:operation soapAction="http://tempuri.org/CancelPR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateRepurchasedPR">
+      <soap12:operation soapAction="http://tempuri.org/UpdateRepurchasedPR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertNewPR">
+      <soap12:operation soapAction="http://tempuri.org/InsertNewPR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertUpdateProject">
+      <soap12:operation soapAction="http://tempuri.org/InsertUpdateProject" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertNewGRN">
+      <soap12:operation soapAction="http://tempuri.org/InsertNewGRN" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="LPSWebService">
+    <wsdl:port name="LPSWebServiceSoap" binding="tns:LPSWebServiceSoap">
+      <soap:address location="https://apdb650ihasit01.icofgroup.coe.local/LPS_SIT/lpswebservice.asmx" />
+    </wsdl:port>
+    <wsdl:port name="LPSWebServiceSoap12" binding="tns:LPSWebServiceSoap12">
+      <soap12:address location="https://apdb650ihasit01.icofgroup.coe.local/LPS_SIT/lpswebservice.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

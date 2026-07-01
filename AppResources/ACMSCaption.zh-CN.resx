@@ -1,0 +1,320 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Audit" xml:space="preserve">
+    <value>审计</value>
+    <comment>Audit</comment>
+  </data>
+  <data name="Basis" xml:space="preserve">
+    <value>依据</value>
+    <comment>Basis</comment>
+  </data>
+  <data name="BLUpdating" xml:space="preserve">
+    <value>早/午更新</value>
+    <comment>B/L Updating</comment>
+  </data>
+  <data name="BusinessPartner" xml:space="preserve">
+    <value>生意伙伴</value>
+    <comment>Business Partner</comment>
+  </data>
+  <data name="ConfirmSCPC" xml:space="preserve">
+    <value>确认SC/ PC</value>
+    <comment>Confirm SC/PC</comment>
+  </data>
+  <data name="ContainersSize" xml:space="preserve">
+    <value>容器的大小</value>
+    <comment>Container's Size</comment>
+  </data>
+  <data name="Contract" xml:space="preserve">
+    <value>合同</value>
+    <comment>Contract</comment>
+  </data>
+  <data name="ContractAccessMode" xml:space="preserve">
+    <value>合同的访问模式</value>
+    <comment>Contract Access Mode</comment>
+  </data>
+  <data name="ContractEnquiry" xml:space="preserve">
+    <value>合同查询</value>
+    <comment>Contract Enquiry</comment>
+  </data>
+  <data name="ContractListing" xml:space="preserve">
+    <value>合同清单</value>
+    <comment>Contract Listing</comment>
+  </data>
+  <data name="ContractTerms" xml:space="preserve">
+    <value>合同条款</value>
+    <comment>Contract Terms</comment>
+  </data>
+  <data name="CopyContract" xml:space="preserve">
+    <value>复制合同</value>
+    <comment>Copy Contract</comment>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>国家</value>
+    <comment>Country</comment>
+  </data>
+  <data name="CreateUpdateContract" xml:space="preserve">
+    <value>创建更新合同</value>
+    <comment>Create Update Contract</comment>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>货币</value>
+    <comment>Currency</comment>
+  </data>
+  <data name="DefaultContract" xml:space="preserve">
+    <value>默认合同</value>
+    <comment>Default Contract</comment>
+  </data>
+  <data name="DefaultValueSetup" xml:space="preserve">
+    <value>默认值设置</value>
+    <comment>Default Value Setup</comment>
+  </data>
+  <data name="DeleteContract" xml:space="preserve">
+    <value>删除合同</value>
+    <comment>Delete Contract</comment>
+  </data>
+  <data name="Deleted" xml:space="preserve">
+    <value>待用</value>
+    <comment>Inactive</comment>
+  </data>
+  <data name="Department" xml:space="preserve">
+    <value>部门</value>
+    <comment>Department</comment>
+  </data>
+  <data name="ExportFPS" xml:space="preserve">
+    <value>购买导出到Excel（FPS-蝶）</value>
+    <comment>Export Purchase to Excel (FPS-Butterfly)</comment>
+  </data>
+  <data name="GenerateDraftContract" xml:space="preserve">
+    <value>生成合同草案</value>
+    <comment>Generate Draft Contract</comment>
+  </data>
+  <data name="LinkUnlinkContract" xml:space="preserve">
+    <value>链接断开链接合同</value>
+    <comment>Link Unlink Contract</comment>
+  </data>
+  <data name="Maintenance" xml:space="preserve">
+    <value>保养</value>
+    <comment>Maintenance</comment>
+  </data>
+  <data name="Master" xml:space="preserve">
+    <value>主</value>
+    <comment>Master</comment>
+  </data>
+  <data name="MatchUnmatchedQty" xml:space="preserve">
+    <value>配套销售与购买数量不匹配</value>
+    <comment>Matching Sales &amp; Purchase with Unmatched Qty</comment>
+  </data>
+  <data name="Packing" xml:space="preserve">
+    <value>填料</value>
+    <comment>Packing</comment>
+  </data>
+  <data name="PaymentTerms" xml:space="preserve">
+    <value>付款条件</value>
+    <comment>PaymentTerms</comment>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>港</value>
+    <comment>Port</comment>
+  </data>
+  <data name="Product" xml:space="preserve">
+    <value>产品</value>
+    <comment>Product</comment>
+  </data>
+  <data name="ProductGroup" xml:space="preserve">
+    <value>产品组</value>
+    <comment>Product Group</comment>
+  </data>
+  <data name="ProductGroupPacking" xml:space="preserve">
+    <value>产品组 - 包装</value>
+    <comment>Product Group - Packing</comment>
+  </data>
+  <data name="ProductGroupUOM" xml:space="preserve">
+    <value>产品组 - 计量单位</value>
+    <comment>Product Group - Unit of Measurement</comment>
+  </data>
+  <data name="Report" xml:space="preserve">
+    <value>报告</value>
+    <comment>Report</comment>
+  </data>
+  <data name="ResetUserPassword" xml:space="preserve">
+    <value>重置用户密码</value>
+    <comment>Reset User Password</comment>
+  </data>
+  <data name="Setup" xml:space="preserve">
+    <value>设定</value>
+    <comment>Setup</comment>
+  </data>
+  <data name="SplitContract" xml:space="preserve">
+    <value>拆分合同</value>
+    <comment>Split Contract</comment>
+  </data>
+  <data name="TradeOffice" xml:space="preserve">
+    <value>贸易办事处</value>
+    <comment>Trade Office</comment>
+  </data>
+  <data name="UOM" xml:space="preserve">
+    <value>测量单位</value>
+    <comment>Unit of Measurement</comment>
+  </data>
+  <data name="UpdateGoldenRulesPrice" xml:space="preserve">
+    <value>更新5金科玉律，供应商及价格</value>
+    <comment>Update 5 Golden Rules, Supplier &amp; Price</comment>
+  </data>
+  <data name="UserGroup" xml:space="preserve">
+    <value>用户组</value>
+    <comment>User Group</comment>
+  </data>
+  <data name="UserGroupAccessRights" xml:space="preserve">
+    <value>用户组访问权限</value>
+    <comment>User Group Access Rights</comment>
+  </data>
+  <data name="UserSetup" xml:space="preserve">
+    <value>用户设置</value>
+    <comment>User Setup</comment>
+  </data>
+  <data name="Vessel" xml:space="preserve">
+    <value>船只</value>
+    <comment>Vessel</comment>
+  </data>
+  <data name="WeightQuality" xml:space="preserve">
+    <value>重量/质量</value>
+    <comment>Weight/Quality</comment>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>工具</value>
+    <comment>Tools</comment>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>管理员</value>
+    <comment>Admin</comment>
+  </data>
+  <data name="LimitedAdmin" xml:space="preserve">
+    <value>管理员有限公司</value>
+    <comment>Limited Admin</comment>
+  </data>
+  <data name="UserSetupAccessMode" xml:space="preserve">
+    <value>用户设置访问模式</value>
+    <comment>User Setup Access Mode</comment>
+  </data>
+  <data name="GroupSetting" xml:space="preserve">
+    <value>群组设定</value>
+    <comment>Group Setting</comment>
+  </data>
+</root>

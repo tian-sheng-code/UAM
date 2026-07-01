@@ -1,0 +1,1215 @@
+﻿Imports System.Data
+Imports System.Data.SqlClient
+Imports System.Collections.Generic
+
+Public Class ACMSDB
+  Inherits BaseUserDB
+
+#Region "Private Functions"
+
+  Private Shared Function GetUserTableSortBy(ByVal rStrSort As String) As String
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section sets sorting setting for Server List.                             ---
+    '-----------------------------------------------------------------------------------------
+
+    Select Case LCase(rStrSort)
+      Case "user_id"
+        Return "a.UserID"
+      Case "user_id desc"
+        Return "a.UserID DESC"
+      Case "user_name"
+        Return "a.[Name]"
+      Case "user_name desc"
+        Return "a.[Name] DESC"
+      Case "email"
+        Return "a.Email"
+      Case "email desc"
+        Return "a.Email DESC"
+      Case "department"
+        Return "a.Department"
+      Case "department desc"
+        Return "a.Department DESC"
+      Case "user_group"
+        Return "a.UserGroupName"
+      Case "user_group desc"
+        Return "a.UserGroupName DESC"
+      Case Else
+        Return "a.[Name]"
+    End Select
+
+  End Function
+
+  Private Shared Function GetUserGroupTableSortBy(ByVal rStrSort As String) As String
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section sets sorting setting for Server List.                             ---
+    '-----------------------------------------------------------------------------------------
+
+    Select Case LCase(rStrSort)
+      Case "user_group_id"
+        Return "a.UserGroupID"
+      Case "user_group_id desc"
+        Return "a.UserGroupID DESC"
+      Case "user_group_name"
+        Return "a.UserGroupName"
+      Case "user_group_name desc"
+        Return "a.UserGroupName DESC"
+      Case Else
+        Return "a.UserGroupName"
+    End Select
+
+  End Function
+
+#End Region
+
+#Region "Public Functions"
+
+    Public Shared Function GetUsers(ByVal rStrSystemCode As String, ByVal rStrSourceTableType As String, ByVal rStrUserID As String, ByVal rStrUserName As String, ByVal rStrEmail As String, ByVal rStrDepartment As String, ByVal rStrUserGroup As String, ByVal rStrDeleted As String, ByRef rObjMessage As MessageObject, ByVal rStrSort As String, Optional objSystemAccess As SystemAccess = Nothing) As List(Of ACMS) 'ok
+
+        '-----------------------------------------------------------------------------------------
+        '---  1. This section bind users records.                                            ---
+        '-----------------------------------------------------------------------------------------
+
+        Dim objACMS As ACMS
+        Dim conSQL As SqlConnection
+        Dim sqlCmd As SqlCommand
+        Dim sqlReader As SqlDataReader
+        Dim lstACMS As List(Of ACMS) = New List(Of ACMS)
+        Dim strSQL As String = ""
+        Dim i As Integer = 0
+
+        Dim lstEmployeeMaster As List(Of Employee) = New List(Of Employee)
+        If GeneralManager.GetFilterData = 1 Then
+            lstEmployeeMaster = EmployeeManager.GetEmployees("", "", "", "", "", "", "", "", "", "", rObjMessage, "")
+        End If
+
+        If objSystemAccess Is Nothing Then
+            objSystemAccess = SystemAccessManager.GetServer(rStrSystemCode, rObjMessage)
+        End If
+
+
+        conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+        conSQL.Open()
+
+        Try
+
+            sqlCmd = New SqlCommand()
+            sqlCmd.Connection = conSQL
+
+            '------------------------------------------------------------------------------------------------
+            strSQL = ""
+            If rStrSourceTableType = GeneralManager.GetTemporaryTable Then
+                strSQL = strSQL & "Select a.UserID, a.[Name], a.Email, a.Department, a.Deleted, a.UserGroupID, b.UserGroupName, a.CreatedBy, a.CreatedDate, a.ModifiedBy, a.ModifiedDate, a.Emp_ID, a.Effective_Date "
+            Else
+                strSQL = strSQL & "Select a.UserID, a.[Name], a.Email, a.Department, a.Deleted, a.UserGroupID, b.UserGroupName, a.CreatedBy, a.CreatedDate, a.ModifiedBy, a.ModifiedDate, a.Emp_ID "
+            End If
+
+            strSQL = strSQL & "From   cfwUser" & rStrSourceTableType & " a (NOLOCK) "
+            strSQL = strSQL & "         Left Join cfwUserGroup b (NOLOCK) ON a.UserGroupID = b.UserGroupID "
+            strSQL = strSQL & "Where  (a.UserID = @user_id or @user_id is null) and "
+            strSQL = strSQL & "       (a.[Name] like @user_name or @user_name is null) and "
+            strSQL = strSQL & "       (a.Email like @email or @email is null) and "
+            strSQL = strSQL & "       (a.Department like @department or @department is null) and "
+            strSQL = strSQL & "       (b.UserGroupName like @user_group or @user_group is null) and "
+
+            If lstEmployeeMaster.Count > 0 And GeneralManager.GetFilterData = 1 Then
+                strSQL = strSQL & "  (a.Emp_ID in ( "
+                For i = 0 To lstEmployeeMaster.Count - 1
+                    If i <> 0 Then
+                        strSQL = strSQL & ","
+                    End If
+                    strSQL = strSQL & " @emp_id" & i.ToString & " "
+                Next
+                strSQL = strSQL & "   )) and "
+            End If
+
+            strSQL = strSQL & "       (a.Deleted = @deleted or @deleted is null) "
+            strSQL = strSQL & "Order  By " & ACMSDB.GetUserTableSortBy(rStrSort) & " "
+            '------------------------------------------------------------------------------------------------
+
+            sqlCmd.CommandText = strSQL
+            sqlCmd.Parameters.Clear()
+            sqlCmd.Parameters.AddWithValue("@user_id", IIf(rStrUserID = "", DBNull.Value, rStrUserID))
+            sqlCmd.Parameters.AddWithValue("@user_name", IIf(rStrUserName = "", DBNull.Value, "%" & rStrUserName & "%"))
+            sqlCmd.Parameters.AddWithValue("@email", IIf(rStrEmail = "", DBNull.Value, "%" & rStrEmail & "%"))
+            sqlCmd.Parameters.AddWithValue("@department", IIf(rStrDepartment = "", DBNull.Value, "%" & rStrDepartment & "%"))
+            sqlCmd.Parameters.AddWithValue("@user_group", IIf(rStrUserGroup = "", DBNull.Value, "%" & rStrUserGroup & "%"))
+            If rStrDeleted = GeneralManager.GetYesCode Then
+                sqlCmd.Parameters.AddWithValue("@deleted", "1")
+            ElseIf rStrDeleted = GeneralManager.GetNoCode Then
+                sqlCmd.Parameters.AddWithValue("@deleted", "0")
+            Else
+                sqlCmd.Parameters.AddWithValue("@deleted", DBNull.Value)
+            End If
+            If lstEmployeeMaster.Count > 0 And GeneralManager.GetFilterData = 1 Then
+                For i = 0 To lstEmployeeMaster.Count - 1
+                    sqlCmd.Parameters.AddWithValue("@emp_id" & i.ToString, lstEmployeeMaster(i).Employee_ID)
+                Next
+            End If
+            sqlReader = sqlCmd.ExecuteReader(CommandBehavior.CloseConnection)
+
+            While sqlReader.Read()
+                objACMS = New ACMS()
+                objACMS.System_Code = rStrSystemCode
+                objACMS.System_Description = objSystemAccess.System_Description
+                objACMS.System_CompanyName = objSystemAccess.System_CompanyName
+                objACMS.User_ID = sqlReader.GetString(sqlReader.GetOrdinal("UserID"))
+                If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Name")).Equals(DBNull.Value)) Then
+                    objACMS.User_Name = sqlReader.GetString(sqlReader.GetOrdinal("Name"))
+                End If
+                If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Email")).Equals(DBNull.Value)) Then
+                    objACMS.Email = sqlReader.GetString(sqlReader.GetOrdinal("Email"))
+                End If
+                If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Emp_ID")).Equals(DBNull.Value)) Then
+                    objACMS.Employee_ID = sqlReader.GetString(sqlReader.GetOrdinal("Emp_ID"))
+                End If
+                If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Department")).Equals(DBNull.Value)) Then
+                    objACMS.Department = sqlReader.GetString(sqlReader.GetOrdinal("Department"))
+                End If
+                If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Deleted")).Equals(DBNull.Value)) Then
+                    objACMS.Deleted = sqlReader.GetBoolean(sqlReader.GetOrdinal("Deleted"))
+                End If
+                If Not (sqlReader.GetValue(sqlReader.GetOrdinal("UserGroupID")).Equals(DBNull.Value)) Then
+                    objACMS.User_Group_ID = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupID"))
+                End If
+                If Not (sqlReader.GetValue(sqlReader.GetOrdinal("UserGroupName")).Equals(DBNull.Value)) Then
+                    objACMS.User_Group_Name = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupName"))
+                End If
+                If rStrSourceTableType = GeneralManager.GetTemporaryTable Then
+                    If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Effective_Date")).Equals(DBNull.Value)) Then
+                        objACMS.Effective_Date = Format(sqlReader.GetDateTime(sqlReader.GetOrdinal("Effective_Date")), GeneralManager.GetDateTimeEntryFormatConfig)
+                        objACMS.Effective_Time = Format(sqlReader.GetDateTime(sqlReader.GetOrdinal("Effective_Date")), GeneralManager.GetTimeEntryFormatConfig)
+                    End If
+                End If
+                lstACMS.Add(objACMS)
+            End While
+            sqlReader.Close()
+
+            If rStrSourceTableType = GeneralManager.GetTemporaryTable() Then
+                'Dim objApproval As Approval
+                For i = 0 To lstACMS.Count - 1
+                    objACMS = lstACMS(i)
+                    'objApproval = ApprovalManager.GetApprovalStatus(rStrSystemCode, objACMS.User_ID, rObjMessage)
+                    'objACMS.Approval_Status = objApproval.Status
+                    'objACMS.Approval_Status_Desc = objApproval.Status_Desc
+                    'objACMS.Approver1_Remark = ""
+                    'If objApproval.Approver1_Remark <> "" Then
+                    '  objACMS.Approver1_Remark = objACMS.Approver1_Remark & objApproval.Approver1_ByName & ": " & objApproval.Approver1_Remark & "<br />"
+                    'End If
+                    'If objApproval.Approver2_Remark <> "" Then
+                    '  objACMS.Approver1_Remark = objACMS.Approver1_Remark & objApproval.Approver2_ByName & ": " & objApproval.Approver2_Remark & "<br />"
+                    'End If
+                    objACMS.Source_Table_Type = GeneralManager.GetTemporaryTable
+                Next
+            End If
+        Catch ex As SqlException
+            rObjMessage.MsgCode = "GettingUsers"
+            rObjMessage.MsgType = "E"
+            rObjMessage.MsgNumber = ex.Number
+            Throw
+        Finally
+            conSQL.Close()
+            conSQL.Dispose()
+        End Try
+
+        Return lstACMS
+
+    End Function
+
+    Public Shared Function GetUser(ByVal rStrSystemCode As String, ByVal rStrSourceTableType As String, ByVal rStrUserID As String, ByRef rObjMessage As MessageObject) As ACMS 'ok
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section bind User records.                                            ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim objACMS As ACMS = New ACMS()
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim sqlReader As SqlDataReader
+
+    Dim strSQL As String = ""
+    Dim i As Integer = 0
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rStrSystemCode, rObjMessage)
+
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+
+    Try
+
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+
+      '------------------------------------------------------------------------------------------------
+      strSQL = ""
+      If rStrSourceTableType = GeneralManager.GetTemporaryTable Then
+        strSQL = strSQL & "Select a.UserID, a.Password, a.[Name], a.Email, a.Department, a.Deleted, a.UserGroupID, b.UserGroupName, a.CreatedBy, a.CreatedDate, a.ModifiedBy, a.ModifiedDate, a.Emp_ID, a.Effective_Date "
+      Else
+        strSQL = strSQL & "Select a.UserID, a.Password, a.[Name], a.Email, a.Department, a.Deleted, a.UserGroupID, b.UserGroupName, a.CreatedBy, a.CreatedDate, a.ModifiedBy, a.ModifiedDate, a.Emp_ID "
+      End If
+
+      strSQL = strSQL & "From   cfwUser" & rStrSourceTableType & " a "
+      strSQL = strSQL & "         Left Join cfwUserGroup b on a.UserGroupID = b.UserGroupID "
+      strSQL = strSQL & "Where  (a.UserID = @user_id ) "
+
+      '------------------------------------------------------------------------------------------------
+
+      sqlCmd.CommandText = strSQL
+      sqlCmd.Parameters.Clear()
+      sqlCmd.Parameters.AddWithValue("@user_id", rStrUserID)
+      sqlReader = sqlCmd.ExecuteReader(CommandBehavior.CloseConnection)
+
+      While sqlReader.Read()
+        objACMS = New ACMS()
+        objACMS.System_Code = rStrSystemCode
+        objACMS.System_Description = objSystemAccess.System_Description
+        objACMS.System_CompanyName = objSystemAccess.System_CompanyName
+        objACMS.User_ID = sqlReader.GetString(sqlReader.GetOrdinal("UserID"))
+        objACMS.Password = sqlReader.GetString(sqlReader.GetOrdinal("Password")).Trim
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Name")).Equals(DBNull.Value)) Then
+          objACMS.User_Name = sqlReader.GetString(sqlReader.GetOrdinal("Name"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Password")).Equals(DBNull.Value)) Then
+          objACMS.Password = sqlReader.GetString(sqlReader.GetOrdinal("Password"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Email")).Equals(DBNull.Value)) Then
+          objACMS.Email = sqlReader.GetString(sqlReader.GetOrdinal("Email"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Emp_ID")).Equals(DBNull.Value)) Then
+          objACMS.Employee_ID = sqlReader.GetString(sqlReader.GetOrdinal("Emp_ID"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Department")).Equals(DBNull.Value)) Then
+          objACMS.Department = sqlReader.GetString(sqlReader.GetOrdinal("Department"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Deleted")).Equals(DBNull.Value)) Then
+          objACMS.Deleted = sqlReader.GetBoolean(sqlReader.GetOrdinal("Deleted"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("UserGroupID")).Equals(DBNull.Value)) Then
+          objACMS.User_Group_ID = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupID"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("UserGroupName")).Equals(DBNull.Value)) Then
+          objACMS.User_Group_Name = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupName"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("CreatedBy")).Equals(DBNull.Value)) Then
+          objACMS.Created_By = sqlReader.GetString(sqlReader.GetOrdinal("CreatedBy"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("CreatedDate")).Equals(DBNull.Value)) Then
+          objACMS.Creation_Date = Format(sqlReader.GetDateTime(sqlReader.GetOrdinal("CreatedDate")), GeneralManager.GetDateTimeFullFormatConfig)
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("ModifiedBy")).Equals(DBNull.Value)) Then
+          objACMS.LastUpdated_By = sqlReader.GetString(sqlReader.GetOrdinal("ModifiedBy"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("ModifiedDate")).Equals(DBNull.Value)) Then
+          objACMS.LastUpdated_Date = Format(sqlReader.GetDateTime(sqlReader.GetOrdinal("ModifiedDate")), GeneralManager.GetDateTimeFullFormatConfig)
+        End If
+        If rStrSourceTableType = GeneralManager.GetTemporaryTable Then
+          If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Effective_Date")).Equals(DBNull.Value)) Then
+            objACMS.Effective_Date = Format(sqlReader.GetDateTime(sqlReader.GetOrdinal("Effective_Date")), GeneralManager.GetDateTimeEntryFormatConfig)
+            objACMS.Effective_Time = Format(sqlReader.GetDateTime(sqlReader.GetOrdinal("Effective_Date")), GeneralManager.GetTimeEntryFormatConfig)
+          End If
+        End If
+      End While
+      sqlReader.Close()
+
+      ApprovalManager.FillApprovalStatus(objACMS, rStrSourceTableType, rObjMessage)
+
+    Catch ex As SqlException
+      rObjMessage.MsgCode = "GettingUser"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+    Return objACMS
+
+  End Function
+
+  Public Shared Sub InsertUpdateUser(ByVal rObjACMS As ACMS, ByRef rObjMessage As MessageObject)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section inserts/updates server record.                                  ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim strSQL As String = ""
+
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rObjACMS.System_Code, rObjMessage)
+    rObjACMS.System_Description = objSystemAccess.System_Description
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+    Dim trnSQL = conSQL.BeginTransaction()
+
+    Try
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+      sqlCmd.CommandTimeout = GeneralManager.GetSQLLockingTimeoutSecondConfig()
+      sqlCmd.Transaction = trnSQL
+
+
+      '--- Insert / Update
+
+      If (rObjACMS.Action = "INSERT") Then 'INSERT
+        '------------------------------------------------------------------------------------------------
+        strSQL = ""
+        strSQL = strSQL & " Insert into cfwUser" & rObjACMS.Source_Table_Type & " ( "
+        strSQL = strSQL & "	  UserID, "
+        strSQL = strSQL & "	  Password, "
+        strSQL = strSQL & "	  Name, "
+        strSQL = strSQL & "	  Email, "
+        strSQL = strSQL & "   Emp_ID, "
+        strSQL = strSQL & "	  Department, "
+        strSQL = strSQL & "	  UserGroupID, "
+        strSQL = strSQL & "   Deleted, "
+        If rObjACMS.Source_Table_Type = GeneralManager.GetTemporaryTable Then
+          strSQL = strSQL & "   Effective_Date, "
+        End If
+        strSQL = strSQL & "	  CreatedDate, "
+        strSQL = strSQL & "	  CreatedBy, "
+        strSQL = strSQL & "	  ModifiedDate, "
+        strSQL = strSQL & "	  ModifiedBy) "
+        strSQL = strSQL & "Values( "
+        strSQL = strSQL & "	  @user_id, "
+        strSQL = strSQL & "	  @password, "
+        strSQL = strSQL & "	  @name, "
+        strSQL = strSQL & "	  @email, "
+        strSQL = strSQL & "   @emp_id, "
+        strSQL = strSQL & "	  @department, "
+        strSQL = strSQL & "	  @user_group_id, "
+        strSQL = strSQL & "   @deleted, "
+        If rObjACMS.Source_Table_Type = GeneralManager.GetTemporaryTable Then
+          strSQL = strSQL & "   @Effective_Date,"
+        End If
+        strSQL = strSQL & "   @created_date, "
+        strSQL = strSQL & "	  @created_by, "
+        strSQL = strSQL & "   getdate(), "
+        strSQL = strSQL & "	  @modified_by) "
+        sqlCmd.CommandText = strSQL
+
+        '------------------------------------------------------------------------------------------------
+        sqlCmd.Parameters.Clear()
+        sqlCmd.Parameters.AddWithValue("@user_id", rObjACMS.User_ID)
+        sqlCmd.Parameters.AddWithValue("@password", rObjACMS.Password)
+        sqlCmd.Parameters.AddWithValue("@name", rObjACMS.User_Name)
+        sqlCmd.Parameters.AddWithValue("@email", rObjACMS.Email)
+        sqlCmd.Parameters.AddWithValue("@emp_id", rObjACMS.Employee_ID)
+        sqlCmd.Parameters.AddWithValue("@department", rObjACMS.Department)
+        sqlCmd.Parameters.AddWithValue("@user_group_id", rObjACMS.User_Group_ID)
+        sqlCmd.Parameters.AddWithValue("@deleted", rObjACMS.Deleted)
+        sqlCmd.Parameters.AddWithValue("@created_by", rObjACMS.Created_By)
+        sqlCmd.Parameters.AddWithValue("@modified_by", rObjACMS.LastUpdated_By)
+        sqlCmd.Parameters.AddWithValue("@created_date", IIf(rObjACMS.Creation_Date = "", Format(Date.Now, GeneralManager.GetDateTimeFullFormatConfig), rObjACMS.Creation_Date))
+        sqlCmd.Parameters.AddWithValue("@Effective_Date", IIf(rObjACMS.Effective_Date = "", Format(Date.Now, GeneralManager.GetDateTimeEntryFormatConfig) & " " & Format(Date.Now, GeneralManager.GetTimeEntryFormatConfig), rObjACMS.Effective_Date & " " & rObjACMS.Effective_Time))
+
+      Else 'UPDATE
+        '------------------------------------------------------------------------------------------------
+        strSQL = strSQL & "Update cfwUser" & rObjACMS.Source_Table_Type & " "
+        strSQL = strSQL & "Set    Name         = @name, "
+        strSQL = strSQL & "		    Email        = @email, "
+        strSQL = strSQL & "       Emp_ID       = @emp_id, "
+        strSQL = strSQL & "		    Department   = @department, "
+        strSQL = strSQL & "		    UserGroupID  = @user_group_id, "
+        strSQL = strSQL & "		    Deleted      = @deleted, "
+        If rObjACMS.Source_Table_Type = GeneralManager.GetTemporaryTable Then
+          strSQL = strSQL & "       Effective_Date  = @Effective_Date, "
+        End If
+        strSQL = strSQL & "		    ModifiedBy   = @modified_by, "
+        strSQL = strSQL & "		    ModifiedDate = getdate() "
+        strSQL = strSQL & "Where  UserID       = @user_id "
+        sqlCmd.CommandText = strSQL
+        '------------------------------------------------------------------------------------------------
+        sqlCmd.Parameters.Clear()
+        sqlCmd.Parameters.AddWithValue("@user_id", rObjACMS.User_ID)
+        sqlCmd.Parameters.AddWithValue("@name", rObjACMS.User_Name)
+        sqlCmd.Parameters.AddWithValue("@email", rObjACMS.Email)
+        sqlCmd.Parameters.AddWithValue("@emp_id", rObjACMS.Employee_ID)
+        sqlCmd.Parameters.AddWithValue("@department", rObjACMS.Department)
+        sqlCmd.Parameters.AddWithValue("@user_group_id", rObjACMS.User_Group_ID)
+        sqlCmd.Parameters.AddWithValue("@deleted", rObjACMS.Deleted)
+        sqlCmd.Parameters.AddWithValue("@modified_by", rObjACMS.LastUpdated_By)
+        sqlCmd.Parameters.AddWithValue("@Effective_Date", IIf(rObjACMS.Effective_Date = "", Format(Date.Now, GeneralManager.GetDateTimeEntryFormatConfig) & " " & Format(Date.Now, GeneralManager.GetTimeEntryFormatConfig), rObjACMS.Effective_Date & " " & rObjACMS.Effective_Time))
+
+      End If
+
+      sqlCmd.ExecuteNonQuery()
+
+      trnSQL.Commit()
+
+      BaseUserManager.InsertUpdateApplicationUser(rObjACMS)
+
+    Catch ex As SqlException
+      trnSQL.Rollback()
+      If (ex.Number = 2627 Or ex.Number = 2601) Then
+        rObjMessage.MsgCode = "DuplicationRecordUser"
+        rObjMessage.MsgType = "W"
+      Else
+        rObjMessage.MsgCode = "InsertingUpdatingUser"
+        rObjMessage.MsgType = "E"
+      End If
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Catch exMsg As Exception
+      trnSQL.Rollback()
+      rObjMessage.MsgCode = "InsertingUpdatingUser"
+      rObjMessage.MsgType = "E"
+      Throw
+    Finally
+      trnSQL.Dispose()
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+  End Sub
+
+  Public Shared Sub UpdateEffectiveDate(ByVal rObjACMS As BaseUser, ByVal rStrConnString As String, ByRef rObjMessage As MessageObject)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section inserts/updates server record.                                  ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim strSQL As String = ""
+
+    Dim objSystemAccess As SystemAccess
+    Dim strConnString As String = rStrConnString
+    If String.IsNullOrEmpty(strConnString) Then strConnString = GeneralManager.GetConnectionString
+
+    objSystemAccess = SystemAccessManager.GetServer(rObjACMS.System_Code, strConnString, rObjMessage)
+    rObjACMS.System_Description = objSystemAccess.System_Description
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+    Dim trnSQL = conSQL.BeginTransaction()
+
+    Try
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+      sqlCmd.CommandTimeout = GeneralManager.GetSQLLockingTimeoutSecondConfig()
+      sqlCmd.Transaction = trnSQL
+
+      '------------------------------------------------------------------------------------------------
+      strSQL = strSQL & "Update cfwUser" & rObjACMS.Source_Table_Type & " "
+      strSQL = strSQL & "Set     "
+      If rObjACMS.Source_Table_Type = GeneralManager.GetTemporaryTable Then
+        strSQL = strSQL & "    Effective_Date  = @Effective_Date, "
+      End If
+      strSQL = strSQL & "		    ModifiedBy   = @modified_by, "
+      strSQL = strSQL & "		    ModifiedDate = getdate() "
+      strSQL = strSQL & "Where  emp_id       = @emp_id "
+      sqlCmd.CommandText = strSQL
+      '------------------------------------------------------------------------------------------------
+      sqlCmd.Parameters.Clear()
+      sqlCmd.Parameters.AddWithValue("@emp_id", rObjACMS.Employee_ID)
+      sqlCmd.Parameters.AddWithValue("@modified_by", rObjACMS.LastUpdated_By)
+      sqlCmd.Parameters.AddWithValue("@Effective_Date", IIf(rObjACMS.Effective_Date = "", Format(Date.Now, GeneralManager.GetDateTimeEntryFormatConfig) & " " & Format(Date.Now, GeneralManager.GetTimeEntryFormatConfig), rObjACMS.Effective_Date & " " & rObjACMS.Effective_Time))
+
+      sqlCmd.ExecuteNonQuery()
+
+      trnSQL.Commit()
+
+    Catch ex As SqlException
+      trnSQL.Rollback()
+      If (ex.Number = 2627 Or ex.Number = 2601) Then
+        rObjMessage.MsgCode = "UpdateEffectiveDate"
+        rObjMessage.MsgType = "W"
+      Else
+        rObjMessage.MsgCode = "UpdateEffectiveDate"
+        rObjMessage.MsgType = "E"
+      End If
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      trnSQL.Dispose()
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+  End Sub
+
+  Public Shared Sub UpdateUserPassword(ByVal rObjACMS As ACMS, ByRef rObjMessage As MessageObject, ByVal rBlnSendEmail As Boolean)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section inserts/updates server record.                                  ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim strSQL As String = ""
+
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rObjACMS.System_Code, rObjMessage)
+
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+    Dim trnSQL = conSQL.BeginTransaction()
+
+    Try
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+      sqlCmd.CommandTimeout = GeneralManager.GetSQLLockingTimeoutSecondConfig()
+      sqlCmd.Transaction = trnSQL
+
+      '--- Insert / Update
+      'sqlCmd.CommandType = CommandType.StoredProcedure
+      'sqlCmd.CommandText = "sproc_UserUpdatePassword"
+      If rBlnSendEmail = False Then
+        strSQL = ""
+        strSQL = strSQL & "Update cfwUser "
+        strSQL = strSQL & "set    Password       = @password "
+        strSQL = strSQL & "Where  UserID        = @user_id "
+
+      Else
+        strSQL = ""
+        strSQL = strSQL & "Update cfwUser "
+        strSQL = strSQL & "set    Password       = @password, "
+        strSQL = strSQL & "	      ModifiedBy    = @modified_by, "
+        strSQL = strSQL & "	      ModifiedDate  = getdate() "
+        strSQL = strSQL & "Where  UserID        = @user_id "
+
+      End If
+      sqlCmd.CommandText = strSQL
+      sqlCmd.Parameters.Clear()
+      sqlCmd.Parameters.AddWithValue("@password", rObjACMS.Password)
+      sqlCmd.Parameters.AddWithValue("@user_id", rObjACMS.User_ID)
+      sqlCmd.Parameters.AddWithValue("@modified_by", rObjACMS.LastUpdated_By)
+      sqlCmd.ExecuteNonQuery()
+
+      trnSQL.Commit()
+
+    Catch ex As SqlException
+      trnSQL.Rollback()
+      rObjMessage.MsgCode = "UpdatingUserPassword"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      trnSQL.Dispose()
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+  End Sub
+
+  Public Shared Sub DeleteUser(ByVal rObjACMS As ACMS, ByVal rMassDisabled As Boolean, ByRef rObjMessage As MessageObject)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section deletes user record.                                             ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim strSQL As String = ""
+
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rObjACMS.System_Code, rObjMessage)
+
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+    Dim trnSQL = conSQL.BeginTransaction(GeneralManager.GetIsolationLevelNormal)
+
+    Try
+
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+      sqlCmd.CommandTimeout = GeneralManager.GetSQLLockingTimeoutSecondConfig()
+      sqlCmd.Transaction = trnSQL
+
+      If rObjACMS.Source_Table_Type = GeneralManager.GetTemporaryTable Then
+        '------------------------------------------------------------------------------------------------
+        '--- Delete from temporary table
+        '------------------------------------------------------------------------------------------------
+        strSQL = ""
+        strSQL = strSQL & "Delete cfwUser" & rObjACMS.Source_Table_Type & " "
+        strSQL = strSQL & "Where  UserID      = @user_id "
+        '------------------------------------------------------------------------------------------------
+        sqlCmd.CommandText = strSQL
+        sqlCmd.Parameters.Clear()
+        sqlCmd.Parameters.AddWithValue("@user_id", rObjACMS.User_ID)
+        sqlCmd.ExecuteNonQuery()
+
+      Else
+
+        rObjACMS.Deleted = True
+        '------------------------------------------------------------------------------------------------
+        '--- delete from Actual Table (With Approval)
+        '------------------------------------------------------------------------------------------------
+        strSQL = ""
+        strSQL = "if exists(select top 1 1 from cfwUser" & GeneralManager.GetTemporaryTable & " where UserID = @user_id) "
+        strSQL = strSQL & "Delete from cfwUser" & GeneralManager.GetTemporaryTable & " where UserID = @user_id "
+        strSQL = strSQL & "	Insert into cfwUser" & GeneralManager.GetTemporaryTable & " ( "
+        strSQL = strSQL & "	  UserID, "
+        strSQL = strSQL & "	  Password, "
+        strSQL = strSQL & "	  Name, "
+        strSQL = strSQL & "	  Email, "
+        strSQL = strSQL & "   Emp_ID, "
+        strSQL = strSQL & "	  Department, "
+        strSQL = strSQL & "	  UserGroupID, "
+        strSQL = strSQL & "	  Deleted, "
+        'If rObjACMS.Source_Table_Type = GeneralManager.GetTemporaryTable Then
+        strSQL = strSQL & "   Effective_Date, "
+        'End If
+        strSQL = strSQL & "	  CreatedDate, "
+        strSQL = strSQL & "	  CreatedBy, "
+        strSQL = strSQL & "	  ModifiedDate, "
+        strSQL = strSQL & "	  ModifiedBy) "
+        strSQL = strSQL & " Values ( "
+        strSQL = strSQL & "	  @user_id, "
+        strSQL = strSQL & "	  @password, "
+        strSQL = strSQL & "	  @name, "
+        strSQL = strSQL & "	  @email, "
+        strSQL = strSQL & "   @emp_id, "
+        strSQL = strSQL & "	  @department, "
+        strSQL = strSQL & "	  @user_group_id, "
+        strSQL = strSQL & "   @deleted, "
+        'If rObjACMS.Source_Table_Type = GeneralManager.GetTemporaryTable Then
+        strSQL = strSQL & "   @Effective_Date,"
+        'End If       
+        strSQL = strSQL & "	  @created_date, "
+        strSQL = strSQL & "	  @created_by, "
+        strSQL = strSQL & "	  getdate(), "
+        strSQL = strSQL & "	  @modified_by) "
+        sqlCmd.CommandText = strSQL
+        '------------------------------------------------------------------------------------------------
+        sqlCmd.Parameters.Clear()
+        sqlCmd.Parameters.AddWithValue("@user_id", rObjACMS.User_ID)
+        sqlCmd.Parameters.AddWithValue("@password", rObjACMS.Password)
+        sqlCmd.Parameters.AddWithValue("@name", rObjACMS.User_Name)
+        sqlCmd.Parameters.AddWithValue("@email", rObjACMS.Email)
+        sqlCmd.Parameters.AddWithValue("@department", rObjACMS.Department)
+        sqlCmd.Parameters.AddWithValue("@user_group_id", rObjACMS.User_Group_ID)
+        sqlCmd.Parameters.AddWithValue("@deleted", rObjACMS.Deleted)
+        sqlCmd.Parameters.AddWithValue("@created_by", rObjACMS.Created_By)
+        sqlCmd.Parameters.AddWithValue("@modified_by", rObjACMS.LastUpdated_By)
+        sqlCmd.Parameters.AddWithValue("@created_date", rObjACMS.Creation_Date)
+        sqlCmd.Parameters.AddWithValue("@Effective_Date", IIf(rObjACMS.Effective_Date = "", Format(Date.Now, GeneralManager.GetDateTimeEntryFormatConfig) & " " & Format(Date.Now, GeneralManager.GetTimeEntryFormatConfig), rObjACMS.Effective_Date & " " & rObjACMS.Effective_Time))
+        sqlCmd.Parameters.AddWithValue("@emp_id", rObjACMS.Employee_ID)
+        sqlCmd.ExecuteNonQuery()
+
+      End If
+
+      trnSQL.Commit()
+
+    Catch ex As SqlException
+      trnSQL.Rollback()
+      rObjMessage.MsgCode = "DeletingUser"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      trnSQL.Dispose()
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+  End Sub
+
+  Public Shared Sub ReactivateUser(ByVal rObjACMS As ACMS, ByRef rObjMessage As MessageObject)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section deletes user record.                                             ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim strSQL As String = ""
+
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rObjACMS.System_Code, rObjMessage)
+
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+    Dim trnSQL = conSQL.BeginTransaction(GeneralManager.GetIsolationLevelNormal)
+
+    Try
+
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+      sqlCmd.CommandTimeout = GeneralManager.GetSQLLockingTimeoutSecondConfig()
+      sqlCmd.Transaction = trnSQL
+
+
+      '------------------------------------------------------------------------------------------------
+      '--- Delete User Head
+      '------------------------------------------------------------------------------------------------
+      'strSQL = "sproc_UserDeactivateUser"
+      'sqlCmd.CommandType = CommandType.StoredProcedure
+      strSQL = ""
+      strSQL = strSQL & "Update cfwUser "
+      strSQL = strSQL & "set    Deleted       = @deleted, "
+      strSQL = strSQL & "	      ModifiedBy    = @modified_by, "
+      strSQL = strSQL & "	      ModifiedDate  = getdate() "
+      strSQL = strSQL & "Where  UserID        = @user_id "
+      '------------------------------------------------------------------------------------------------
+      sqlCmd.CommandText = strSQL
+      sqlCmd.Parameters.Clear()
+      sqlCmd.Parameters.AddWithValue("@user_id", rObjACMS.User_ID)
+      sqlCmd.Parameters.AddWithValue("@Deleted", 0)
+      sqlCmd.Parameters.AddWithValue("@modified_by", rObjACMS.LastUpdated_By)
+      sqlCmd.ExecuteNonQuery()
+
+      trnSQL.Commit()
+
+    Catch ex As SqlException
+      trnSQL.Rollback()
+      rObjMessage.MsgCode = "UpdatingUserStatus"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      trnSQL.Dispose()
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+  End Sub
+
+  Public Shared Function GetUserListByReportingTo(ByVal rStrSystemCode As String, ByVal rStrRequesterID As String, ByRef rObjMessage As MessageObject) As DataSet 'ok
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section bind users records based on Requester.                                            ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim dtsThis As DataSet = New DataSet
+    Dim sqlAdapter As SqlDataAdapter
+    Dim strSQL As String = ""
+    Dim strEmployeeChecking As String = ""
+    Dim i As Integer = 0
+    Dim lstEmployee As List(Of Employee) = New List(Of Employee)
+
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rStrSystemCode, rObjMessage)
+
+    lstEmployee = EmployeeManager.GetEmployees("", "", "", "", "", "A", rStrRequesterID, "", "", "", rObjMessage, "")
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+
+    Try
+
+      If lstEmployee.Count > 0 Then
+        For i = 0 To lstEmployee.Count - 1
+          If strEmployeeChecking = "" Then
+            strEmployeeChecking = "Where Emp_ID in ( "
+          Else
+            strEmployeeChecking = strEmployeeChecking & " , "
+          End If
+          strEmployeeChecking = strEmployeeChecking & " @emp_id" & i
+        Next
+        strEmployeeChecking = strEmployeeChecking & " )"
+      End If
+
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+
+      '------------------------------------------------------------------------------------------------
+      strSQL = ""
+      strSQL = strSQL & "Select [Name] + '(' + Emp_ID + ')' as Description, UserID as Code "
+      strSQL = strSQL & "From   cfwUser as a "
+      strSQL = strSQL & strEmployeeChecking & " "
+      strSQL = strSQL & "Order  By " & ACMSDB.GetUserTableSortBy("") & " "
+      '------------------------------------------------------------------------------------------------
+
+      sqlCmd.CommandText = strSQL
+      sqlCmd.Parameters.Clear()
+
+      If lstEmployee.Count > 0 Then
+        For i = 0 To lstEmployee.Count - 1
+          sqlCmd.Parameters.AddWithValue("@emp_id" & i, lstEmployee(i).Employee_ID)
+        Next
+      End If
+      sqlAdapter = New SqlDataAdapter(sqlCmd)
+      sqlAdapter.Fill(dtsThis)
+
+
+    Catch ex As SqlException
+      rObjMessage.MsgCode = "GettingUsers"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+    Return dtsThis
+
+  End Function
+#End Region
+
+#Region "Public Function (User Group)"
+
+  Public Shared Function GetUserGroupList(ByVal rStrSystemCode As String, ByVal rIntLimitedAdminAccess As Integer, ByRef rObjMessage As MessageObject) As DataSet
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section binds Group Company list information.                                   ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim dtsThis As DataSet = New DataSet
+    Dim sqlAdapter As SqlDataAdapter
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim strSQL As String = ""
+
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rStrSystemCode, rObjMessage)
+
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+
+    Try
+
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+
+      '------------------------------------------------------------------------------------------------
+      strSQL = "sproc_UserGetUserGroupID"
+      sqlCmd.CommandType = CommandType.StoredProcedure
+      '------------------------------------------------------------------------------------------------
+
+      sqlCmd.CommandText = strSQL
+      sqlCmd.Parameters.Clear()
+      sqlCmd.Parameters.AddWithValue("@Deleted", 0)
+      sqlCmd.Parameters.AddWithValue("@FunctionAccessMode", DBNull.Value)
+      'objUser = UserManager.GetUserGroup(GeneralManager.GetCurrentUserID, GeneralManager.GetGroupLimitedAdmin, rObjMessage)
+      'If objUser IsNot Nothing Then
+      '  If objUser.Group_Code <> "" Then
+      '    sqlCmd.Parameters.AddWithValue("@FunctionAccessMode", rIntLimitedAdminAccess)
+      '  End If
+      'End If
+      sqlAdapter = New SqlDataAdapter(sqlCmd)
+      sqlAdapter.Fill(dtsThis)
+
+    Catch ex As SqlException
+      rObjMessage.MsgCode = "GettingMasterList"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+    Return dtsThis
+
+  End Function
+
+  Public Shared Function GetUserGroups(ByVal rStrSystemCode As String, ByVal rStrUserGroupID As String, ByVal rStrUserGroupName As String, ByRef rObjMessage As MessageObject, ByVal rStrSort As String) As List(Of ACMS) 'ok
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section bind user group records.                                            ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim objACMS As ACMS
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim sqlReader As SqlDataReader
+    Dim lstACMS As List(Of ACMS) = New List(Of ACMS)
+    Dim strSQL As String = ""
+    Dim i As Integer = 0
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rStrSystemCode, rObjMessage)
+
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+
+    Try
+
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+
+      '------------------------------------------------------------------------------------------------
+      strSQL = ""
+      strSQL = strSQL & "Select * "
+      strSQL = strSQL & "From   cfwUserGroup a (NOLOCK) "
+      strSQL = strSQL & "Where  (a.UserGroupID = @user_group_id or @user_group_id is null) and    "
+      strSQL = strSQL & "       (UserGroupName like @user_group_name or @user_group_name is null) "
+      strSQL = strSQL & "Order  By " & ACMSDB.GetUserGroupTableSortBy(rStrSort) & " "
+      '------------------------------------------------------------------------------------------------
+
+      sqlCmd.CommandText = strSQL
+      sqlCmd.Parameters.Clear()
+      sqlCmd.Parameters.AddWithValue("@user_group_id", IIf(rStrUserGroupID = "", DBNull.Value, rStrUserGroupID))
+      sqlCmd.Parameters.AddWithValue("@user_group_name", IIf(rStrUserGroupName = "", DBNull.Value, "%" & rStrUserGroupName & "%"))
+      sqlReader = sqlCmd.ExecuteReader(CommandBehavior.CloseConnection)
+
+      While sqlReader.Read()
+        objACMS = New ACMS()
+        objACMS.System_Code = rStrSystemCode
+        objACMS.System_Description = objSystemAccess.System_Description
+        objACMS.System_CompanyName = objSystemAccess.System_CompanyName
+        objACMS.User_Group_ID = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupID"))
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("UserGroupName")).Equals(DBNull.Value)) Then
+          objACMS.User_Group_Name = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupName"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Deleted")).Equals(DBNull.Value)) Then
+          objACMS.Deleted = sqlReader.GetBoolean(sqlReader.GetOrdinal("Deleted"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("MenuAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Menu_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("MenuAccessMode"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("FormAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Form_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("FormAccessMode"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("FunctionAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Function_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("FunctionAccessMode"))
+        End If
+        lstACMS.Add(objACMS)
+      End While
+      sqlReader.Close()
+
+    Catch ex As SqlException
+      rObjMessage.MsgCode = "GettingUserGroups"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+    Return lstACMS
+
+  End Function
+
+  Public Shared Function GetUserGroupsByAccess(ByVal rStrSystemCode As String, ByVal rIntAccess As Integer, ByRef rObjMessage As MessageObject) As List(Of ACMS) 'ok
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section bind user group records.                                            ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim objACMS As ACMS
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim sqlReader As SqlDataReader
+    Dim lstACMS As List(Of ACMS) = New List(Of ACMS)
+    Dim strSQL As String = ""
+    Dim i As Integer = 0
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rStrSystemCode, rObjMessage)
+
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+
+    Try
+
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+
+      '------------------------------------------------------------------------------------------------
+      strSQL = ""
+      strSQL = strSQL & "Select * "
+      strSQL = strSQL & "From   cfwUserGroup (NOLOCK) "
+      strSQL = strSQL & "Where  (Deleted = @deleted or @deleted is null) and "
+      strSQL = strSQL & "       (@function_access_mode IS NULL OR ((@function_access_mode & FunctionAccessMode) = @function_access_mode)) "
+      strSQL = strSQL & "Order  By UserGroupID "
+      '------------------------------------------------------------------------------------------------
+
+      sqlCmd.CommandText = strSQL
+      sqlCmd.Parameters.Clear()
+      sqlCmd.Parameters.AddWithValue("@deleted", 0)
+      sqlCmd.Parameters.AddWithValue("@function_access_mode", rIntAccess)
+      sqlReader = sqlCmd.ExecuteReader(CommandBehavior.CloseConnection)
+
+      While sqlReader.Read()
+        objACMS = New ACMS()
+        objACMS.System_Code = rStrSystemCode
+        objACMS.System_Description = objSystemAccess.System_Description
+        objACMS.System_CompanyName = objSystemAccess.System_CompanyName
+        objACMS.User_Group_ID = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupID"))
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("UserGroupName")).Equals(DBNull.Value)) Then
+          objACMS.User_Group_Name = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupName"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Deleted")).Equals(DBNull.Value)) Then
+          objACMS.Deleted = sqlReader.GetBoolean(sqlReader.GetOrdinal("Deleted"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("MenuAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Menu_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("MenuAccessMode"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("FormAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Form_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("FormAccessMode"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("FunctionAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Function_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("FunctionAccessMode"))
+        End If
+        lstACMS.Add(objACMS)
+      End While
+      sqlReader.Close()
+
+    Catch ex As SqlException
+      rObjMessage.MsgCode = "GettingUserGroups"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+    Return lstACMS
+
+  End Function
+
+  Public Shared Function GetUserGroup(ByVal rStrSystemCode As String, ByVal rStrUserGroupID As String, ByRef rObjMessage As MessageObject) As ACMS
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section bind user group record.                                         ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim objACMS As ACMS = New ACMS()
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim sqlReader As SqlDataReader
+    Dim strSQL As String = ""
+    Dim i As Integer = 0
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rStrSystemCode, rObjMessage)
+
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+
+    Try
+
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+
+      '------------------------------------------------------------------------------------------------
+      strSQL = ""
+      strSQL = strSQL & "Select * "
+      strSQL = strSQL & "From   cfwUserGroup a  "
+      strSQL = strSQL & "Where  (a.UserGroupID = @user_group_id )"
+      '------------------------------------------------------------------------------------------------
+
+      sqlCmd.CommandText = strSQL
+      sqlCmd.Parameters.Clear()
+      sqlCmd.Parameters.AddWithValue("@user_group_id", rStrUserGroupID)
+      sqlReader = sqlCmd.ExecuteReader(CommandBehavior.CloseConnection)
+
+      While sqlReader.Read()
+        objACMS = New ACMS()
+        objACMS.System_Code = rStrSystemCode
+        objACMS.System_Description = objSystemAccess.System_Description
+        objACMS.System_CompanyName = objSystemAccess.System_CompanyName
+        objACMS.User_Group_ID = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupID"))
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("UserGroupName")).Equals(DBNull.Value)) Then
+          objACMS.User_Group_Name = sqlReader.GetString(sqlReader.GetOrdinal("UserGroupName"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("Deleted")).Equals(DBNull.Value)) Then
+          objACMS.Deleted = sqlReader.GetBoolean(sqlReader.GetOrdinal("Deleted"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("MenuAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Menu_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("MenuAccessMode"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("FormAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Form_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("FormAccessMode"))
+        End If
+        If Not (sqlReader.GetValue(sqlReader.GetOrdinal("FunctionAccessMode")).Equals(DBNull.Value)) Then
+          objACMS.Function_Access_Mode = sqlReader.GetInt32(sqlReader.GetOrdinal("FunctionAccessMode"))
+        End If
+
+      End While
+      sqlReader.Close()
+
+    Catch ex As SqlException
+      rObjMessage.MsgCode = "GettingUserGroup"
+      rObjMessage.MsgType = "E"
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+    Return objACMS
+
+  End Function
+
+  Public Shared Sub InsertUpdateUserGroup(ByVal rObjACMS As ACMS, ByRef rObjMessage As MessageObject)
+
+    '-----------------------------------------------------------------------------------------
+    '---  1. This section inserts/updates server record.                                  ---
+    '-----------------------------------------------------------------------------------------
+
+    Dim conSQL As SqlConnection
+    Dim sqlCmd As SqlCommand
+    Dim strSQL As String = ""
+
+    Dim objSystemAccess As SystemAccess
+    objSystemAccess = SystemAccessManager.GetServer(rObjACMS.System_Code, rObjMessage)
+    rObjACMS.System_Description = objSystemAccess.System_Description
+    conSQL = New SqlConnection(GeneralManager.GetServerConnectionString(objSystemAccess.Conn_ServerName, objSystemAccess.Conn_DatabaseName, objSystemAccess.Conn_UserId, objSystemAccess.Conn_Password))
+    conSQL.Open()
+    Dim trnSQL = conSQL.BeginTransaction()
+
+    Try
+      sqlCmd = New SqlCommand()
+      sqlCmd.Connection = conSQL
+      sqlCmd.CommandTimeout = GeneralManager.GetSQLLockingTimeoutSecondConfig()
+      sqlCmd.Transaction = trnSQL
+
+
+      '--- Insert / Update
+
+      If (rObjACMS.Action = "INSERT") Then 'INSERT
+        '------------------------------------------------------------------------------------------------
+        sqlCmd.CommandType = CommandType.StoredProcedure
+        sqlCmd.CommandText = "sproc_UserCreateUserGroup"
+
+        '------------------------------------------------------------------------------------------------
+        sqlCmd.Parameters.Clear()
+        sqlCmd.Parameters.AddWithValue("@UserGroupID", rObjACMS.User_Group_ID)
+        sqlCmd.Parameters.AddWithValue("@UserGroupName", rObjACMS.User_Group_Name)
+        sqlCmd.Parameters.AddWithValue("@MenuAccessMode", rObjACMS.Menu_Access_Mode)
+        sqlCmd.Parameters.AddWithValue("@FormAccessMode", rObjACMS.Form_Access_Mode)
+        sqlCmd.Parameters.AddWithValue("@FunctionAccessMode", rObjACMS.Function_Access_Mode)
+        sqlCmd.Parameters.AddWithValue("@CreatedBy", rObjACMS.Created_By)
+        sqlCmd.Parameters.AddWithValue("@CreatedDate", Date.Now)
+        sqlCmd.Parameters.AddWithValue("@ModifiedBy", rObjACMS.LastUpdated_By)
+        sqlCmd.Parameters.AddWithValue("@ModifiedDate", Date.Now)
+      Else 'UPDATE
+        '------------------------------------------------------------------------------------------------
+        sqlCmd.CommandType = CommandType.StoredProcedure
+        sqlCmd.CommandText = "sproc_UserUpdateUserGroup"
+        '------------------------------------------------------------------------------------------------
+        sqlCmd.Parameters.Clear()
+        sqlCmd.Parameters.AddWithValue("@UserGroupID", rObjACMS.User_Group_ID)
+        sqlCmd.Parameters.AddWithValue("@UserGroupName", rObjACMS.User_Group_Name)
+        sqlCmd.Parameters.AddWithValue("@MenuAccessMode", rObjACMS.Menu_Access_Mode)
+        sqlCmd.Parameters.AddWithValue("@FormAccessMode", rObjACMS.Form_Access_Mode)
+        sqlCmd.Parameters.AddWithValue("@FunctionAccessMode", rObjACMS.Function_Access_Mode)
+        sqlCmd.Parameters.AddWithValue("@Deleted", rObjACMS.Deleted)
+        sqlCmd.Parameters.AddWithValue("@ModifiedBy", rObjACMS.LastUpdated_By)
+        sqlCmd.Parameters.AddWithValue("@ModifiedDate", Date.Now)
+
+      End If
+
+      sqlCmd.ExecuteNonQuery()
+      trnSQL.Commit()
+
+    Catch ex As SqlException
+      trnSQL.Rollback()
+      If (ex.Number = 2627 Or ex.Number = 2601) Then
+        rObjMessage.MsgCode = "DuplicationRecordUserGroup"
+        rObjMessage.MsgType = "W"
+      Else
+        rObjMessage.MsgCode = "InsertingUpdatingUserGroup"
+        rObjMessage.MsgType = "E"
+      End If
+      rObjMessage.MsgNumber = ex.Number
+      Throw
+    Finally
+      trnSQL.Dispose()
+      conSQL.Close()
+      conSQL.Dispose()
+    End Try
+
+  End Sub
+
+#End Region
+
+End Class

@@ -1,0 +1,46 @@
+# Visual Studio / .NET build output
+.vs/
+**/.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.pubxml.user
+*.pubxml
+
+# Publish / generated web output
+WebApp/bin/
+Web/obj/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+Thumbs.db
+
+# Private keys / certificates
+*.pfx
+*.snk
+*.publishsettings
+
+# Local configuration files containing environment credentials.
+# Add sanitized templates separately if needed.
+BL/app.config
+BL/My Project/Settings.Designer.vb
+BL/My Project/Settings.settings
+BatchJob/app.config
+UAM_EPS/UAM_EPS.dll.config
+Web/Web.config
+Web/crystalreportviewers12/Web.config
+Web/bin/*.config
+WebApp/Web.config
+WebApp/App_Data/PublishProfiles/
+WindowsService/App.config
+WindowsService/*.exe.config

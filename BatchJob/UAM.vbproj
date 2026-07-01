@@ -1,0 +1,270 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{CAB54CAD-B8B9-4F38-ACA1-484E0BAACF34}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <StartupObject>UAM.MainModule</StartupObject>
+    <RootNamespace>UAM</RootNamespace>
+    <AssemblyName>UAM</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Console</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>UAM.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>UAM.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Web" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="app_code\business_logic\ACMS.vb" />
+    <Compile Include="app_code\business_logic\ACMSManager.vb" />
+    <Compile Include="app_code\business_logic\Approval.vb" />
+    <Compile Include="app_code\business_logic\ApprovalManager.vb" />
+    <Compile Include="app_code\business_logic\CFS.vb" />
+    <Compile Include="app_code\business_logic\CFSManager.vb" />
+    <Compile Include="app_code\business_logic\CLS.vb" />
+    <Compile Include="app_code\business_logic\CLSManager.vb" />
+    <Compile Include="app_code\business_logic\CMS.vb" />
+    <Compile Include="app_code\business_logic\CMSManager.vb" />
+    <Compile Include="app_code\business_logic\Employee.vb" />
+    <Compile Include="app_code\business_logic\EmployeeManager.vb" />
+    <Compile Include="app_code\business_logic\EmployeeTransferHistory.vb" />
+    <Compile Include="app_code\business_logic\EmployeeTransferHistoryManager.vb" />
+    <Compile Include="app_code\business_logic\ExitClearance.vb" />
+    <Compile Include="app_code\business_logic\ExitClearanceDetail.vb" />
+    <Compile Include="app_code\business_logic\ExitClearanceDetailManager.vb" />
+    <Compile Include="app_code\business_logic\ExitClearanceManager.vb" />
+    <Compile Include="app_code\business_logic\ExitClearanceRemark.vb" />
+    <Compile Include="app_code\business_logic\ExitClearanceRemarkManager.vb" />
+    <Compile Include="app_code\business_logic\External.vb" />
+    <Compile Include="app_code\business_logic\ExternalManager.vb" />
+    <Compile Include="app_code\business_logic\FPS.vb" />
+    <Compile Include="app_code\business_logic\FPSManager.vb" />
+    <Compile Include="app_code\business_logic\GeneralManager.vb" />
+    <Compile Include="app_code\business_logic\HandoverItem.vb" />
+    <Compile Include="app_code\business_logic\HandoverItemManager.vb" />
+    <Compile Include="app_code\business_logic\HDP.vb" />
+    <Compile Include="app_code\business_logic\HDPManager.vb" />
+    <Compile Include="app_code\business_logic\ICP.vb" />
+    <Compile Include="app_code\business_logic\ICPManager.vb" />
+    <Compile Include="app_code\business_logic\ICTS.vb" />
+    <Compile Include="app_code\business_logic\ICTSManager.vb" />
+    <Compile Include="app_code\business_logic\IFUND.vb" />
+    <Compile Include="app_code\business_logic\IFUNDManager.vb" />
+    <Compile Include="app_code\business_logic\Locking.vb" />
+    <Compile Include="app_code\business_logic\LockingDB.vb" />
+    <Compile Include="app_code\business_logic\LockingManager.vb" />
+    <Compile Include="app_code\business_logic\Master.vb" />
+    <Compile Include="app_code\business_logic\MasterManager.vb" />
+    <Compile Include="app_code\business_logic\Menu.vb" />
+    <Compile Include="app_code\business_logic\MenuManager.vb" />
+    <Compile Include="app_code\business_logic\MessageObject.vb" />
+    <Compile Include="app_code\business_logic\OrgStruct.vb" />
+    <Compile Include="app_code\business_logic\OrgStructManager.vb" />
+    <Compile Include="app_code\business_logic\RCS.vb" />
+    <Compile Include="app_code\business_logic\RCSManager.vb" />
+    <Compile Include="app_code\business_logic\RequestItem.vb" />
+    <Compile Include="app_code\business_logic\RequestItemManager.vb" />
+    <Compile Include="app_code\business_logic\RMI.vb" />
+    <Compile Include="app_code\business_logic\RMIManager.vb" />
+    <Compile Include="app_code\business_logic\StandardUser.vb" />
+    <Compile Include="app_code\business_logic\StandardUserManager.vb" />
+    <Compile Include="app_code\business_logic\SystemAccess.vb" />
+    <Compile Include="app_code\business_logic\SystemAccessManager.vb" />
+    <Compile Include="app_code\business_logic\TelephoneNumber.vb" />
+    <Compile Include="app_code\business_logic\TelephoneNumberManager.vb" />
+    <Compile Include="app_code\business_logic\User.vb" />
+    <Compile Include="app_code\business_logic\UserManager.vb" />
+    <Compile Include="app_code\data_access\ACMSDB.vb" />
+    <Compile Include="app_code\data_access\ApprovalDB.vb" />
+    <Compile Include="app_code\data_access\CFSDB.vb" />
+    <Compile Include="app_code\data_access\CLSDB.vb" />
+    <Compile Include="app_code\data_access\CMSDB.vb" />
+    <Compile Include="app_code\data_access\EmployeeDB.vb" />
+    <Compile Include="app_code\data_access\EmployeeTransferHistoryDB.vb" />
+    <Compile Include="app_code\data_access\ExitClearanceDB.vb" />
+    <Compile Include="app_code\data_access\ExitClearanceDetailDB.vb" />
+    <Compile Include="app_code\data_access\ExitClearanceRemarkDB.vb" />
+    <Compile Include="app_code\data_access\ExternalDB.vb" />
+    <Compile Include="app_code\data_access\FPSDB.vb" />
+    <Compile Include="app_code\data_access\HandoverItemDB.vb" />
+    <Compile Include="app_code\data_access\HDPDB.vb" />
+    <Compile Include="app_code\data_access\ICPDB.vb" />
+    <Compile Include="app_code\data_access\ICTSDB.vb" />
+    <Compile Include="app_code\data_access\IFUNDDB.vb" />
+    <Compile Include="app_code\data_access\MasterDB.vb" />
+    <Compile Include="app_code\data_access\MenuDB.vb" />
+    <Compile Include="app_code\data_access\OrgStructDB.vb" />
+    <Compile Include="app_code\data_access\RCSDB.vb" />
+    <Compile Include="app_code\data_access\RequestItemDB.vb" />
+    <Compile Include="app_code\data_access\RMIDB.vb" />
+    <Compile Include="app_code\data_access\StandardUserDB.vb" />
+    <Compile Include="app_code\data_access\SystemAccessDB.vb" />
+    <Compile Include="app_code\data_access\TelephoneNumberDB.vb" />
+    <Compile Include="app_code\data_access\UserDB.vb" />
+    <Compile Include="app_code\deployment\DeploymentManager.vb" />
+    <EmbeddedResource Include="app_globalresources\Message.resx">
+      <SubType>Designer</SubType>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Message.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Include="app_globalresources\Message.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Message.resx</DependentUpon>
+    </Compile>
+    <Compile Include="MainModule.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="app_code\overrides\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="app_globalresources\Caption.resx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>PublicVbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

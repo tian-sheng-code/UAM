@@ -1,0 +1,72 @@
+﻿.cssTextBox
+{
+  border-width:thin; 
+  border-bottom-width:thin;
+  border-top-width:thin;  
+  height:20px;
+  width :85%;
+}
+.cssTextBoxMandatory
+{
+  border-width: thin;
+  background-color: #FFFFCA;
+  height:20px;
+  width :85%;
+}
+.cssTextBoxError
+{
+  border-width: 2px;
+  height:20px;
+  width :85%;
+}
+.cssTextBoxReadOnly
+{
+  border-width: thin;
+  background-color: #F3F1F1;
+  height:20px;
+  width :85%;
+}
+.cssDropdown
+{
+  border-width:thin; 
+  border-bottom-width:thin;
+  border-top-width:thin; 
+  height:22px;
+  width :85%;
+}
+.cssDropdownMandatory
+{
+  border-width: thin;
+  background-color: #FFFFCA;
+  height:22px;
+  width :85%;
+}
+.cssDropdownError
+{
+  border-width: 2px;
+  height:22px;
+  width :85%;
+}
+.cssDropdownReadOnly
+{
+  border-width: thin;
+  background-color: #F3F1F1;
+  height:22px;
+  width :85%;
+}
+.cssLabelOK
+{
+  color: #228B22;
+}
+.cssLabelError
+{
+  color: #FF0000;
+}
+.cssLabelPending
+{
+  color: #FBB117;
+}
+.cssCheckBoxHeader
+{
+  font-weight : bold;  
+}

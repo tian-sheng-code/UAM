@@ -1,0 +1,475 @@
+﻿/*:root {
+    --body-linear-gradient-fr: #fff;
+    --body-linear-gradient-to: #efeff8;
+    --topnavbar-background: #343c48;
+    --primary-color-1: #435265;
+    --primary-color-1-outline: #56667b;
+    --primary-color-2: #b5526a;
+    --primary-color-3: #343c48;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #ca98a4;
+    --cssContent-background: #fff;
+    --color-gridhover: #ca98a4;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #637386;
+    --b-welcome-font: #637386;
+    --b-Mandatory-background: #b3516957;
+    --title-background: #b5526a;
+    --title-shadow: #531c29;
+    --grid-header-border: #596270;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #fff;
+    --namecard-wrap-font-1: #435265;
+    --namecard-wrap-font-2: #637386;
+    --custom-cssTextBoxError: #d05e1a5c;
+    --custom-cssTextBoxError-font: #343c48;
+    --custom-panel-background: #fff;
+    --card-body-background: #ececec;
+    --body-color: #495057;
+}*/
+
+/*bright blue*/
+/*:root {
+    --body-linear-gradient-fr: #fff;
+    --body-linear-gradient-to: #efeff8;
+    --topnavbar-background: #0084ab;
+    --primary-color-1: #0a99c3;
+    --primary-color-1-outline: #0ca7d3;
+    --primary-color-2: #044c62;
+    --primary-color-3: #0084ab;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #044c62;
+    --color-gridhover: #769faa;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #637386;
+    --b-welcome-font: #637386;
+    --b-Mandatory-background: #b3516957;
+    --title-background: #044c62;
+    --title-shadow: #011a22;
+    --grid-header-border: #0ca7d3;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #fff;
+    --namecard-wrap-font-1: #044c62;
+    --namecard-wrap-font-2: #637386;
+    --custom-cssTextBoxError: #04485cc4;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #fff;
+     --card-body-background:#ececec;
+        --body-color: #495057;
+}*/
+
+/*orange-grey*/
+/*:root {
+    --body-linear-gradient-fr: #d3d3d3;
+    --body-linear-gradient-to: #d3d3d3;
+    --topnavbar-background: #4f4f51;
+    --primary-color-1: #de7e6d;
+    --primary-color-1-outline: #de978a;
+    --primary-color-2: #4f4f51;
+    --primary-color-3: #4f4f51;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #4f4f51;
+    --color-gridhover: #f2c4ce;
+    --color-gridhover-font: #2c2b30;
+    --cssApplicationTitle: #4f4f51;
+    --b-welcome-font: #4f4f51;
+    --b-Mandatory-background: #b3516957;
+    --title-background: #4f4f51;
+    --title-shadow: #011a22;
+    --grid-header-border: #bbbbbf;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #ececec;
+    --namecard-wrap-font-1: #4f4f51;
+    --namecard-wrap-font-2: #637386;
+    --custom-cssTextBoxError: #04485cc4;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #ececec;
+    --card-body-background: #ececec;
+    --body-color: #495057;
+}*/
+
+/*purple*/
+/*:root {
+    --body-linear-gradient-fr: #2d283e;
+    --body-linear-gradient-to: #2d283e;
+    --topnavbar-background: #70698b;
+    --primary-color-1: #564f6f;
+    --primary-color-1-outline: #7a709d;
+    --primary-color-2: #2d283e;
+    --primary-color-3: #4c495d;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #bc6078;
+    --color-gridhover: #bc6078;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #a2adba;
+    --b-welcome-font: #a2adba;
+    --b-Mandatory-background: #b3516957;
+    --title-background: #bc6078;
+    --title-shadow: #982342;
+    --grid-header-border: #7a709d;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #ebeded;
+    --namecard-wrap-font-1: #4c495d;
+    --namecard-wrap-font-2: #bc6078;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #ebeded;
+    --card-body-background: #ececec;
+    --body-color: #495057;
+}*/
+
+/*grey-green highlight*/
+/*:root {
+    --body-linear-gradient-fr: #363538;
+    --body-linear-gradient-to: #363538;
+    --topnavbar-background: #8d8c8a;
+    --primary-color-1: #363538;
+    --primary-color-1-outline: #59585a;
+    --primary-color-2: #408697;
+    --primary-color-3: #363538;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #408697;
+    --color-gridhover: #85b8c5;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #f47621;
+    --b-welcome-font: #a2adba;
+    --b-Mandatory-background: #b3516957;
+    --title-background: #408697;
+    --title-shadow: #b25c11;
+    --grid-header-border: #59585a;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #ebeded;
+    --namecard-wrap-font-1: #363538;
+    --namecard-wrap-font-2: #408697;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #ebeded;
+     --card-body-background:#ececec;
+        --body-color: #495057;
+}*/
+
+/*orange brown*/
+/*:root {
+    --body-linear-gradient-fr: #ffeee4;
+    --body-linear-gradient-to: #e5c7bc;
+    --topnavbar-background: #692705;
+    --primary-color-1: #cf8b64;
+    --primary-color-1-outline: #e2a989;
+    --primary-color-2: #ff5700;
+    --primary-color-3: #5a4940;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #ff5700;
+    --color-gridhover: #fcb088;
+    --color-gridhover-font: #000;
+    --cssApplicationTitle: #f47621;
+    --b-welcome-font: #a2adba;
+    --b-Mandatory-background: #b3516957;
+    --title-background: #ff5700;
+    --title-shadow: #b25c11;
+    --grid-header-border: #59585a;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #fcf2ee;
+    --namecard-wrap-font-1: #363538;
+    --namecard-wrap-font-2: #408697;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #fcf2ee;
+    --card-body-background: #fcf2ee;
+        --body-color: #495057;
+}*/
+
+
+/*green*/
+/*:root {
+    --body-linear-gradient-fr: #f6f6f2;
+    --body-linear-gradient-to: #f6f6f2;
+    --topnavbar-background: #388087;
+    --primary-color-1: #6fb3b8;
+    --primary-color-1-outline: #67a2a6;
+    --primary-color-2: #388087;
+    --primary-color-3: #388087;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #3d6367;
+    --color-gridhover: #badfe7;
+    --color-gridhover-font: #2e4b4e;
+    --cssApplicationTitle: #3d6367;
+    --b-welcome-font: #56595c;
+    --b-Mandatory-background: #d1efe5;
+    --title-background: #388087;
+    --title-shadow: #464646;
+    --grid-header-border: #6fb3b8;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f6f6f2;
+    --namecard-wrap-font-1: #3d6367;
+    --namecard-wrap-font-2: #408697;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f6f6f2;
+    --card-body-background: #f6f6f2;
+    --body-color: #495057;
+}*/
+
+/*:root {
+    --body-linear-gradient-fr: #f6f6f2;
+    --body-linear-gradient-to: #f6f6f2;
+    --topnavbar-background: #2e6a0d;
+    --primary-color-1: #618f47;
+    --primary-color-1-outline: #6f9a57;
+    --primary-color-2: #2e6a0d;
+    --primary-color-3: #2e6a0d;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #f27e42ad;
+    --color-gridhover: #9ca176;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #3d6367;
+    --b-welcome-font: #56595c;
+    --b-Mandatory-background: #d1efe5;
+    --title-background: #cb7c50;
+    --title-shadow: #464646;
+    --grid-header-border: #6fb3b8;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f6f6f2;
+    --namecard-wrap-font-1: #3d6367;
+    --namecard-wrap-font-2: #3d6367;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f6f6f2;
+    --card-body-background: #f6f6f2;
+    --body-color: #495057;
+    --font-family: "Roboto", "Helvetica Neue", sans-serif;
+}*/
+
+/*orange dark green*/
+/*:root {
+    --body-linear-gradient-fr: #f6f6f2;
+    --body-linear-gradient-to: #f6f6f2;
+    --topnavbar-background: #f26a1b;
+    --topnavbarMenu-background: #f26a1b;
+    --topnavbar-background-Outline: #f26a1b;
+    --topmenu-highlight: #f98950;
+    --primary-color-1: #04423A;
+    --primary-color-1-outline: #04423a8f;
+    --primary-color-2: #f26a1b;
+    --primary-color-3: #04423a;
+    --primary-font-color: #fff;
+    --color-gridhover: #9ca176;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #3d6367;
+    --b-welcome-font: #56595c;
+    --b-Mandatory-background: #d3698236;
+    --b-disabled-background: #68886e24;
+    --title-background: #f26a1b;
+    --title-shadow: #464646;
+    --grid-header-border: #6fb3b8;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f6f6f2;
+    --namecard-wrap-font-1: #3d6367;
+    --namecard-wrap-font-2: #3d6367;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f6f6f2;
+    --card-body-background: #f6f6f2;
+    --body-color: #495057;
+    --font-family: "Roboto", "Helvetica Neue", sans-serif;
+}*/
+
+/*orange warm green*/
+:root {
+    --body-linear-gradient-fr: #f6f6f2;
+    --body-linear-gradient-to: #f6f6f2;
+    --topnavbar-background: #f26a1b;
+    --topnavbarMenu-background: #f26a1b;
+    --topnavbar-background-Outline: #f26a1b;
+    --topmenu-highlight: #f98950;
+    --primary-color-1: #366739;
+    --primary-color-1-outline: #3667398f;
+    --primary-color-2: #f26a1b;
+    --primary-color-3: #366739;
+    --primary-font-color: #fff;
+    --color-gridhover: #9ca176;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #3d6367;
+    --b-welcome-font: #56595c;
+    --b-Mandatory-background: #d3698236;
+    --b-disabled-background: #68886e24;
+    --title-background: #f26a1b;
+    --title-shadow: #464646;
+    --grid-header-border: #6fb3b8;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f6f6f2;
+    --namecard-wrap-font-1: #3d6367;
+    --namecard-wrap-font-2: #3d6367;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f6f6f2;
+    --card-body-background: #f6f6f2;
+    --body-color: #495057;
+    --font-family: "Roboto", "Helvetica Neue", sans-serif;
+}
+
+/*:root {
+    --body-linear-gradient-fr: #f6f6f2;
+    --body-linear-gradient-to: #f6f6f2;
+    --topnavbar-background: #f26a1b;
+    --topnavbarMenu-background: #f26a1b;
+    --topnavbar-background-Outline: #f26a1b;
+    --topmenu-highlight: #f98950;
+    --primary-color-1: #317302;
+    --primary-color-1-outline: #317302;
+    --primary-color-2: #f28705;
+    --primary-color-3: #317302;
+    --primary-font-color: #fff;
+    --color-gridhover: #9ca176;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #3d6367;
+    --b-welcome-font: #56595c;
+    --b-Mandatory-background: #d3698236;
+    --b-disabled-background: #68886e24;
+    --title-background: #f26a1b;
+    --title-shadow: #464646;
+    --grid-header-border: #6fb3b8;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f6f6f2;
+    --namecard-wrap-font-1: #3d6367;
+    --namecard-wrap-font-2: #3d6367;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f6f6f2;
+    --card-body-background: #f6f6f2;
+    --body-color: #495057;
+    --font-family: "Roboto", "Helvetica Neue", sans-serif;
+}*/
+
+
+/*:root {
+    --body-linear-gradient-fr: #f6f6f2;
+    --body-linear-gradient-to: #f6f6f2;
+    --topnavbar-background: #f26a1b;
+    --topnavbarMenu-background: #f26a1b;
+    --topnavbar-background-Outline: #f26a1b;
+    --topmenu-highlight: #f98950;
+    --primary-color-1: #04423A;
+    --primary-color-1-outline: #04423a8f;
+    --primary-color-2: #04423ab3;
+    --primary-color-3: #317302;
+    --primary-font-color: #fff;
+    --color-gridhover: #9ca176;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #3d6367;
+    --b-welcome-font: #56595c;
+    --b-Mandatory-background: #d1efe5;
+    --title-background: #f26a1b;
+    --title-shadow: #464646;
+    --grid-header-border: #6fb3b8;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f6f6f2;
+    --namecard-wrap-font-1: #3d6367;
+    --namecard-wrap-font-2: #3d6367;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f6f6f2;
+    --card-body-background: #f6f6f2;
+    --body-color: #495057;
+    --font-family: "Roboto", "Helvetica Neue", sans-serif;
+}*/
+
+
+/*soft green pink*/
+/*:root {
+    --body-linear-gradient-fr: #f6f6f2;
+    --body-linear-gradient-to: #f6f6f2;
+    --topnavbar-background: #4b6c51;
+    --topnavbarMenu-background: #4b6c51;
+    --topnavbar-background-Outline: #4b6c51;
+    --topmenu-highlight: #da8c9e;
+    --primary-color-1: #4b6c51;
+    --primary-color-1-outline: #4b6c518f;
+    --primary-color-2: #d36982;
+    --primary-color-3: #68886e;
+    --primary-font-color: #fff;
+    --color-gridhover: #e5b5c0;
+    --color-gridhover-font: #4d3d3d;
+    --cssApplicationTitle: #3d6367;
+    --b-welcome-font: #56595c;
+    --b-Mandatory-background: #d3698236;
+    --b-disabled-background: #68886e24;
+    --title-background: #d36982;
+    --title-shadow: #464646;
+    --grid-header-border: #cdcdcd;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f6f6f2;
+    --namecard-wrap-font-1: #3d6367;
+    --namecard-wrap-font-2: #3d6367;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f6f6f2;
+    --card-body-background: #f6f6f2;
+    --body-color: #495057;
+    --font-family: "Roboto", "Helvetica Neue", sans-serif;
+}*/
+
+/*soft green orange*/
+/*:root {
+    --body-linear-gradient-fr: #f6f6f2;
+    --body-linear-gradient-to: #f6f6f2;
+    --topnavbar-background: #4b6c51;
+    --topnavbarMenu-background: #4b6c51;
+    --topnavbar-background-Outline: #4b6c51;
+    --topmenu-highlight: #f98d4d;
+    --primary-color-1: #4b6c51;
+    --primary-color-1-outline: #4b6c518f;
+    --primary-color-2: #f26a1b;
+    --primary-color-3: #68886e;
+    --primary-font-color: #fff;
+    --color-gridhover: #fc7626;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #3d6367;
+    --b-welcome-font: #56595c;
+    --b-Mandatory-background: #d3698236;
+    --b-disabled-background: #68886e24;
+    --title-background: #f26a1b;
+    --title-shadow: #464646;
+    --grid-header-border: #cdcdcd;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f6f6f2;
+    --namecard-wrap-font-1: #3d6367;
+    --namecard-wrap-font-2: #3d6367;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f6f6f2;
+    --card-body-background: #f6f6f2;
+    --body-color: #495057;
+    --font-family: "Roboto", "Helvetica Neue", sans-serif;
+}*/
+
+
+/*brown*/
+/*:root {
+    --body-linear-gradient-fr: #d8d0d0;
+    --body-linear-gradient-to: #d8d0d0;
+    --topnavbar-background: #413f3d;
+    --primary-color-1: #697184;
+    --primary-color-1-outline: #8891a6;
+    --primary-color-2: #413f3d;
+    --primary-color-3: #7a7171;
+    --primary-font-color: #fff;
+    --topmenu-highlight: #413f3d;
+    --color-gridhover: #697184a3;
+    --color-gridhover-font: #fff;
+    --cssApplicationTitle: #676460;
+    --b-welcome-font: #676460;
+    --b-Mandatory-background: #b3516957;
+    --title-background: #413f3d;
+    --title-shadow: #464646;
+    --grid-header-border: #bbbbbf;
+    --grid-border: #bbbbbf;
+    --cssContent-background: #f2f1ef;
+    --namecard-wrap-font-1: #676460;
+    --namecard-wrap-font-2: #676460;
+    --custom-cssTextBoxError: #363343d9;
+    --custom-cssTextBoxError-font: #fff;
+    --custom-panel-background: #f2f1ef;
+    --card-body-background: #f2f1ef;
+        --body-color: #495057;
+}*/
+

@@ -1,0 +1,1069 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DeletingCompany" xml:space="preserve">
+    <value>Error in Deleting Company</value>
+  </data>
+  <data name="DeletingUser" xml:space="preserve">
+    <value>Error in Deleting User</value>
+  </data>
+  <data name="DeletingUserGroup" xml:space="preserve">
+    <value>Error in Deleting User Group</value>
+  </data>
+  <data name="DeletingUserSectionOwner" xml:space="preserve">
+    <value>Error in Deleting User Section Owner</value>
+  </data>
+  <data name="GettingAccessControlGroup" xml:space="preserve">
+    <value>Error in Getting Access Control Group</value>
+  </data>
+  <data name="GettingAccessControls" xml:space="preserve">
+    <value>Error in Getting Access Control</value>
+  </data>
+  <data name="GettingAccessControlUser" xml:space="preserve">
+    <value>Error in Getting Access Control User</value>
+  </data>
+  <data name="GettingCompanies" xml:space="preserve">
+    <value>Error in Getting Companies</value>
+  </data>
+  <data name="GettingCompany" xml:space="preserve">
+    <value>Error in Getting Company</value>
+  </data>
+  <data name="GettingCompanyCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting Company Creation Last Updated</value>
+  </data>
+  <data name="GettingCurrentUserSectionOwners" xml:space="preserve">
+    <value>Error in Getting Current User Section Owners</value>
+  </data>
+  <data name="GettingIsAccessControlExist" xml:space="preserve">
+    <value>Error in Getting Is Access Control Exist</value>
+  </data>
+  <data name="GettingUser" xml:space="preserve">
+    <value>Error in Getting User</value>
+  </data>
+  <data name="GettingUserCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting User Creation Last Updated</value>
+  </data>
+  <data name="GettingUserGroup" xml:space="preserve">
+    <value>Error in Getting User Group</value>
+  </data>
+  <data name="GettingUserGroupCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting User Group Creation Last Updated</value>
+  </data>
+  <data name="GettingUserGroups" xml:space="preserve">
+    <value>Error in Getting User and Groups</value>
+  </data>
+  <data name="GettingUsers" xml:space="preserve">
+    <value>Error in Getting Users</value>
+  </data>
+  <data name="GettingUserSectionOwner" xml:space="preserve">
+    <value>Error in Getting User Section Owner</value>
+  </data>
+  <data name="GettingUserSectionOwnerCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting User Section Owner Creation Last Updated</value>
+  </data>
+  <data name="GettingUserSectionOwners" xml:space="preserve">
+    <value>Error in Getting User Section Owners</value>
+  </data>
+  <data name="InsertingUpdatingAccessControl" xml:space="preserve">
+    <value>Error in Inserting / Updating Access Control</value>
+  </data>
+  <data name="InsertingUpdatingCompany" xml:space="preserve">
+    <value>Error in Inserting / Updating Company</value>
+  </data>
+  <data name="InsertingUpdatingUser" xml:space="preserve">
+    <value>Error in Inserting / Updating User</value>
+  </data>
+  <data name="InsertingUpdatingUserGroup" xml:space="preserve">
+    <value>Error in Inserting / Updating User Group</value>
+  </data>
+  <data name="IsUserActive" xml:space="preserve">
+    <value>Error in Getting Is User Active</value>
+  </data>
+  <data name="InsertingUpdatingUserSectionOwner" xml:space="preserve">
+    <value>Error in Inserting / Updating User Section Owner</value>
+  </data>
+  <data name="UpdatingUserPassword" xml:space="preserve">
+    <value>Error in Updating User Password</value>
+  </data>
+  <data name="DeletingAccessControl" xml:space="preserve">
+    <value>Error in Deleting Access Control</value>
+  </data>
+  <data name="GettingUserOrGroup" xml:space="preserve">
+    <value>Error in Getting User or Group</value>
+  </data>
+  <data name="DeletingMaster" xml:space="preserve">
+    <value>Unable to delete data. Please make sure record is not in use.</value>
+  </data>
+  <data name="GettingMaster" xml:space="preserve">
+    <value>Error in Getting Master</value>
+  </data>
+  <data name="GettingMasterCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting Master Creation Last Updated</value>
+  </data>
+  <data name="GettingMasterList" xml:space="preserve">
+    <value>Error in Getting Master List</value>
+  </data>
+  <data name="GettingMasters" xml:space="preserve">
+    <value>Error in Getting Masters</value>
+  </data>
+  <data name="GettingSysAccessControlList" xml:space="preserve">
+    <value>Error in Getting System Access Control List</value>
+  </data>
+  <data name="InsertingUpdatingMaster" xml:space="preserve">
+    <value>Error in Inserting / Updating Master. Please verify your entry.</value>
+  </data>
+  <data name="DeletingMenu" xml:space="preserve">
+    <value>Error in Deleting Menu</value>
+  </data>
+  <data name="GettingMenu" xml:space="preserve">
+    <value>Error in Getting Menu</value>
+  </data>
+  <data name="GettingMenuCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting Menu Creation Last Updated</value>
+  </data>
+  <data name="GettingMenus" xml:space="preserve">
+    <value>Error in Getting Menus</value>
+  </data>
+  <data name="GettingPopulatedMenu" xml:space="preserve">
+    <value>Error in Getting Populated Menu</value>
+  </data>
+  <data name="GettingPopulatedSubMenu" xml:space="preserve">
+    <value>Error in Getting Populated Sub Menu</value>
+  </data>
+  <data name="InsertingUpdatingMenu" xml:space="preserve">
+    <value>Error in Inserting / Updating Menu</value>
+  </data>
+  <data name="DeleteExpiredLock" xml:space="preserve">
+    <value>Error in Deleting Expired Lock</value>
+  </data>
+  <data name="DeleteLockSpecificUser" xml:space="preserve">
+    <value>Error in Deleting Lock Specific User</value>
+  </data>
+  <data name="DeletingLock" xml:space="preserve">
+    <value>Error in Deleting Lock</value>
+  </data>
+  <data name="GettingLock" xml:space="preserve">
+    <value>Error in Getting Lock</value>
+  </data>
+  <data name="GettingLocks" xml:space="preserve">
+    <value>Error in Getting Locks</value>
+  </data>
+  <data name="InsertingUpdatingLock" xml:space="preserve">
+    <value>Error in Inserting / Updating Lock</value>
+  </data>
+  <data name="GettingCurrentCompanyCode" xml:space="preserve">
+    <value>Error in Getting Current Company Code</value>
+  </data>
+  <data name="UpdatingUserStatus" xml:space="preserve">
+    <value>Error in Updating User Status</value>
+  </data>
+  <data name="DeletingServer" xml:space="preserve">
+    <value>Error in Deleting Server</value>
+  </data>
+  <data name="GettingHistory" xml:space="preserve">
+    <value>Error in Getting History</value>
+  </data>
+  <data name="GettingServer" xml:space="preserve">
+    <value>Error in Getting Server</value>
+  </data>
+  <data name="GettingServers" xml:space="preserve">
+    <value>Error in Getting Servers</value>
+  </data>
+  <data name="GettingSystemAccess" xml:space="preserve">
+    <value>Error in Getting System Access</value>
+  </data>
+  <data name="InsertingUpdatingServer" xml:space="preserve">
+    <value>Error in Inserting / Updating Server</value>
+  </data>
+  <data name="GettingApprovals" xml:space="preserve">
+    <value>Error in Getting Approvals</value>
+  </data>
+  <data name="GettingApproval" xml:space="preserve">
+    <value>Error in Getting Approval</value>
+  </data>
+  <data name="InsertingUpdatingApproval" xml:space="preserve">
+    <value>Error in Inserting / Updating Approval</value>
+  </data>
+  <data name="UpdatingApproval" xml:space="preserve">
+    <value>Error in Updating Approval</value>
+  </data>
+  <data name="InsertingHistory" xml:space="preserve">
+    <value>Error in Inserting History</value>
+  </data>
+  <data name="GettingDelegations" xml:space="preserve">
+    <value>Error in Getting Delegations</value>
+  </data>
+  <data name="GettingUserList" xml:space="preserve">
+    <value>Error in Getting User List</value>
+  </data>
+  <data name="InsertingUpdatingDelegation" xml:space="preserve">
+    <value>Error in Inserting / Updating Delegation</value>
+  </data>
+  <data name="GettingADUsers" xml:space="preserve">
+    <value>Error in Getting AD Users</value>
+  </data>
+  <data name="GettingApprovalCount" xml:space="preserve">
+    <value>Error in Getting Approval Count</value>
+  </data>
+  <data name="DeletingApproval" xml:space="preserve">
+    <value>Error in Deleting Approval</value>
+  </data>
+  <data name="GettingApprovalsSummary" xml:space="preserve">
+    <value>Error in Getting Approvals Summary</value>
+  </data>
+  <data name="InsertingUpdatingOrgStruct" xml:space="preserve">
+    <value>Error in Inserting / Updating Organization Structure</value>
+  </data>
+  <data name="DeletingOrgStruct" xml:space="preserve">
+    <value>Error in Deleting Organization Structure</value>
+  </data>
+  <data name="GettingOrgStruct" xml:space="preserve">
+    <value>Error in Getting Organization Structure</value>
+  </data>
+  <data name="GettingOrgStructCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting Organization Structure Creation Last Updated</value>
+  </data>
+  <data name="GettingOrgStructList" xml:space="preserve">
+    <value>Error in Getting Organization Structure List</value>
+  </data>
+  <data name="GettingOrgStructs" xml:space="preserve">
+    <value>Error in Getting Organization Structures</value>
+  </data>
+  <data name="DeletingEmployee" xml:space="preserve">
+    <value>Error in Deleting Employee</value>
+  </data>
+  <data name="GettingEmployee" xml:space="preserve">
+    <value>Error in Getting Employee</value>
+  </data>
+  <data name="GettingEmployeeCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting Employee Creation Last Updated</value>
+  </data>
+  <data name="GettingEmployeeList" xml:space="preserve">
+    <value>Error in Getting Employee List</value>
+  </data>
+  <data name="GettingEmployees" xml:space="preserve">
+    <value>Error in Getting Employees</value>
+  </data>
+  <data name="InsertingUpdatingEmployee" xml:space="preserve">
+    <value>Error in Inserting / Updating Employee</value>
+  </data>
+  <data name="DeletingEmployeeEmail" xml:space="preserve">
+    <value>Error in Deleting Employee Email</value>
+  </data>
+  <data name="InsertingUpdatingEmployeeEmail" xml:space="preserve">
+    <value>Error in Inserting / Updating Employee Email</value>
+  </data>
+  <data name="GettingUserRole" xml:space="preserve">
+    <value>Error in Getting User Role</value>
+  </data>
+  <data name="GettingUserRoles" xml:space="preserve">
+    <value>Error in Getting User Roles</value>
+  </data>
+  <data name="DeletingSystemAccess" xml:space="preserve">
+    <value>Error in Deleting System Access</value>
+  </data>
+  <data name="UpdatingSystemAccess" xml:space="preserve">
+    <value>Error in Updating System Access</value>
+  </data>
+  <data name="DeletingTechnician" xml:space="preserve">
+    <value>Error in Deleting Technician</value>
+  </data>
+  <data name="GettingTechnician" xml:space="preserve">
+    <value>Error in Getting Technician</value>
+  </data>
+  <data name="GettingTechnicians" xml:space="preserve">
+    <value>Error in Getting Technicians</value>
+  </data>
+  <data name="InsertingUpdatingTechnician" xml:space="preserve">
+    <value>Error in Inserting / Updating Technician</value>
+  </data>
+  <data name="UpdatingTechnicianStatus" xml:space="preserve">
+    <value>Error in Updating Technician Status</value>
+  </data>
+  <data name="DeletingTechnicianRole" xml:space="preserve">
+    <value>Error in Deleting Technician Role</value>
+  </data>
+  <data name="GettingTechnicianRole" xml:space="preserve">
+    <value>Error in Getting Technician Role</value>
+  </data>
+  <data name="GettingTechnicianRoles" xml:space="preserve">
+    <value>Error in Getting Technician Roles</value>
+  </data>
+  <data name="InsertingUpdatingTechnicianRole" xml:space="preserve">
+    <value>Error in Inserting / Updating Technician Role</value>
+  </data>
+  <data name="GettingSystemUsers" xml:space="preserve">
+    <value>Error in Getting System Users</value>
+  </data>
+  <data name="DeletingRole" xml:space="preserve">
+    <value>Error in Deleting Role</value>
+  </data>
+  <data name="InsertingUpdatingRole" xml:space="preserve">
+    <value>Error in Inserting / Updating Role</value>
+  </data>
+  <data name="GettingOrgStructDept" xml:space="preserve">
+    <value>Error in Getting Organization Structure Department</value>
+  </data>
+  <data name="GettingOrgStructDepts" xml:space="preserve">
+    <value>Error in Getting Organization Structure Departments</value>
+  </data>
+  <data name="UpdatingHistory" xml:space="preserve">
+    <value>Error in Updating History</value>
+  </data>
+  <data name="DeletingOrgStructDept" xml:space="preserve">
+    <value>Error in Deleting Organization Structure Department</value>
+  </data>
+  <data name="DeletingSystemDept" xml:space="preserve">
+    <value>Error in Deleting System Department</value>
+  </data>
+  <data name="GettingSystemDept" xml:space="preserve">
+    <value>Error in Getting System Department</value>
+  </data>
+  <data name="GettingSystemDepts" xml:space="preserve">
+    <value>Error in Getting System Departments</value>
+  </data>
+  <data name="InsertingUpdatingOrgStructDept" xml:space="preserve">
+    <value>Error in Inserting / Updating Organization Structure Department</value>
+  </data>
+  <data name="InsertingUpdatingSystemDept" xml:space="preserve">
+    <value>Error in Inserting / Updating System Department</value>
+  </data>
+  <data name="IsDepartmentInUsed" xml:space="preserve">
+    <value>Error in Checking Is Department In Used</value>
+  </data>
+  <data name="GettingUserCompanys" xml:space="preserve">
+    <value>Error in Getting User Companies</value>
+  </data>
+  <data name="GettingUserDepartments" xml:space="preserve">
+    <value>Error in Getting User Departments</value>
+  </data>
+  <data name="IsOrgStructInUsed" xml:space="preserve">
+    <value>Error in Checking Is Company In Used</value>
+  </data>
+  <data name="UpdatingServer" xml:space="preserve">
+    <value>Error in Updating Server</value>
+  </data>
+  <data name="DuplicationRecordTechnicianGroup" xml:space="preserve">
+    <value>Duplication of Record - Technician Group exists in the system</value>
+  </data>
+  <data name="DuplicationRecordUserItemProvider" xml:space="preserve">
+    <value>Duplication of Record - User Item Provider exists in the system</value>
+  </data>
+  <data name="IsHODInUsed" xml:space="preserve">
+    <value>Error in Getting Is HOD In Used</value>
+  </data>
+  <data name="UpdatingEmployeeHOD" xml:space="preserve">
+    <value>Error in Updating Employee HOD</value>
+  </data>
+  <data name="UpdatingEmployeeReportingTo" xml:space="preserve">
+    <value>Error in Updating Employee Reporting To</value>
+  </data>
+  <data name="GettingDelegation" xml:space="preserve">
+    <value>Error in Getting Delegation</value>
+  </data>
+  <data name="GettingMasterUserDatabaseList" xml:space="preserve">
+    <value>Error in Getting Master User Database List</value>
+  </data>
+  <data name="GettingMasterUserRoleList" xml:space="preserve">
+    <value>Error in Getting Master User Role List</value>
+  </data>
+  <data name="IsUserDatabaseUsed" xml:space="preserve">
+    <value>Error in Getting Is User Database Used</value>
+  </data>
+  <data name="IsUserRoleUsed" xml:space="preserve">
+    <value>Error in Getting Is User Role Used</value>
+  </data>
+  <data name="GettingActiveDelegation" xml:space="preserve">
+    <value>Error in Getting Active Delegation</value>
+  </data>
+  <data name="GettingDelegateeList" xml:space="preserve">
+    <value>Error in Getting Delegatee List</value>
+  </data>
+  <data name="GettingOutstandingRequests" xml:space="preserve">
+    <value>Error in Getting Outstanding Requests</value>
+  </data>
+  <data name="GettingEmployeesByDepartment" xml:space="preserve">
+    <value>Error in Getting Employees By Departments</value>
+  </data>
+  <data name="GettingLastRequest" xml:space="preserve">
+    <value>Error in Getting Last Request</value>
+  </data>
+  <data name="GettingRequest" xml:space="preserve">
+    <value>Error in Getting Request</value>
+  </data>
+  <data name="GettingRequests" xml:space="preserve">
+    <value>Error in Getting Requests</value>
+  </data>
+  <data name="InsertingUpdatingRequest" xml:space="preserve">
+    <value>Error in Inserting / Updating Request</value>
+  </data>
+  <data name="UpdatingRequestEffectiveDate" xml:space="preserve">
+    <value>Error in Updating Request Effective Date</value>
+  </data>
+  <data name="UpdatingRequestStatus" xml:space="preserve">
+    <value>Error in Updating Request Status</value>
+  </data>
+  <data name="DeletingRequestItem" xml:space="preserve">
+    <value>Error in Deleting Request Item</value>
+  </data>
+  <data name="GettingRequestItem" xml:space="preserve">
+    <value>Error in Getting Request Item</value>
+  </data>
+  <data name="GettingRequestItems" xml:space="preserve">
+    <value>Error in Getting Request Items</value>
+  </data>
+  <data name="InsertingUpdatingRequestItem" xml:space="preserve">
+    <value>Error in Inserting / Updating Request Item</value>
+  </data>
+  <data name="DeletingRequestItemDetail" xml:space="preserve">
+    <value>Error in Deleting Request Item Detail</value>
+  </data>
+  <data name="DeletingRequestItemRemark" xml:space="preserve">
+    <value>Error in Deleting Request Item Remark</value>
+  </data>
+  <data name="GettingRequestItemDetail" xml:space="preserve">
+    <value>Error in Getting Request Item Detail</value>
+  </data>
+  <data name="GettingRequestItemDetails" xml:space="preserve">
+    <value>Error in Getting Request Item Details</value>
+  </data>
+  <data name="GettingRequestItemRemark" xml:space="preserve">
+    <value>Error in Getting Request Item Remark</value>
+  </data>
+  <data name="GettingRequestItemRemarks" xml:space="preserve">
+    <value>Error in Getting Request Item Remarks</value>
+  </data>
+  <data name="InsertingUpdatingRequestItemDetail" xml:space="preserve">
+    <value>Error in Inserting / Updating Request Item Detail</value>
+  </data>
+  <data name="InsertingUpdatingRequestItemRemark" xml:space="preserve">
+    <value>Error in Inserting / Updating Request Item Remark</value>
+  </data>
+  <data name="DeletingItemCategory" xml:space="preserve">
+    <value>Error in Deleting Item Category</value>
+  </data>
+  <data name="GettingItemCategories" xml:space="preserve">
+    <value>Error in Getting Item Categories</value>
+  </data>
+  <data name="GettingItemCategory" xml:space="preserve">
+    <value>Error in Getting Item Category</value>
+  </data>
+  <data name="InsertingUpdatingItemCategory" xml:space="preserve">
+    <value>Error in Inserting / Updating Item Category</value>
+  </data>
+  <data name="DeletingItemCustomDropDown" xml:space="preserve">
+    <value>Error in Deleting Item Custom Drop Down</value>
+  </data>
+  <data name="GettingItemCustomDropDown" xml:space="preserve">
+    <value>Error in Getting Item Custom Drop Down</value>
+  </data>
+  <data name="GettingItemCustomDropDowns" xml:space="preserve">
+    <value>Error in Getting Item Custom Drop Downs</value>
+  </data>
+  <data name="InsertingUpdatingItemCustomDropDown" xml:space="preserve">
+    <value>Error in Inserting / Updating Item Custom Drop Down</value>
+  </data>
+  <data name="DeletingItem" xml:space="preserve">
+    <value>Error in Deleting Item</value>
+  </data>
+  <data name="GettingItem" xml:space="preserve">
+    <value>Error in Getting Item</value>
+  </data>
+  <data name="GettingItems" xml:space="preserve">
+    <value>Error in Getting Items</value>
+  </data>
+  <data name="InsertingUpdatingItem" xml:space="preserve">
+    <value>Error in Inserting / Updating Item</value>
+  </data>
+  <data name="GettingApprovalItem" xml:space="preserve">
+    <value>Error in Getting Approval Item</value>
+  </data>
+  <data name="UpdatingApprovalItem" xml:space="preserve">
+    <value>Error in Updating Approval Item</value>
+  </data>
+  <data name="DeletingApprovalItem" xml:space="preserve">
+    <value>Error in Deleting Approval Item</value>
+  </data>
+  <data name="DeletingRequestItemDetails" xml:space="preserve">
+    <value>Error in Deleting Requests Item Details</value>
+  </data>
+  <data name="ItemCategoryIsInUsed" xml:space="preserve">
+    <value>The item category is currently used in item(s). Delete only can be done if the item category is not in used.</value>
+  </data>
+  <data name="ExitClearanceChecklistIsInUsed" xml:space="preserve">
+    <value>The exit clearance checklist is currently used in exit clearance.</value>
+  </data>
+  <data name="ItemCategoryIsUsedInActiveItem" xml:space="preserve">
+    <value>The item category is currently used in active item(s). Set to Inactive status only can be done if the item category is not used by active item.</value>
+  </data>
+  <data name="EmployeeInNoticePeriod" xml:space="preserve">
+    <value>The employee is serving his/her notice period.</value>
+  </data>
+  <data name="DeleteExitClearance" xml:space="preserve">
+    <value>Error in Deleting Exit Clearance</value>
+  </data>
+  <data name="GetExitClearance" xml:space="preserve">
+    <value>Error in Getting Exit Clearance</value>
+  </data>
+  <data name="GetExitClearanceRemarks" xml:space="preserve">
+    <value>Error in Getting Exit Clearance Remarks</value>
+  </data>
+  <data name="GetExitClearances" xml:space="preserve">
+    <value>Error in Getting Exit Clearances</value>
+  </data>
+  <data name="GettingExitClearanceDetail" xml:space="preserve">
+    <value>Error in Getting Exit Clearance Detail</value>
+  </data>
+  <data name="InsertingUpdatingExitClearance" xml:space="preserve">
+    <value>Error in Inserting/Updating Exit Clearance</value>
+  </data>
+  <data name="UpdatingExitClearance" xml:space="preserve">
+    <value>Error in Updating Exit Clearance</value>
+  </data>
+  <data name="UpdatingExitClearanceDetail" xml:space="preserve">
+    <value>Error in Updating Exit Clearance Detail</value>
+  </data>
+  <data name="UpdatingExitClearanceRemark" xml:space="preserve">
+    <value>Error in Updating Exit Clearance Remark</value>
+  </data>
+  <data name="IsHandlerActive" xml:space="preserve">
+    <value>Error in Checking User as Handler</value>
+  </data>
+  <data name="DeletingHandoverItemDetails" xml:space="preserve">
+    <value>Error in Deleting Handover Item Details</value>
+  </data>
+  <data name="GettingHandoverItem" xml:space="preserve">
+    <value>Error in Getting Handover Item</value>
+  </data>
+  <data name="GettingHandoverItemCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting Handover Item Creation Last Updated</value>
+  </data>
+  <data name="GettingHandoverItemDetail" xml:space="preserve">
+    <value>Error in Getting Handover Item Detail</value>
+  </data>
+  <data name="GettingHandoverItemDetails" xml:space="preserve">
+    <value>Error in Getting Handover Item Details</value>
+  </data>
+  <data name="GettingHandoverItems" xml:space="preserve">
+    <value>Error in Getting Handover Items</value>
+  </data>
+  <data name="GettingRequestItemDetailsForHandover" xml:space="preserve">
+    <value>Error in Getting Request Item Details for Handover</value>
+  </data>
+  <data name="GettingRequestItemList" xml:space="preserve">
+    <value>Error in Getting Request Item List</value>
+  </data>
+  <data name="GettingTotalRequestItemDetails" xml:space="preserve">
+    <value>Error in Getting Total Request Item Details</value>
+  </data>
+  <data name="InsertingUpdatingHandoverItem" xml:space="preserve">
+    <value>Error in Inserting / Updating Handover Item</value>
+  </data>
+  <data name="InsertingUpdatingHandoverItemDetail" xml:space="preserve">
+    <value>Error in Inserting / Updating Handover Item Detail</value>
+  </data>
+  <data name="UpdatingHandoverItemStatus" xml:space="preserve">
+    <value>Error in Updating Handover Item Status</value>
+  </data>
+  <data name="GettingRequestItemCreationLastUpdated" xml:space="preserve">
+    <value>Error in Getting Request Item Last Updated</value>
+  </data>
+  <data name="MandatoryValue" xml:space="preserve">
+    <value>There is a mandatory item need to clear. &lt;br/&gt;Please check again !</value>
+  </data>
+  <data name="DeletingEmployeeTransferHistory" xml:space="preserve">
+    <value>Error in Deleting Employee Transfer History</value>
+  </data>
+  <data name="GetEmployeeTransferHistoryPendingStatus" xml:space="preserve">
+    <value>Error in Getting Employee Transfer History Pending Status</value>
+  </data>
+  <data name="InsertingUpdatingEmployeeTransferHistory" xml:space="preserve">
+    <value>Error in Inserting / Updating Employee Transfer History</value>
+  </data>
+  <data name="NoDataIsRetrieved" xml:space="preserve">
+    <value>No Data is Retrieved</value>
+  </data>
+  <data name="DelegateeWasAssigned" xml:space="preserve">
+    <value>Delegatee has delegated his/her task to &lt;someone&gt; within this period. Please choose another Delegatee.</value>
+  </data>
+  <data name="ApproverWasAssigned" xml:space="preserve">
+    <value>You cannot delegate your task to &lt;ToSomeone&gt; because &lt;FromSomeone&gt; has  delegated his/her task to you within this period.</value>
+  </data>
+  <data name="RequesterWasAssigned" xml:space="preserve">
+    <value>You cannot delegate your task to &lt;ToSomeone&gt; because &lt;FromSomeone&gt; has  delegated his/her task to you within this period.</value>
+  </data>
+  <data name="CanNotAssignedSelectedDelegatee" xml:space="preserve">
+    <value>Please choose another Delegatee.</value>
+  </data>
+  <data name="DuplicationRecordDelegation" xml:space="preserve">
+    <value>Duplication of Record - Delegation exists in the system</value>
+  </data>
+  <data name="CheckItemUsedInRequest" xml:space="preserve">
+    <value>Error in Checking Item Used in Request</value>
+  </data>
+  <data name="ItemIsInUsed" xml:space="preserve">
+    <value>The item is currently used in transaction(s). Delete only can be done if the item  is not in used.</value>
+  </data>
+  <data name="ItemIsUsedInTransaction" xml:space="preserve">
+    <value>The item is currently used in transaction(s). Set to Inactive status only can be done if the item category is not in used.</value>
+  </data>
+  <data name="TopMgtUsedInTransaction" xml:space="preserve">
+    <value>Changing Top Management setting in the middle of transaction is not allowed.</value>
+  </data>
+  <data name="GettingReviewItemRequired" xml:space="preserve">
+    <value>Error in Getting Review Item Required in Item Provider Review Detail</value>
+  </data>
+  <data name="DeleteItemCarPark" xml:space="preserve">
+    <value>Unable to delete data. Item may have been assigned.</value>
+  </data>
+  <data name="DeleteItemMobilePhone" xml:space="preserve">
+    <value>Unable to delete data. Item may have been assigned.</value>
+  </data>
+  <data name="DeleteItemMobilePlan" xml:space="preserve">
+    <value>Unable to delete data. Item may have been assigned.</value>
+  </data>
+  <data name="GetItemCarPark" xml:space="preserve">
+    <value>Error retrieving car park record. Record may have been removed.</value>
+  </data>
+  <data name="GetItemCarParkList" xml:space="preserve">
+    <value>Error retrieving car park list. Please try again later.</value>
+  </data>
+  <data name="GetItemMobilePhone" xml:space="preserve">
+    <value>Error retrieving mobile phone record. Record may have been removed.</value>
+  </data>
+  <data name="GetItemMobilePhoneList" xml:space="preserve">
+    <value>Error retrieving mobile phone list. Please try again later.</value>
+  </data>
+  <data name="GetItemMobilePlan" xml:space="preserve">
+    <value>Error retrieving mobile plan record. Record may have been removed.</value>
+  </data>
+  <data name="GetItemMobilePlanList" xml:space="preserve">
+    <value>Error retrieving mobile plan list. Please try again later.</value>
+  </data>
+  <data name="InsertingUpdatingItemCarPark" xml:space="preserve">
+    <value>Unable to save data. Please check your entry.</value>
+  </data>
+  <data name="InsertingUpdatingItemMobilePhone" xml:space="preserve">
+    <value>Unable to save data. Please check your entry.</value>
+  </data>
+  <data name="InsertingUpdatingItemMobilePlan" xml:space="preserve">
+    <value>Unable to save data. Please check your entry.</value>
+  </data>
+  <data name="GetItemCorporateCard" xml:space="preserve">
+    <value>Error retrieving corporate card record. Record may have been removed.</value>
+  </data>
+  <data name="GetItemCorporateCardList" xml:space="preserve">
+    <value>Error retrieving corporate card list. Please try again later.</value>
+  </data>
+  <data name="InsertingUpdatingItemCorporateCard" xml:space="preserve">
+    <value>Unable to save data. Please check your entry.</value>
+  </data>
+  <data name="DeleteItemCorporateCard" xml:space="preserve">
+    <value>Unable to delete data. Item may have been assigned.</value>
+  </data>
+  <data name="CheckItemUsedInHandover" xml:space="preserve">
+    <value>Error checking item used in handover</value>
+  </data>
+  <data name="GettingADUser" xml:space="preserve">
+    <value>Error getting AD account</value>
+  </data>
+  <data name="DeletingMasterExitClearance" xml:space="preserve">
+    <value>Unable to delete data. Please check if data is in use.</value>
+  </data>
+  <data name="DeletingItemBankToken" xml:space="preserve">
+    <value>Error in Deleting Bank Token</value>
+  </data>
+  <data name="GettingItemBankToken" xml:space="preserve">
+    <value>Error in retrieving Bank Token</value>
+  </data>
+  <data name="GettingItemBankTokenList" xml:space="preserve">
+    <value>Error in retrieving Bank Token list</value>
+  </data>
+  <data name="InsertingUpdatingItemBankToken" xml:space="preserve">
+    <value>Error in Inserting/Updating Bank Token</value>
+  </data>
+  <data name="DeletingMasterBankTokenEntityDetail" xml:space="preserve">
+    <value>Error in Deleting Bank Token Entity Detail</value>
+  </data>
+  <data name="DeletingMasterBankTokenEntityGroup" xml:space="preserve">
+    <value>Error in Deleting Bank Token Entity Group</value>
+  </data>
+  <data name="GettingMasterBankTokenEntityDetailList" xml:space="preserve">
+    <value>Error in Retrieving Bank Token Entity Detail</value>
+  </data>
+  <data name="GettingMasterBankTokenEntityGroup" xml:space="preserve">
+    <value>Error in Retrieving Bank Token Entity Group</value>
+  </data>
+  <data name="GettingMasterBankTokenEntityGroupList" xml:space="preserve">
+    <value>Error in Retrieving Bank Token Entity Group List</value>
+  </data>
+  <data name="InsertingUpdatingMasterBankTokenEntityDetail" xml:space="preserve">
+    <value>Error in Inserting/Updating Bank Token Entity Detail</value>
+  </data>
+  <data name="InsertingUpdatingMasterBankTokenEntityGroup" xml:space="preserve">
+    <value>Error in Inserting/Updating Bank Token Entity Group</value>
+  </data>
+  <data name="InsertingUpdatingTelephoneNumber" xml:space="preserve">
+    <value>Error in Inserting/ Updating Telephone Ext Number</value>
+  </data>
+  <data name="GettingBankTokenBankList" xml:space="preserve">
+    <value>Error in Getting Bank Token Bank List</value>
+  </data>
+  <data name="GettingBankTokenCompanyList" xml:space="preserve">
+    <value>Error in Getting Bank Token Company List</value>
+  </data>
+  <data name="GetBankTokenRequestList" xml:space="preserve">
+    <value>Error in Getting Bank Token Request List</value>
+  </data>
+  <data name="GettingRequestItemListForFulfillment" xml:space="preserve">
+    <value>Error in Getting Request Item List for Fulfillment</value>
+  </data>
+  <data name="InsertingRequestAction" xml:space="preserve">
+    <value>Error in Inserting Request Action</value>
+  </data>
+  <data name="GettingRequestList" xml:space="preserve">
+    <value>Error in Getting Request List</value>
+  </data>
+  <data name="GettingServerList" xml:space="preserve">
+    <value>Error in Getting Server List</value>
+  </data>
+  <data name="GettingItemProviderApplicationNameList" xml:space="preserve">
+    <value>Error in Getting Item Provider / Application Name List</value>
+  </data>
+  <data name="IsTopManagementApprover" xml:space="preserve">
+    <value>Error in Checking Top Management Approver</value>
+  </data>
+  <data name="GeneratingTransNo" xml:space="preserve">
+    <value>Error in Generating TransNo</value>
+  </data>
+  <data name="ResettingTransNo" xml:space="preserve">
+    <value>Error in Resetting TransNo</value>
+  </data>
+  <data name="EmailAuthenticate" xml:space="preserve">
+    <value>Error in Email Authentication</value>
+  </data>
+  <data name="GettingBankTokenDepts" xml:space="preserve">
+    <value>Error in Getting Bank Token Department Setup</value>
+  </data>
+  <data name="GettingDeptList" xml:space="preserve">
+    <value>Error in Getting Department List</value>
+  </data>
+  <data name="InsertingUpdatingMasterBankTokenDept" xml:space="preserve">
+    <value>Error in Inserting/Updating Bank Token Department Setup</value>
+  </data>
+  <data name="GettingMasterBankTokenAccessRight" xml:space="preserve">
+    <value>Error in Getting Master Bank Token Access Right</value>
+  </data>
+  <data name="GetItemBankTokenEmployeeList" xml:space="preserve">
+    <value>Error in Getting Item Bank Token Employee List</value>
+  </data>
+  <data name="NoRCSAccount" xml:space="preserve">
+    <value>Unable to find RCS account for this employee</value>
+  </data>
+  <data name="InsertingEmailLog" xml:space="preserve">
+    <value>Error in Inserting Email Log</value>
+  </data>
+  <data name="UpdatingEmailLogSentDate" xml:space="preserve">
+    <value>Error in Updating Email Log (Send Date)</value>
+  </data>
+  <data name="GettingEmailHistoryList" xml:space="preserve">
+    <value>Error in Getting Email History List</value>
+    <comment>Error in Getting Email History List</comment>
+  </data>
+  <data name="InsertingUpdatingDepartment" xml:space="preserve">
+    <value>Error in Inserting / Updating Department</value>
+  </data>
+  <data name="CheckRequestItemIsHandover" xml:space="preserve">
+    <value>Error in checking Request Item is already handover</value>
+  </data>
+  <data name="CreatingFolder" xml:space="preserve">
+    <value>Error in Creating Directory to Save Report</value>
+  </data>
+  <data name="SendingEmail" xml:space="preserve">
+    <value>Error in Sending Email</value>
+  </data>
+  <data name="SendingReminderEmail" xml:space="preserve">
+    <value>Error in Sending Reminder Email</value>
+  </data>
+  <data name="UpdatingRequestEmailKey" xml:space="preserve">
+    <value>Error in Updating Request Email Key</value>
+  </data>
+  <data name="UpdatingRequestItemEmailKey" xml:space="preserve">
+    <value>Error in Updating Request Item Email Key</value>
+  </data>
+  <data name="DeletingSystemDeactivate" xml:space="preserve">
+    <value>Error in Deleting System for Deactivation</value>
+  </data>
+  <data name="DuplicationRecordSystemDeactivate" xml:space="preserve">
+    <value>Duplication of Record - System for Deactivation exists in the system</value>
+  </data>
+  <data name="GettingSystemDeactivate" xml:space="preserve">
+    <value>Error In Getting System for Deactivation</value>
+  </data>
+  <data name="GettingSystemDeactivates" xml:space="preserve">
+    <value>Error in Getting Systems for Deactivation</value>
+  </data>
+  <data name="InsertingUpdatingSystemDeactivate" xml:space="preserve">
+    <value>Error in Inserting / Updating System for Deactivation</value>
+  </data>
+  <data name="MassUpdateEmployeeInvalid" xml:space="preserve">
+    <value>There're employee(s) which are not allowed to be updated (pending transfer department, pending exit clearance or inactive employee). Please revise your filter and try to update again</value>
+  </data>
+  <data name="InsertingUpdatingEmployeeAction" xml:space="preserve">
+    <value>Error in Inserting / Updating Employee Action</value>
+  </data>
+  <data name="GettingEmployeeAction" xml:space="preserve">
+    <value>Error in Getting Employee Action</value>
+  </data>
+  <data name="MassUpdateNoCheckboxSelected" xml:space="preserve">
+    <value>Please tick the checkbox for the information that need to be updated.</value>
+  </data>
+  <data name="MassUpdateNoInformationSelected" xml:space="preserve">
+    <value>Please select the information in the dropdown for the selected checkbox.</value>
+  </data>
+  <data name="DeletingReminderLog" xml:space="preserve">
+    <value>Error in Deleting Reminder Log</value>
+  </data>
+  <data name="InsertingUpdatingReminderLog" xml:space="preserve">
+    <value>Error in Inserting / Updating Reminder Log</value>
+  </data>
+  <data name="GettingADServer" xml:space="preserve">
+    <value>Error in Getting AD Server</value>
+  </data>
+  <data name="NoChangesFound" xml:space="preserve">
+    <value>Error in Submitting Request. No changes found in the user's information.</value>
+  </data>
+  <data name="GettingMappingCompanyCode" xml:space="preserve">
+    <value>Company Code is not found in the destination system.</value>
+  </data>
+  <data name="NoTravelAccount" xml:space="preserve">
+    <value>Unable to find Travel account for this employee</value>
+  </data>
+  <data name="GetApplicationListByADAccount" xml:space="preserve">
+    <value>Error in Getting Application List by ADAccount</value>
+  </data>
+  <data name="GetApplicationListByGroup" xml:space="preserve">
+    <value>Error in Getting Application List by Group</value>
+  </data>
+  <data name="GetLocker" xml:space="preserve">
+    <value>Error retrieving locker record. Record may have been removed.</value>
+  </data>
+  <data name="GetLockerList" xml:space="preserve">
+    <value>Error retrieving locker list. Please try again later.</value>
+  </data>
+  <data name="InsertingUpdatingLocker" xml:space="preserve">
+    <value>Error in Inserting / Updating Locker. Please verify your entry.</value>
+  </data>
+  <data name="DeleteLocker" xml:space="preserve">
+    <value>Error in Deleting Locker</value>
+  </data>
+  <data name="InsertingUpdatingLockerAssignment" xml:space="preserve">
+    <value>Error in Inserting / Updating Locker Assignment. Please verify your entry.</value>
+  </data>
+  <data name="DuplicationRecordHandoverApprovalAction" xml:space="preserve">
+    <value>Duplication of Record - Handover Approval Action exists in the system</value>
+  </data>
+  <data name="InsertingHandoverApprovalAction" xml:space="preserve">
+    <value>Error in Inserting / Updating Handover Approval Action</value>
+  </data>
+  <data name="GettingProcCategoryList" xml:space="preserve">
+    <value>LPS web service : Error in calling GetCategoryList</value>
+  </data>
+  <data name="GettingProcGroupList" xml:space="preserve">
+    <value>LPS web service : Error in calling GetGroupList</value>
+  </data>
+  <data name="GettingProcItems" xml:space="preserve">
+    <value>LPS web service : Error in calling GetItemData</value>
+  </data>
+  <data name="GettingProcSubCategoryList" xml:space="preserve">
+    <value>LPS web service : Error in calling GetSubCategoryList</value>
+  </data>
+  <data name="InsertingProcNewPR" xml:space="preserve">
+    <value>Error in calling InsertNewPR webservice</value>
+  </data>
+  <data name="CancellationRequest" xml:space="preserve">
+    <value>Error in calling CancellationRequest webservice</value>
+  </data>
+  <data name="CancelPR" xml:space="preserve">
+    <value>Error in calling CancelPR webservice</value>
+  </data>
+  <data name="CheckPRProcessFlag" xml:space="preserve">
+    <value>Error in calling CheckPRProcessFlag webservice</value>
+  </data>
+  <data name="GettingProcStatusTrackList" xml:space="preserve">
+    <value>LPS web service : Error in calling GetStatusTrackList</value>
+  </data>
+  <data name="UpdateRePurchasePR" xml:space="preserve">
+    <value>Error in calling UpdateRePurchasePR webservice</value>
+  </data>
+  <data name="GettingApprovalItemList" xml:space="preserve">
+    <value>Error in Getting Approval Item List</value>
+  </data>
+  <data name="GetPRCancelFlag" xml:space="preserve">
+    <value>Error in calling CheckPRProcessFlag webservice</value>
+  </data>
+  <data name="UpdatingHandoverEmailKey" xml:space="preserve">
+    <value>Error in Updating Handover Email Key</value>
+  </data>
+  <data name="GettingOutstandingExitClearanceReport" xml:space="preserve">
+    <value>Error in Getting Outstanding Exit Clearance</value>
+  </data>
+  <data name="GettingOutstandingRequestReport" xml:space="preserve">
+    <value>Error in Getting Outstanding Request </value>
+  </data>
+  <data name="UpdatingExitClearanceReminderDate" xml:space="preserve">
+    <value>Error in Updating Exit Clearance Reminder Date</value>
+  </data>
+  <data name="GetItemMobilePlanCodeBySysNo" xml:space="preserve">
+    <value>Error retrieving mobile plan record by Sys No. Record may have been removed.</value>
+  </data>
+  <data name="GettingAssetList" xml:space="preserve">
+    <value>AMS web service : Error in calling GetAssetList</value>
+  </data>
+  <data name="UpdatingDeployAsset" xml:space="preserve">
+    <value>AMS web service : Error in calling DeployAsset</value>
+  </data>
+  <data name="UpdatingReturnAsset" xml:space="preserve">
+    <value>AMS web service : Error in calling ReturnAsset</value>
+  </data>
+  <data name="InsertingUpdatingItemAssignmentHistory" xml:space="preserve">
+    <value>Error in Inserting / Updating Item Assignment Hisotry</value>
+  </data>
+  <data name="GettingMasterAccessRightsList" xml:space="preserve">
+    <value>Error in Getting Master Access Rights List</value>
+  </data>
+  <data name="GettingMappingCompanyID" xml:space="preserve">
+    <value>Company ID is not found in the destination system.</value>
+  </data>
+  <data name="GettingMappingSites" xml:space="preserve">
+    <value>Sites is not found in the destination system.</value>
+  </data>
+  <data name="GettingMappingDepartmentID" xml:space="preserve">
+    <value>Department ID is not found in the destination system.</value>
+  </data>
+  <data name="GetOrgStructDeptNotifications" xml:space="preserve">
+    <value>ERror in Getting Notification Recipient List</value>
+  </data>
+  <data name="InsertingUpdatingOrgStructDeptNotification" xml:space="preserve">
+    <value>Error in Insert/Update Notification Recipient List</value>
+  </data>
+  <data name="DeletingOrgStructDeptNotification" xml:space="preserve">
+    <value>Error in Deleting Notification Recipient List</value>
+  </data>
+</root>

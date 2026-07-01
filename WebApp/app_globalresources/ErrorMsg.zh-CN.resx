@@ -1,0 +1,1128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DeletingCompany" xml:space="preserve">
+    <value>删除公司出现错误</value>
+    <comment>Error in Deleting Company</comment>
+  </data>
+  <data name="DeletingUser" xml:space="preserve">
+    <value>删除用户出现错误</value>
+    <comment>Error in Deleting User</comment>
+  </data>
+  <data name="DeletingUserGroup" xml:space="preserve">
+    <value>删除用户组合出现错误</value>
+    <comment>Error in Deleting User Group</comment>
+  </data>
+  <data name="DeletingUserSectionOwner" xml:space="preserve">
+    <value>删除用户分组负责人出现错误</value>
+    <comment>Error in Deleting User Section Owner</comment>
+  </data>
+  <data name="GettingAccessControlGroup" xml:space="preserve">
+    <value>读取访问控制组合出现错误</value>
+    <comment>Error in Getting Access Control Group</comment>
+  </data>
+  <data name="GettingAccessControls" xml:space="preserve">
+    <value>读取访问控制出现错误</value>
+    <comment>Error in Getting Access Control</comment>
+  </data>
+  <data name="GettingAccessControlUser" xml:space="preserve">
+    <value>读取访问控制用户出现错误</value>
+    <comment>Error in Getting Access Control User</comment>
+  </data>
+  <data name="GettingCompanies" xml:space="preserve">
+    <value>读取公司出现错误</value>
+    <comment>Error in Getting Companies</comment>
+  </data>
+  <data name="GettingCompany" xml:space="preserve">
+    <value>读取公司出现错误</value>
+    <comment>Error in Getting Company</comment>
+  </data>
+  <data name="GettingCompanyCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新公司记录出现错误</value>
+    <comment>Error in Getting Company Creation Last Updated</comment>
+  </data>
+  <data name="GettingCurrentUserSectionOwners" xml:space="preserve">
+    <value>读取用户分组负责人出现错误</value>
+    <comment>Error in Getting Current User Section Owners</comment>
+  </data>
+  <data name="GettingIsAccessControlExist" xml:space="preserve">
+    <value>读取现有的访问控制出现错误</value>
+    <comment>Error in Getting Is Access Control Exist</comment>
+  </data>
+  <data name="GettingUser" xml:space="preserve">
+    <value>读取用户出现错误</value>
+    <comment>Error in Getting User</comment>
+  </data>
+  <data name="GettingUserCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新用户记录出现错误</value>
+    <comment>Error in Getting User Creation Last Updated</comment>
+  </data>
+  <data name="GettingUserGroup" xml:space="preserve">
+    <value>读取用户组合出现错误</value>
+    <comment>Error in Getting User Group</comment>
+  </data>
+  <data name="GettingUserGroupCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新用户分组记录出现错误</value>
+    <comment>Error in Getting User Group Creation Last Updated</comment>
+  </data>
+  <data name="GettingUserGroups" xml:space="preserve">
+    <value>读取用户及组合出现错误</value>
+    <comment>Error in Getting User and Groups</comment>
+  </data>
+  <data name="GettingUsers" xml:space="preserve">
+    <value>读取用户出现错误</value>
+    <comment>Error in Getting Users</comment>
+  </data>
+  <data name="GettingUserSectionOwner" xml:space="preserve">
+    <value>读取用户分组负责人出现错误</value>
+    <comment>Error in Getting User Section Owner</comment>
+  </data>
+  <data name="GettingUserSectionOwnerCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新用户分组负责人记录出现错误</value>
+    <comment>Error in Getting User Section Owner Creation Last Updated</comment>
+  </data>
+  <data name="GettingUserSectionOwners" xml:space="preserve">
+    <value>读取用户分组负责人出现错误</value>
+    <comment>Error in Getting User Section Owners</comment>
+  </data>
+  <data name="InsertingUpdatingAccessControl" xml:space="preserve">
+    <value>添新/更新访问控制出现错误</value>
+    <comment>Error in Inserting / Updating Access Control</comment>
+  </data>
+  <data name="InsertingUpdatingCompany" xml:space="preserve">
+    <value>添新/更新公司出现错误</value>
+    <comment>Error in Inserting / Updating Company</comment>
+  </data>
+  <data name="InsertingUpdatingUser" xml:space="preserve">
+    <value>添新/更新用户出现错误</value>
+    <comment>Error in Inserting / Updating User</comment>
+  </data>
+  <data name="InsertingUpdatingUserGroup" xml:space="preserve">
+    <value>添新/更新用户组合出现错误</value>
+    <comment>Error in Inserting / Updating User Group</comment>
+  </data>
+  <data name="IsUserActive" xml:space="preserve">
+    <value>读取用户是否有效出现错误</value>
+    <comment>Error in Getting Is User Active</comment>
+  </data>
+  <data name="InsertingUpdatingUserSectionOwner" xml:space="preserve">
+    <value>添新/更新用户分组负责人出现错误</value>
+    <comment>Error in Inserting / Updating User Section Owner</comment>
+  </data>
+  <data name="UpdatingUserPassword" xml:space="preserve">
+    <value>更新用户密码出现错误</value>
+    <comment>Error in Updating User Password</comment>
+  </data>
+  <data name="DeletingAccessControl" xml:space="preserve">
+    <value>删除访问控制出现错误</value>
+    <comment>Error in Deleting Access Control</comment>
+  </data>
+  <data name="GettingUserOrGroup" xml:space="preserve">
+    <value>读取用户/组合出现错误</value>
+    <comment>Error in Getting User or Group</comment>
+  </data>
+  <data name="DeletingMaster" xml:space="preserve">
+    <value>无法删除数据. 请确定记录不在使用中.</value>
+    <comment>Unable to delete data. Please make sure record is not in use.</comment>
+  </data>
+  <data name="GettingMaster" xml:space="preserve">
+    <value>读取主数据出现错误</value>
+    <comment>Error in Getting Master</comment>
+  </data>
+  <data name="GettingMasterCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新主数据记录出现错误</value>
+    <comment>Error in Getting Master Creation Last Updated</comment>
+  </data>
+  <data name="GettingMasterList" xml:space="preserve">
+    <value>读取主数据列表出现错误</value>
+    <comment>Error in Getting Master List</comment>
+  </data>
+  <data name="GettingMasters" xml:space="preserve">
+    <value>读取主数据出现错误</value>
+    <comment>Error in Getting Masters</comment>
+  </data>
+  <data name="GettingSysAccessControlList" xml:space="preserve">
+    <value>读取系统访问控制列表出现错误</value>
+    <comment>Error in Getting System Access Control List</comment>
+  </data>
+  <data name="InsertingUpdatingMaster" xml:space="preserve">
+    <value>添新/更新主数据出现错误. 请检查您的输入</value>
+    <comment>Error in Inserting / Updating Master. Please verify your entry.</comment>
+  </data>
+  <data name="DeletingMenu" xml:space="preserve">
+    <value>删除菜单出现错误</value>
+    <comment>Error in Deleting Menu</comment>
+  </data>
+  <data name="GettingMenu" xml:space="preserve">
+    <value>读取菜单出现错误</value>
+    <comment>Error in Getting Menu</comment>
+  </data>
+  <data name="GettingMenuCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新菜单记录出现错误</value>
+    <comment>Error in Getting Menu Creation Last Updated</comment>
+  </data>
+  <data name="GettingMenus" xml:space="preserve">
+    <value>读取菜单出现错误</value>
+    <comment>Error in Getting Menus</comment>
+  </data>
+  <data name="GettingPopulatedMenu" xml:space="preserve">
+    <value>读取已填充菜单出现错误</value>
+    <comment>Error in Getting Populated Menu</comment>
+  </data>
+  <data name="GettingPopulatedSubMenu" xml:space="preserve">
+    <value>读取已填充子菜单出现错误</value>
+    <comment>Error in Getting Populated Sub Menu</comment>
+  </data>
+  <data name="InsertingUpdatingMenu" xml:space="preserve">
+    <value>添新/更新菜单出现错误</value>
+    <comment>Error in Inserting / Updating Menu</comment>
+  </data>
+  <data name="DeleteExpiredLock" xml:space="preserve">
+    <value>删除过期被锁数据出现错误</value>
+    <comment>Error in Deleting Expired Lock</comment>
+  </data>
+  <data name="DeleteLockSpecificUser" xml:space="preserve">
+    <value>删除已被锁用户出现错误</value>
+    <comment>Error in Deleting Lock Specific User</comment>
+  </data>
+  <data name="DeletingLock" xml:space="preserve">
+    <value>删除被锁数据出现错误</value>
+    <comment>Error in Deleting Lock</comment>
+  </data>
+  <data name="GettingLock" xml:space="preserve">
+    <value>读取被锁数据出现错误</value>
+    <comment>Error in Getting Lock</comment>
+  </data>
+  <data name="GettingLocks" xml:space="preserve">
+    <value>读取被锁数据出现错误</value>
+    <comment>Error in Getting Locks</comment>
+  </data>
+  <data name="InsertingUpdatingLock" xml:space="preserve">
+    <value>添新/更新被锁数据出现错误</value>
+    <comment>Error in Inserting / Updating Lock</comment>
+  </data>
+  <data name="GettingCurrentCompanyCode" xml:space="preserve">
+    <value>读取公司代码出现错误</value>
+    <comment>Error in Getting Current Company Code</comment>
+  </data>
+  <data name="UpdatingUserStatus" xml:space="preserve">
+    <value>更新用户状态出现错误</value>
+    <comment>Error in Updating User Status</comment>
+  </data>
+  <data name="DeletingServer" xml:space="preserve">
+    <value>删除Server出现错误</value>
+    <comment>Error in Deleting Server</comment>
+  </data>
+  <data name="GettingHistory" xml:space="preserve">
+    <value>读取记录出现错误</value>
+    <comment>Error in Getting History</comment>
+  </data>
+  <data name="GettingServer" xml:space="preserve">
+    <value>读取Server出现错误</value>
+    <comment>Error in Getting Server</comment>
+  </data>
+  <data name="GettingServers" xml:space="preserve">
+    <value>读取Server出现错误</value>
+    <comment>Error in Getting Servers</comment>
+  </data>
+  <data name="GettingSystemAccess" xml:space="preserve">
+    <value>读取系统访问出现错误</value>
+    <comment>Error in Getting System Access</comment>
+  </data>
+  <data name="InsertingUpdatingServer" xml:space="preserve">
+    <value>添新/更新Server出现错误</value>
+    <comment>Error in Inserting / Updating Server</comment>
+  </data>
+  <data name="GettingApprovals" xml:space="preserve">
+    <value>读取批准出现错误</value>
+    <comment>Error in Getting Approvals</comment>
+  </data>
+  <data name="GettingApproval" xml:space="preserve">
+    <value>读取批准出现错误</value>
+    <comment>Error in Getting Approval</comment>
+  </data>
+  <data name="InsertingUpdatingApproval" xml:space="preserve">
+    <value>添新/更新批准出现错误</value>
+    <comment>Error in Inserting / Updating Approval</comment>
+  </data>
+  <data name="UpdatingApproval" xml:space="preserve">
+    <value>更新审批出现错误</value>
+    <comment>Error in Updating Approval</comment>
+  </data>
+  <data name="InsertingHistory" xml:space="preserve">
+    <value>添新记录出现错误</value>
+    <comment>Error in Inserting History</comment>
+  </data>
+  <data name="GettingDelegations" xml:space="preserve">
+    <value>读取授权出现错误</value>
+    <comment>Error in Getting Delegations</comment>
+  </data>
+  <data name="GettingUserList" xml:space="preserve">
+    <value>读取用户列表出现错误</value>
+    <comment>Error in Getting User List</comment>
+  </data>
+  <data name="InsertingUpdatingDelegation" xml:space="preserve">
+    <value>添新/更新授权出现错误</value>
+    <comment>Error in Inserting / Updating Delegation</comment>
+  </data>
+  <data name="GettingADUsers" xml:space="preserve">
+    <value>读取AD用户出现错误</value>
+    <comment>Error in Getting AD Users</comment>
+  </data>
+  <data name="GettingApprovalCount" xml:space="preserve">
+    <value>读取批准次数出现错误</value>
+    <comment>Error in Getting Approval Count</comment>
+  </data>
+  <data name="DeletingApproval" xml:space="preserve">
+    <value>删除批准出现错误</value>
+    <comment>Error in Deleting Approval</comment>
+  </data>
+  <data name="GettingApprovalsSummary" xml:space="preserve">
+    <value>读取批准总结出现错误</value>
+    <comment>Error in Getting Approvals Summary</comment>
+  </data>
+  <data name="InsertingUpdatingOrgStruct" xml:space="preserve">
+    <value>添新/更新组织架构出现错误</value>
+    <comment>Error in Inserting / Updating Organization Structure</comment>
+  </data>
+  <data name="DeletingOrgStruct" xml:space="preserve">
+    <value>删除组织架构出现错误</value>
+    <comment>Error in Deleting Organization Structure</comment>
+  </data>
+  <data name="GettingOrgStruct" xml:space="preserve">
+    <value>读取组织架构出现错误</value>
+    <comment>Error in Getting Organization Structure</comment>
+  </data>
+  <data name="GettingOrgStructCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新组织架构记录出现错误</value>
+    <comment>Error in Getting Organization Structure Creation Last Updated</comment>
+  </data>
+  <data name="GettingOrgStructList" xml:space="preserve">
+    <value>读取组织架构列表出现错误</value>
+    <comment>Error in Getting Organization Structure List</comment>
+  </data>
+  <data name="GettingOrgStructs" xml:space="preserve">
+    <value>读取组织架构出现错误</value>
+    <comment>Error in Getting Organization Structures</comment>
+  </data>
+  <data name="DeletingEmployee" xml:space="preserve">
+    <value>删除雇员出现错误</value>
+    <comment>Error in Deleting Employee</comment>
+  </data>
+  <data name="GettingEmployee" xml:space="preserve">
+    <value>读取雇员出现错误</value>
+    <comment>Error in Getting Employee</comment>
+  </data>
+  <data name="GettingEmployeeCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新雇员记录出现错误</value>
+    <comment>Error in Getting Employee Creation Last Updated</comment>
+  </data>
+  <data name="GettingEmployeeList" xml:space="preserve">
+    <value>读取雇员列表出现错误</value>
+    <comment>Error in Getting Employee List</comment>
+  </data>
+  <data name="GettingEmployees" xml:space="preserve">
+    <value>读取雇员出现错误</value>
+    <comment>Error in Getting Employees</comment>
+  </data>
+  <data name="InsertingUpdatingEmployee" xml:space="preserve">
+    <value>添新/更新雇员出现错误</value>
+    <comment>Error in Inserting / Updating Employee</comment>
+  </data>
+  <data name="DeletingEmployeeEmail" xml:space="preserve">
+    <value>删除雇员电邮出现错误</value>
+    <comment>Error in Deleting Employee Email</comment>
+  </data>
+  <data name="InsertingUpdatingEmployeeEmail" xml:space="preserve">
+    <value>添新/更新雇员电子邮箱出现错误</value>
+    <comment>Error in Inserting / Updating Employee Email</comment>
+  </data>
+  <data name="GettingUserRole" xml:space="preserve">
+    <value>读取用户角色出现错误</value>
+    <comment>Error in Getting User Role</comment>
+  </data>
+  <data name="GettingUserRoles" xml:space="preserve">
+    <value>读取用户角色出现错误</value>
+    <comment>Error in Getting User Roles</comment>
+  </data>
+  <data name="DeletingSystemAccess" xml:space="preserve">
+    <value>删除系统访问出现错误</value>
+    <comment>Error in Deleting System Access</comment>
+  </data>
+  <data name="UpdatingSystemAccess" xml:space="preserve">
+    <value>更新系统访问出现错误</value>
+    <comment>Error in Updating System Access</comment>
+  </data>
+  <data name="DeletingTechnician" xml:space="preserve">
+    <value>删除技术员出现错误</value>
+    <comment>Error in Deleting Technician</comment>
+  </data>
+  <data name="GettingTechnician" xml:space="preserve">
+    <value>读取技术员出现错误</value>
+    <comment>Error in Getting Technician</comment>
+  </data>
+  <data name="GettingTechnicians" xml:space="preserve">
+    <value>读取技术员出现错误</value>
+    <comment>Error in Getting Technicians</comment>
+  </data>
+  <data name="InsertingUpdatingTechnician" xml:space="preserve">
+    <value>添新/更新技术员出现错误</value>
+    <comment>Error in Inserting / Updating Technician</comment>
+  </data>
+  <data name="UpdatingTechnicianStatus" xml:space="preserve">
+    <value>更新技术员状态出现错误</value>
+    <comment>Error in Updating Technician Status</comment>
+  </data>
+  <data name="DeletingTechnicianRole" xml:space="preserve">
+    <value>删除技术员角色出现错误</value>
+    <comment>Error in Deleting Technician Role</comment>
+  </data>
+  <data name="GettingTechnicianRole" xml:space="preserve">
+    <value>读取技术员角色出现错误</value>
+    <comment>Error in Getting Technician Role</comment>
+  </data>
+  <data name="GettingTechnicianRoles" xml:space="preserve">
+    <value>读取技术员角色出现错误</value>
+    <comment>Error in Getting Technician Roles</comment>
+  </data>
+  <data name="InsertingUpdatingTechnicianRole" xml:space="preserve">
+    <value>添新/更新技术员角色出现错误</value>
+    <comment>Error in Inserting / Updating Technician Role</comment>
+  </data>
+  <data name="GettingSystemUsers" xml:space="preserve">
+    <value>读取系统用户出现错误</value>
+    <comment>Error in Getting System Users</comment>
+  </data>
+  <data name="DeletingRole" xml:space="preserve">
+    <value>删除角色出现错误</value>
+    <comment>Error in Deleting Role</comment>
+  </data>
+  <data name="InsertingUpdatingRole" xml:space="preserve">
+    <value>添新/更新角色出现错误</value>
+    <comment>Error in Inserting / Updating Role</comment>
+  </data>
+  <data name="GettingOrgStructDept" xml:space="preserve">
+    <value>读取部门组织架构出现错误</value>
+    <comment>Error in Getting Organization Structure Department</comment>
+  </data>
+  <data name="GettingOrgStructDepts" xml:space="preserve">
+    <value>读取部门组织架构出现错误</value>
+    <comment>Error in Getting Organization Structure Departments</comment>
+  </data>
+  <data name="UpdatingHistory" xml:space="preserve">
+    <value>更新记录出现错误</value>
+    <comment>Error in Updating History</comment>
+  </data>
+  <data name="DeletingOrgStructDept" xml:space="preserve">
+    <value>删除部门组织架构出现错误</value>
+    <comment>Error in Deleting Organization Structure Department</comment>
+  </data>
+  <data name="DeletingSystemDept" xml:space="preserve">
+    <value>删除系统部门出现错误</value>
+    <comment>Error in Deleting System Department</comment>
+  </data>
+  <data name="GettingSystemDept" xml:space="preserve">
+    <value>读取系统部门出现错误</value>
+    <comment>Error in Getting System Department</comment>
+  </data>
+  <data name="GettingSystemDepts" xml:space="preserve">
+    <value>读取系统部门出现错误</value>
+    <comment>Error in Getting System Departments</comment>
+  </data>
+  <data name="InsertingUpdatingOrgStructDept" xml:space="preserve">
+    <value>添新/更新部门组织架构出现错误</value>
+    <comment>Error in Inserting / Updating Organization Structure Department</comment>
+  </data>
+  <data name="InsertingUpdatingSystemDept" xml:space="preserve">
+    <value>添新/更新系统部门出现错误</value>
+    <comment>Error in Inserting / Updating System Department</comment>
+  </data>
+  <data name="IsDepartmentInUsed" xml:space="preserve">
+    <value>检查部门是否被使用出现错误</value>
+    <comment>Error in Checking Is Department In Used</comment>
+  </data>
+  <data name="GettingUserCompanys" xml:space="preserve">
+    <value>读取用户公司出现错误</value>
+    <comment>Error in Getting User Companies</comment>
+  </data>
+  <data name="GettingUserDepartments" xml:space="preserve">
+    <value>读取用户部门出现错误</value>
+    <comment>Error in Getting User Departments</comment>
+  </data>
+  <data name="IsOrgStructInUsed" xml:space="preserve">
+    <value>检查公司是否被使用出现错误</value>
+    <comment>Error in Checking Is Company In Used</comment>
+  </data>
+  <data name="UpdatingServer" xml:space="preserve">
+    <value>更新Server出现错误</value>
+    <comment>Error in Updating Server</comment>
+  </data>
+  <data name="DuplicationRecordTechnicianGroup" xml:space="preserve">
+    <value>重复记录 - 此技术员组合已存在系统中</value>
+    <comment>Duplication of Record - Technician Group exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordUserItemProvider" xml:space="preserve">
+    <value>重复记录 - 此项目供应用户已存在系统中</value>
+    <comment>Duplication of Record - User Item Provider exists in the system</comment>
+  </data>
+  <data name="IsHODInUsed" xml:space="preserve">
+    <value>读取部门负责人是否被使用出现错误</value>
+    <comment>Error in Getting Is HOD In Used</comment>
+  </data>
+  <data name="UpdatingEmployeeHOD" xml:space="preserve">
+    <value>更新雇员的部门主管出现错误</value>
+    <comment>Error in Updating Employee HOD</comment>
+  </data>
+  <data name="UpdatingEmployeeReportingTo" xml:space="preserve">
+    <value>更新雇员的直属上司出现错误</value>
+    <comment>Error in Updating Employee Reporting To</comment>
+  </data>
+  <data name="GettingDelegation" xml:space="preserve">
+    <value>读取授权出现错误</value>
+    <comment>Error in Getting Delegation</comment>
+  </data>
+  <data name="GettingMasterUserDatabaseList" xml:space="preserve">
+    <value>读取用户主数据库列表出现错误</value>
+    <comment>Error in Getting Master User Database List</comment>
+  </data>
+  <data name="GettingMasterUserRoleList" xml:space="preserve">
+    <value>读取用户角色列表出现错误</value>
+    <comment>Error in Getting Master User Role List</comment>
+  </data>
+  <data name="IsUserDatabaseUsed" xml:space="preserve">
+    <value>读取用户数据库是否被使用出现错误</value>
+    <comment>Error in Getting Is User Database Used</comment>
+  </data>
+  <data name="IsUserRoleUsed" xml:space="preserve">
+    <value>读取用户角色是否被使用出现错误</value>
+    <comment>Error in Getting Is User Role Used</comment>
+  </data>
+  <data name="GettingActiveDelegation" xml:space="preserve">
+    <value>读取有效授权出现错误</value>
+    <comment>Error in Getting Active Delegation</comment>
+  </data>
+  <data name="GettingDelegateeList" xml:space="preserve">
+    <value>读取被授权人列表出现错误</value>
+    <comment>Error in Getting Delegatee List</comment>
+  </data>
+  <data name="GettingOutstandingRequests" xml:space="preserve">
+    <value>读取未完成申请出现错误</value>
+    <comment>Error in Getting Outstanding Requests</comment>
+  </data>
+  <data name="GettingEmployeesByDepartment" xml:space="preserve">
+    <value>读取按部门雇员出现错误</value>
+    <comment>Error in Getting Employees By Departments</comment>
+  </data>
+  <data name="GettingLastRequest" xml:space="preserve">
+    <value>读取最新申请出现错误</value>
+    <comment>Error in Getting Last Request</comment>
+  </data>
+  <data name="GettingRequest" xml:space="preserve">
+    <value>读取申请出现错误</value>
+    <comment>Error in Getting Request</comment>
+  </data>
+  <data name="GettingRequests" xml:space="preserve">
+    <value>读取申请出现错误</value>
+    <comment>Error in Getting Requests</comment>
+  </data>
+  <data name="InsertingUpdatingRequest" xml:space="preserve">
+    <value>添新/更新申请出现错误</value>
+    <comment>Error in Inserting / Updating Request</comment>
+  </data>
+  <data name="UpdatingRequestEffectiveDate" xml:space="preserve">
+    <value>更新申请生效日期出现错误</value>
+    <comment>Error in Updating Request Effective Date</comment>
+  </data>
+  <data name="UpdatingRequestStatus" xml:space="preserve">
+    <value>更新申请状态出现错误</value>
+    <comment>Error in Updating Request Status</comment>
+  </data>
+  <data name="DeletingRequestItem" xml:space="preserve">
+    <value>删除申请项目出现错误</value>
+    <comment>Error in Deleting Request Item</comment>
+  </data>
+  <data name="GettingRequestItem" xml:space="preserve">
+    <value>读取申请项目出现错误</value>
+    <comment>Error in Getting Request Item</comment>
+  </data>
+  <data name="GettingRequestItems" xml:space="preserve">
+    <value>读取申请项目出现错误</value>
+    <comment>Error in Getting Request Items</comment>
+  </data>
+  <data name="InsertingUpdatingRequestItem" xml:space="preserve">
+    <value>添新/更新申请项目出现错误</value>
+    <comment>Error in Inserting / Updating Request Item</comment>
+  </data>
+  <data name="DeletingRequestItemDetail" xml:space="preserve">
+    <value>删除申请项目资料出现错误</value>
+    <comment>Error in Deleting Request Item Detail</comment>
+  </data>
+  <data name="DeletingRequestItemRemark" xml:space="preserve">
+    <value>删除申请项目备注出现错误</value>
+    <comment>Error in Deleting Request Item Remark</comment>
+  </data>
+  <data name="GettingRequestItemDetail" xml:space="preserve">
+    <value>读取申请项目资料出现错误</value>
+    <comment>Error in Getting Request Item Detail</comment>
+  </data>
+  <data name="GettingRequestItemDetails" xml:space="preserve">
+    <value>读取申请项目资料出现错误</value>
+    <comment>Error in Getting Request Item Details</comment>
+  </data>
+  <data name="GettingRequestItemRemark" xml:space="preserve">
+    <value>读取申请项目备注出现错误</value>
+    <comment>Error in Getting Request Item Remark</comment>
+  </data>
+  <data name="GettingRequestItemRemarks" xml:space="preserve">
+    <value>读取申请项目备注出现错误</value>
+    <comment>Error in Getting Request Item Remarks</comment>
+  </data>
+  <data name="InsertingUpdatingRequestItemDetail" xml:space="preserve">
+    <value>添新/更新申请项目资料出现错误</value>
+    <comment>Error in Inserting / Updating Request Item Detail</comment>
+  </data>
+  <data name="InsertingUpdatingRequestItemRemark" xml:space="preserve">
+    <value>添新/更新申请项目备注出现错误</value>
+    <comment>Error in Inserting / Updating Request Item Remark</comment>
+  </data>
+  <data name="DeletingItemCategory" xml:space="preserve">
+    <value>删除项目类别出现错误</value>
+    <comment>Error in Deleting Item Category</comment>
+  </data>
+  <data name="GettingItemCategories" xml:space="preserve">
+    <value>读取项目类别出现错误</value>
+    <comment>Error in Getting Item Categories</comment>
+  </data>
+  <data name="GettingItemCategory" xml:space="preserve">
+    <value>读取项目类别出现错误</value>
+    <comment>Error in Getting Item Category</comment>
+  </data>
+  <data name="InsertingUpdatingItemCategory" xml:space="preserve">
+    <value>添新/更新项目类别出现错误</value>
+    <comment>Error in Inserting / Updating Item Category</comment>
+  </data>
+  <data name="DeletingItemCustomDropDown" xml:space="preserve">
+    <value>删除定制项目下拉菜单出现错误</value>
+    <comment>Error in Deleting Item Custom Drop Down</comment>
+  </data>
+  <data name="GettingItemCustomDropDown" xml:space="preserve">
+    <value>读取定制项目下拉菜单出现错误</value>
+    <comment>Error in Getting Item Custom Drop Down</comment>
+  </data>
+  <data name="GettingItemCustomDropDowns" xml:space="preserve">
+    <value>读取定制项目下拉菜单出现错误</value>
+    <comment>Error in Getting Item Custom Drop Downs</comment>
+  </data>
+  <data name="InsertingUpdatingItemCustomDropDown" xml:space="preserve">
+    <value>添新/更新定制项目下拉菜单出现错误</value>
+    <comment>Error in Inserting / Updating Item Custom Drop Down</comment>
+  </data>
+  <data name="DeletingItem" xml:space="preserve">
+    <value>删除项目出现错误</value>
+    <comment>Error in Deleting Item</comment>
+  </data>
+  <data name="GettingItem" xml:space="preserve">
+    <value>读取项目出现错误</value>
+    <comment>Error in Getting Item</comment>
+  </data>
+  <data name="GettingItems" xml:space="preserve">
+    <value>读取项目出现错误</value>
+    <comment>Error in Getting Items</comment>
+  </data>
+  <data name="InsertingUpdatingItem" xml:space="preserve">
+    <value>添新/更新项目出现错误</value>
+    <comment>Error in Inserting / Updating Item</comment>
+  </data>
+  <data name="GettingApprovalItem" xml:space="preserve">
+    <value>读取批准项目出现错误</value>
+    <comment>Error in Getting Approval Item</comment>
+  </data>
+  <data name="UpdatingApprovalItem" xml:space="preserve">
+    <value>更新审批项目出错</value>
+    <comment>Error in Updating Approval Item</comment>
+  </data>
+  <data name="DeletingApprovalItem" xml:space="preserve">
+    <value>删除项目批准出现错误</value>
+    <comment>Error in Deleting Approval Item</comment>
+  </data>
+  <data name="DeletingRequestItemDetails" xml:space="preserve">
+    <value>删除申请项目资料出现错误</value>
+    <comment>Error in Deleting Requests Item Details</comment>
+  </data>
+  <data name="ItemCategoryIsInUsed" xml:space="preserve">
+    <value>此项目类别目前正被使用中。唯有项目类别不被使用时，才可删除。</value>
+    <comment>The item category is currently used in item(s). Delete only can be done if the item category is not in used.</comment>
+  </data>
+  <data name="ExitClearanceChecklistIsInUsed" xml:space="preserve">
+    <value>此离职清单记录目前正被使用中</value>
+    <comment>The exit clearance checklist is currently used in exit clearance.</comment>
+  </data>
+  <data name="ItemCategoryIsUsedInActiveItem" xml:space="preserve">
+    <value>此项目类别目前正被使用中。唯有项目类别不被使用时，才可设为无效状态。</value>
+    <comment>The item category is currently used in active item(s). Set to Inactive status only can be done if the item category is not used by active item.</comment>
+  </data>
+  <data name="EmployeeInNoticePeriod" xml:space="preserve">
+    <value>雇员目前正在服刑离职通知期</value>
+    <comment>The employee is serving his/her notice period.</comment>
+  </data>
+  <data name="DeleteExitClearance" xml:space="preserve">
+    <value>删除离职清单出现错误</value>
+    <comment>Error in Deleting Exit Clearance</comment>
+  </data>
+  <data name="GetExitClearance" xml:space="preserve">
+    <value>读取离职清单出现错误</value>
+    <comment>Error in Getting Exit Clearance</comment>
+  </data>
+  <data name="GetExitClearanceRemarks" xml:space="preserve">
+    <value>读取离职清单备注出现错误</value>
+    <comment>Error in Getting Exit Clearance Remarks</comment>
+  </data>
+  <data name="GetExitClearances" xml:space="preserve">
+    <value>读取离职清单出现错误</value>
+    <comment>Error in Getting Exit Clearances</comment>
+  </data>
+  <data name="GettingExitClearanceDetail" xml:space="preserve">
+    <value>读取离职清单资料出现错误</value>
+    <comment>Error in Getting Exit Clearance Detail</comment>
+  </data>
+  <data name="InsertingUpdatingExitClearance" xml:space="preserve">
+    <value>添新/更新离职交接出现错误</value>
+    <comment>Error in Inserting/Updating Exit Clearance</comment>
+  </data>
+  <data name="UpdatingExitClearance" xml:space="preserve">
+    <value>更新离职清单出现错误</value>
+    <comment>Error in Updating Exit Clearance</comment>
+  </data>
+  <data name="UpdatingExitClearanceDetail" xml:space="preserve">
+    <value>更新离职清单资料出现错误</value>
+    <comment>Error in Updating Exit Clearance Detail</comment>
+  </data>
+  <data name="UpdatingExitClearanceRemark" xml:space="preserve">
+    <value>更新离职清单备注出现错误</value>
+    <comment>Error in Updating Exit Clearance Remark</comment>
+  </data>
+  <data name="IsHandlerActive" xml:space="preserve">
+    <value>检查用户处理者出现错误</value>
+    <comment>Error in Checking User as Handler</comment>
+  </data>
+  <data name="DeletingHandoverItemDetails" xml:space="preserve">
+    <value>删除交接项目资料出现错误</value>
+    <comment>Error in Deleting Handover Item Details</comment>
+  </data>
+  <data name="GettingHandoverItem" xml:space="preserve">
+    <value>读取交接项目出现错误</value>
+    <comment>Error in Getting Handover Item</comment>
+  </data>
+  <data name="GettingHandoverItemCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新交接项目记录出现错误</value>
+    <comment>Error in Getting Handover Item Creation Last Updated</comment>
+  </data>
+  <data name="GettingHandoverItemDetail" xml:space="preserve">
+    <value>读取交接项目资料出现错误</value>
+    <comment>Error in Getting Handover Item Detail</comment>
+  </data>
+  <data name="GettingHandoverItemDetails" xml:space="preserve">
+    <value>读取交接项目资料出现错误</value>
+    <comment>Error in Getting Handover Item Details</comment>
+  </data>
+  <data name="GettingHandoverItems" xml:space="preserve">
+    <value>读取交接项目出现错误</value>
+    <comment>Error in Getting Handover Items</comment>
+  </data>
+  <data name="GettingRequestItemDetailsForHandover" xml:space="preserve">
+    <value>读取交接申请项目资料出现错误</value>
+    <comment>Error in Getting Request Item Details for Handover</comment>
+  </data>
+  <data name="GettingRequestItemList" xml:space="preserve">
+    <value>读取执行申请项目列表出现错误</value>
+    <comment>Error in Getting Request Item List</comment>
+  </data>
+  <data name="GettingTotalRequestItemDetails" xml:space="preserve">
+    <value>读取所有申请项目资料出现错误</value>
+    <comment>Error in Getting Total Request Item Details</comment>
+  </data>
+  <data name="InsertingUpdatingHandoverItem" xml:space="preserve">
+    <value>添新/更新交接项目出现错误</value>
+    <comment>Error in Inserting / Updating Handover Item</comment>
+  </data>
+  <data name="InsertingUpdatingHandoverItemDetail" xml:space="preserve">
+    <value>添新/更新交接项目资料出现错误</value>
+    <comment>Error in Inserting / Updating Handover Item Detail</comment>
+  </data>
+  <data name="UpdatingHandoverItemStatus" xml:space="preserve">
+    <value>更新项目交接状态出现错误</value>
+    <comment>Error in Updating Handover Item Status</comment>
+  </data>
+  <data name="GettingRequestItemCreationLastUpdated" xml:space="preserve">
+    <value>读取最后更新申请项目记录出现错误</value>
+    <comment>Error in Getting Request Item Last Updated</comment>
+  </data>
+  <data name="MandatoryValue" xml:space="preserve">
+    <value>有一个必须的项目需要清除. 请再次检查</value>
+    <comment>There is a mandatory item need to clear. &lt;br/&gt;Please check again !</comment>
+  </data>
+  <data name="DeletingEmployeeTransferHistory" xml:space="preserve">
+    <value>删除雇员部门转换记录出现错误</value>
+    <comment>Error in Deleting Employee Transfer History</comment>
+  </data>
+  <data name="GetEmployeeTransferHistoryPendingStatus" xml:space="preserve">
+    <value>读取待批雇员转换部门记录出现错误</value>
+    <comment>Error in Getting Employee Transfer History Pending Status</comment>
+  </data>
+  <data name="InsertingUpdatingEmployeeTransferHistory" xml:space="preserve">
+    <value>添新/更新雇员转换部门记录出现错误</value>
+    <comment>Error in Inserting / Updating Employee Transfer History</comment>
+  </data>
+  <data name="NoDataIsRetrieved" xml:space="preserve">
+    <value>未检索到数据</value>
+    <comment>No Data is Retrieved</comment>
+  </data>
+  <data name="DelegateeWasAssigned" xml:space="preserve">
+    <value>被授权人已经在这段时期将角色授权于 &lt;someone&gt;, 请选择其它被授权人</value>
+    <comment>Delegatee has delegated his/her task to &lt;someone&gt; within this period. Please choose another Delegatee.</comment>
+  </data>
+  <data name="ApproverWasAssigned" xml:space="preserve">
+    <value>您不能授权于 &lt;ToSomeone&gt; 因为 &lt;FromSomeone&gt; 已经在这段时期授权于您</value>
+    <comment>You cannot delegate your task to &lt;ToSomeone&gt; because &lt;FromSomeone&gt; has  delegated his/her task to you within this period.</comment>
+  </data>
+  <data name="RequesterWasAssigned" xml:space="preserve">
+    <value>您不能授权于 &lt;ToSomeone&gt; 因为 &lt;FromSomeone&gt; 已经在这段时期授权于您</value>
+    <comment>You cannot delegate your task to &lt;ToSomeone&gt; because &lt;FromSomeone&gt; has  delegated his/her task to you within this period.</comment>
+  </data>
+  <data name="CanNotAssignedSelectedDelegatee" xml:space="preserve">
+    <value>请选择其它被授权人</value>
+    <comment>Please choose another Delegatee.</comment>
+  </data>
+  <data name="DuplicationRecordDelegation" xml:space="preserve">
+    <value>重复记录 - 此授权已存在系统中</value>
+    <comment>Duplication of Record - Delegation exists in the system</comment>
+  </data>
+  <data name="CheckItemUsedInRequest" xml:space="preserve">
+    <value>检查申请项目是否被使用出现错误</value>
+    <comment>Error in Checking Item Used in Request</comment>
+  </data>
+  <data name="ItemIsInUsed" xml:space="preserve">
+    <value>此项目目前正被使用中。唯有项目不被使用时，才可删除。</value>
+    <comment>The item is currently used in transaction(s). Delete only can be done if the item  is not in used.</comment>
+  </data>
+  <data name="ItemIsUsedInTransaction" xml:space="preserve">
+    <value>此项目目前正被使用中。唯有项目不被使用时，才可设为无效状态。</value>
+    <comment>The item is currently used in transaction(s). Set to Inactive status only can be done if the item category is not in used.</comment>
+  </data>
+  <data name="TopMgtUsedInTransaction" xml:space="preserve">
+    <value>过程处理中不允许更改高层管理人员设置</value>
+    <comment>Changing Top Management setting in the middle of transaction is not allowed.</comment>
+  </data>
+  <data name="GettingReviewItemRequired" xml:space="preserve">
+    <value>读取审查项目资料所须的审查项目出现错误</value>
+    <comment>Error in Getting Review Item Required in Item Provider Review Detail</comment>
+  </data>
+  <data name="DeleteItemCarPark" xml:space="preserve">
+    <value>无法删除数据. 项目可能已被分配</value>
+    <comment>Unable to delete data. Item may have been assigned.</comment>
+  </data>
+  <data name="DeleteItemMobilePhone" xml:space="preserve">
+    <value>无法删除数据. 项目可能已被分配</value>
+    <comment>Unable to delete data. Item may have been assigned.</comment>
+  </data>
+  <data name="DeleteItemMobilePlan" xml:space="preserve">
+    <value>无法删除数据. 项目可能已被分配</value>
+    <comment>Unable to delete data. Item may have been assigned.</comment>
+  </data>
+  <data name="GetItemCarPark" xml:space="preserve">
+    <value>读取停车位记录出现错误.记录可能已被删除.</value>
+    <comment>Error retrieving car park record. Record may have been removed.</comment>
+  </data>
+  <data name="GetItemCarParkList" xml:space="preserve">
+    <value>读取停车位列表出现错误. 请稍后再试.</value>
+    <comment>Error retrieving car park list. Please try again later.</comment>
+  </data>
+  <data name="GetItemMobilePhone" xml:space="preserve">
+    <value>读取手机记录出现错误. 记录可能已被删除</value>
+    <comment>Error retrieving mobile phone record. Record may have been removed.</comment>
+  </data>
+  <data name="GetItemMobilePhoneList" xml:space="preserve">
+    <value>读取手机列表出现错误. 请稍后再试.</value>
+    <comment>Error retrieving mobile phone list. Please try again later.</comment>
+  </data>
+  <data name="GetItemMobilePlan" xml:space="preserve">
+    <value>读取手机记录出现错误. 记录可能已被删除</value>
+    <comment>Error retrieving mobile plan record. Record may have been removed.</comment>
+  </data>
+  <data name="GetItemMobilePlanList" xml:space="preserve">
+    <value>读取手机列表出现错误. 请稍后再试.</value>
+    <comment>Error retrieving mobile plan list. Please try again later.</comment>
+  </data>
+  <data name="InsertingUpdatingItemCarPark" xml:space="preserve">
+    <value>无法保存数据。请检查您的输入</value>
+    <comment>Unable to save data. Please check your entry.</comment>
+  </data>
+  <data name="InsertingUpdatingItemMobilePhone" xml:space="preserve">
+    <value>无法保存数据。请检查您的输入</value>
+    <comment>Unable to save data. Please check your entry.</comment>
+  </data>
+  <data name="InsertingUpdatingItemMobilePlan" xml:space="preserve">
+    <value>无法保存数据。请检查您的输入</value>
+    <comment>Unable to save data. Please check your entry.</comment>
+  </data>
+  <data name="GetItemCorporateCard" xml:space="preserve">
+    <value>读取公司信用卡记录出现错误. 记录可能已被删除</value>
+    <comment>Error retrieving corporate card record. Record may have been removed.</comment>
+  </data>
+  <data name="GetItemCorporateCardList" xml:space="preserve">
+    <value>读取公司信用卡列表出现错误. 请稍后再试.</value>
+    <comment>Error retrieving corporate card list. Please try again later.</comment>
+  </data>
+  <data name="InsertingUpdatingItemCorporateCard" xml:space="preserve">
+    <value>无法保存数据。请检查您的输入</value>
+    <comment>Unable to save data. Please check your entry.</comment>
+  </data>
+  <data name="DeleteItemCorporateCard" xml:space="preserve">
+    <value>无法删除数据. 项目可能已被分配</value>
+    <comment>Unable to delete data. Item may have been assigned.</comment>
+  </data>
+  <data name="CheckItemUsedInHandover" xml:space="preserve">
+    <value>检查交接项目是否被使用出现错误</value>
+    <comment>Error checking item used in handover</comment>
+  </data>
+  <data name="GettingADUser" xml:space="preserve">
+    <value>读取AD帐户出现错误</value>
+    <comment>Error getting AD account</comment>
+  </data>
+  <data name="DeletingMasterExitClearance" xml:space="preserve">
+    <value>无法删除数据. 请检查数据是否被使用中.</value>
+    <comment>Unable to delete data. Please check if data is in use.</comment>
+  </data>
+  <data name="DeletingItemBankToken" xml:space="preserve">
+    <value>删除银行网银盾出现错误</value>
+    <comment>Error in Deleting Bank Token</comment>
+  </data>
+  <data name="GettingItemBankToken" xml:space="preserve">
+    <value>读取网银盾出现错误</value>
+    <comment>Error in retrieving Bank Token</comment>
+  </data>
+  <data name="GettingItemBankTokenList" xml:space="preserve">
+    <value>读取网银盾列表出现错误</value>
+    <comment>Error in retrieving Bank Token list</comment>
+  </data>
+  <data name="InsertingUpdatingItemBankToken" xml:space="preserve">
+    <value>添新/更新网银盾出现错误</value>
+    <comment>Error in Inserting/Updating Bank Token</comment>
+  </data>
+  <data name="DeletingMasterBankTokenEntityDetail" xml:space="preserve">
+    <value>删除网银盾资料出现错误</value>
+    <comment>Error in Deleting Bank Token Entity Detail</comment>
+  </data>
+  <data name="DeletingMasterBankTokenEntityGroup" xml:space="preserve">
+    <value>删除网银盾组合出现错误</value>
+    <comment>Error in Deleting Bank Token Entity Group</comment>
+  </data>
+  <data name="GettingMasterBankTokenEntityDetailList" xml:space="preserve">
+    <value>读取网银盾资料出现错误</value>
+    <comment>Error in Retrieving Bank Token Entity Detail</comment>
+  </data>
+  <data name="GettingMasterBankTokenEntityGroup" xml:space="preserve">
+    <value>读取网银盾组合出现错误</value>
+    <comment>Error in Retrieving Bank Token Entity Group</comment>
+  </data>
+  <data name="GettingMasterBankTokenEntityGroupList" xml:space="preserve">
+    <value>读取网银盾组合列表出现错误</value>
+    <comment>Error in Retrieving Bank Token Entity Group List</comment>
+  </data>
+  <data name="InsertingUpdatingMasterBankTokenEntityDetail" xml:space="preserve">
+    <value>添新/更新网银盾资料出现错误</value>
+    <comment>Error in Inserting/Updating Bank Token Entity Detail</comment>
+  </data>
+  <data name="InsertingUpdatingMasterBankTokenEntityGroup" xml:space="preserve">
+    <value>添新/更新网银盾组合出现错误</value>
+    <comment>Error in Inserting/Updating Bank Token Entity Group</comment>
+  </data>
+  <data name="InsertingUpdatingTelephoneNumber" xml:space="preserve">
+    <value>添新/更新电话分机号码出现错误</value>
+    <comment>Error in Inserting/ Updating Telephone Ext Number</comment>
+  </data>
+  <data name="GettingBankTokenBankList" xml:space="preserve">
+    <value>读取银行网银盾列表出现错误</value>
+    <comment>Error in Getting Bank Token Bank List</comment>
+  </data>
+  <data name="GettingBankTokenCompanyList" xml:space="preserve">
+    <value>读取网银盾公司列表出现错误</value>
+    <comment>Error in Getting Bank Token Company List</comment>
+  </data>
+  <data name="GetBankTokenRequestList" xml:space="preserve">
+    <value>读取网银盾申请列表出现错误</value>
+    <comment>Error in Getting Bank Token Request List</comment>
+  </data>
+  <data name="GettingRequestItemListForFulfillment" xml:space="preserve">
+    <value>读取申请项目列表的执行出现错误</value>
+    <comment>Error in Getting Request Item List for Fulfillment</comment>
+  </data>
+  <data name="InsertingRequestAction" xml:space="preserve">
+    <value>添新申请动作出现错误</value>
+    <comment>Error in Inserting Request Action</comment>
+  </data>
+  <data name="GettingRequestList" xml:space="preserve">
+    <value>读取申请列表出现错误</value>
+    <comment>Error in Getting Request List</comment>
+  </data>
+  <data name="GettingServerList" xml:space="preserve">
+    <value>读取Server列表出现错误</value>
+    <comment>Error in Getting Server List</comment>
+  </data>
+  <data name="GettingItemProviderApplicationNameList" xml:space="preserve">
+    <value>读取项目提供者/系统名称列表出现错误</value>
+    <comment>Error in Getting Item Provider / Application Name List</comment>
+  </data>
+  <data name="IsTopManagementApprover" xml:space="preserve">
+    <value>检查高层管理人出现错误</value>
+    <comment>Error in Checking Top Management Approver</comment>
+  </data>
+  <data name="GeneratingTransNo" xml:space="preserve">
+    <value>生成TransNo出现错误</value>
+    <comment>Error in Generating TransNo</comment>
+  </data>
+  <data name="ResettingTransNo" xml:space="preserve">
+    <value>重设TransNo出现错误</value>
+    <comment>Error in Resetting TransNo</comment>
+  </data>
+  <data name="EmailAuthenticate" xml:space="preserve">
+    <value>电子邮箱验证出现错误</value>
+    <comment>Error in Email Authentication</comment>
+  </data>
+  <data name="NoRCSAccount" xml:space="preserve">
+    <value>Unable to find RCS account for this employee</value>
+    <comment>NoRCSAccount	Unable to find RCS account for this employee</comment>
+  </data>
+  <data name="InsertingEmailLog" xml:space="preserve">
+    <value>Error in Inserting Email Log (CN)</value>
+    <comment>Error in Inserting Email Log</comment>
+  </data>
+  <data name="UpdatingEmailLogSentDate" xml:space="preserve">
+    <value>Error in Updating Email Log (Send Date) (CN)</value>
+    <comment>Error in Updating Email Log (Send Date)</comment>
+  </data>
+  <data name="GettingEmailHistoryList" xml:space="preserve">
+    <value>Error in Getting Email History List</value>
+    <comment>Error in Getting Email History List</comment>
+  </data>
+  <data name="InsertingUpdatingDepartment" xml:space="preserve">
+    <value>Error in Inserting / Updating Department</value>
+    <comment>Error in Inserting / Updating Department</comment>
+  </data>
+</root>

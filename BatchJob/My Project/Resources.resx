@@ -1,0 +1,270 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Caption_Failed" xml:space="preserve">
+    <value>FAILED</value>
+  </data>
+  <data name="Caption_Fulfilled" xml:space="preserve">
+    <value>Fulfilled</value>
+  </data>
+  <data name="Caption_Inactive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+  <data name="Caption_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Caption_Pending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="ExternalMessage_EmailMassDisableMessageExternal" xml:space="preserve">
+    <value>Dear &lt;ApproverName&gt;,&lt;br&gt;&lt;br&gt;Please disable user from &lt;App&gt;.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;domain&gt;&lt;br&gt;Effective Date: &lt;EffectiveDate&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="ExternalMessage_EmailMassDisableSubjectExternal" xml:space="preserve">
+    <value>Disable &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</value>
+  </data>
+  <data name="ExternalMessage_EmailNewAccountMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account has been created.&lt;br&gt;&lt;br&gt;&lt;LoginInformation&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="HDPCaption_Technician" xml:space="preserve">
+    <value>Handlers</value>
+  </data>
+  <data name="HDPMessage_EmailNewAccountMessageHDP" xml:space="preserve">
+    <value>Hi &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;You are now able to login to &lt;App&gt;. &lt;br&gt;Please copy and paste the following url on your web browser. &lt;br&gt;&lt;br&gt;URL: &lt;URLLink&gt;&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="HDPMessage_EmailNewTechnicianAccountMessageHDP" xml:space="preserve">
+    <value>Hi &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;You are now able to login as &lt;Technician&gt; to &lt;App&gt;. &lt;br&gt;Please copy and paste the following url on your web browser. &lt;br&gt;&lt;br&gt;URL: &lt;URLLink&gt;&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password:&lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="HDPMessage_EmailTechnicianUpdateMessageHDP" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;,&lt;br&gt;&lt;br&gt;Please re-login to &lt;App&gt; as &lt;Technician&gt; to retrieve the updated user settings.&lt;br&gt;&lt;br&gt;URL: &lt;URLLink&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="HDPMessage_EmailUserUpdateMessageHDP" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;,&lt;br&gt;&lt;br&gt;Please re-login to &lt;App&gt; to retrieve the updated user settings.&lt;br&gt;&lt;br&gt;URL: &lt;URLLink&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailFirstLevelApproverInfo" xml:space="preserve">
+    <value>Approval Information&lt;br&gt;Application Owner: &lt;Approver1ID&gt;&lt;br&gt;Approval Date: &lt;Approver1Date&gt;&lt;br&gt;Remarks: &lt;Approver1Remark&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="Message_EmailHODApproverInfo" xml:space="preserve">
+    <value>HOD Approval Information&lt;br&gt;Approver: &lt;HODApproverID&gt;&lt;br&gt;Date:&lt;HODApproverDate&gt;&lt;br&gt;Remark:&lt;HODApproverRemark&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="Message_EmailItemApprovalMessage" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailItemApprovalSubject" xml:space="preserve">
+    <value>Approval  to Item Request for &lt;UserID&gt; - &lt;UserName&gt; </value>
+  </data>
+  <data name="Message_EmailItemRequestApprovedMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your item request has been approved.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailItemRequestApprovedSubject" xml:space="preserve">
+    <value>Item Request is Approved for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="Message_EmailItemRequestItemProviderMessage" xml:space="preserve">
+    <value>Dear &lt;ItemProviderType&gt;, &lt;br&gt;&lt;br&gt;Below item request is already approved and may need your follow up&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailItemRequestItemProviderSubject" xml:space="preserve">
+    <value>Item Request is Approved for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="Message_EmailItemRequestRejectedMessage" xml:space="preserve">
+    <value>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;Your item request has been rejected by &lt;Approver&gt;.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;Reason: &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to delete/resubmit the request.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailItemRequestRejectedSubject" xml:space="preserve">
+    <value>Item Request is Rejected for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="Message_EmailNewAccountMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account has been created.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailNewAccountMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account has been created.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailNewAccountSubject" xml:space="preserve">
+    <value>Your Login information to User Access Management Portal</value>
+  </data>
+  <data name="Message_EmailNewAccountSubjectApp" xml:space="preserve">
+    <value>Your Login information to &lt;App&gt;</value>
+  </data>
+  <data name="Message_EmailNewDelegationMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;You have been assigned to to handle the &lt;DelegationType&gt; task for &lt;RequesterName&gt; within below period: &lt;br&gt;&lt;br&gt;Period: &lt;FromDate&gt; to  &lt;ToDate&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailNewDelegationSubject" xml:space="preserve">
+    <value>Delegation &lt;DelegationType&gt; on User Access Management</value>
+  </data>
+  <data name="Message_EmailRequesterApprovedMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been approved.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailRequesterApprovedSubject" xml:space="preserve">
+    <value>Request is Approved for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</value>
+  </data>
+  <data name="Message_EmailRequesterRejectedMessage" xml:space="preserve">
+    <value>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been rejected by &lt;Approver&gt;.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;Reason: &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to delete/resubmit the request.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailRequesterRejectedSubject" xml:space="preserve">
+    <value>Request is Rejected for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</value>
+  </data>
+  <data name="Message_EmailResetPasswordMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your password has been reset.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailResetPasswordMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your password has been reset.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailResetPasswordSubject" xml:space="preserve">
+    <value>Reset Password for User Access Management Portal</value>
+  </data>
+  <data name="Message_EmailResetPasswordSubjectApp" xml:space="preserve">
+    <value>Reset Password for &lt;App&gt;</value>
+  </data>
+  <data name="Message_EmailSecondLevelApproverInfo" xml:space="preserve">
+    <value>Second Level Approval Information&lt;br&gt;Approver: &lt;Approver2ID&gt;&lt;br&gt;Date:&lt;Approver2Date&gt;&lt;br&gt;Remark:&lt;Approver2Remark&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="Message_EmailStopDelegationMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;Your assignment to to handle the &lt;DelegationType&gt; task for &lt;RequesterName&gt; within below period: &lt;br&gt;&lt;br&gt;Period: &lt;FromDate&gt; to  &lt;ToDate&gt;&lt;br&gt;&lt;br&gt;has been cancelled.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailStopDelegationSubject" xml:space="preserve">
+    <value>Cancellation of Delegation &lt;DelegationType&gt; on User Access Management</value>
+  </data>
+  <data name="Message_EmailUserApproval2Message" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;&lt;br&gt;First Level Approval Information&lt;br&gt;Approver: &lt;Approver1ID&gt;&lt;br&gt;Date:&lt;Approver1Date&gt;&lt;br&gt;Remark:&lt;Approver1Remark&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailUserApproval2Subject" xml:space="preserve">
+    <value>Approval  to &lt;App&gt; for User &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="Message_EmailUserApprovalMessage" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailUserApprovalSubject" xml:space="preserve">
+    <value>Approval  to &lt;App&gt; for User &lt;UserID&gt; - &lt;UserName&gt; </value>
+  </data>
+  <data name="Message_EmailUserUpdateMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;,&lt;br&gt;&lt;br&gt;Please re-login to &lt;App&gt; to retrieve the updated user settings.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="Message_EmailUserUpdateSubjectApp" xml:space="preserve">
+    <value>&lt;App&gt; Update for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="Message_EmailWaitSecondApprover" xml:space="preserve">
+    <value>Request has been sent for the next level approval&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="Message_FailedServer" xml:space="preserve">
+    <value>Warning! Failed to established connection for one or more servers. Please ask Administrator to check the Server List.</value>
+  </data>
+  <data name="RCSMessage_EmailNewAccountMessageRCS" xml:space="preserve">
+    <value>Hi &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;You are now able to submit reimbursement claim. &lt;br&gt;Please copy and paste the following url on your web browser. &lt;br&gt;&lt;br&gt;URL: &lt;URLLink&gt;&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: login computer password&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="RCSMessage_EmailUserUpdateMessageRCS" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;,&lt;br&gt;&lt;br&gt;Please login to &lt;App&gt; to check your user account.&lt;br&gt;Please copy and paste the following url on your web browser. &lt;br&gt;&lt;br&gt;URL: &lt;URLLink&gt;&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: login computer password&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+</root>

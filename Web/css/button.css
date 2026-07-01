@@ -1,0 +1,388 @@
+﻿#buttons, .buttons{
+  background-color: whitesmoke; 
+  border-top : solid 0px #f4b86a; 
+  border-bottom: solid 1px #f4b86a; 
+  text-align: right; 
+  padding: 7px 25px 7px 0px; 
+  position: fixed; 
+  left:0px; 
+  right:0px; 
+  top:80px;
+  vertical-align: bottom;   
+  z-index:0;
+}
+
+.buttonsPopup{
+  background-color: whitesmoke; 
+  border-top : solid 1px #f4b86a; 
+  border-bottom: solid 1px #f4b86a; 
+  text-align: right; 
+  position: fixed; 
+  padding: 7px 25px 7px 0px; 
+  left:0px; 
+  right:0px; 
+  top:0px;
+  vertical-align: bottom;   
+  z-index:10;
+}
+
+#buttonsWithoutMenu, .buttonsWithoutMenu {
+    background-color: var(--topnavbar-background);
+    border-top: none;
+    border-bottom: none;
+    text-align: right;
+    padding: 7px 25px 7px 0px;
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    vertical-align: bottom;
+    z-index: 1;
+}
+
+.cssButton
+{
+  height: 25px;
+  width: 75px; 
+  cursor:pointer;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid;  
+  font-size   : 9px; 
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5; 
+  color: #000;
+  background-color: #FF9966;
+  border-color: #CC0033;
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  box-shadow: 2px 2px 2px #888888;  
+}
+
+.cssButton:Hover
+{
+  color: #FFFFFF ;
+  background-color: #CC0033; 
+  border  : none; 
+  background: -moz-linear-gradient(left, rgba(169,3,41,1) 0%, rgba(143,2,34,1) 44%, rgba(109,0,25,1) 100%);  
+  background: -webkit-gradient(linear, left top, right top, color-stop(0%,rgba(169,3,41,1)), color-stop(44%,rgba(143,2,34,1)), color-stop(100%,rgba(109,0,25,1))); /* Chrome,Safari4+ */
+  background: -webkit-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%);  
+  background: -o-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: -ms-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a90329', endColorstr='#6d0019',GradientType=1 );  
+}
+
+.aspNetDisabled {
+    cursor: default !important;
+}
+
+.cssButtonDisabled{
+    height: 25px;
+    width: 65px;
+    color: #b1adb1 !important;
+    font-weight: bold;
+    border-width: thin;
+    border-style: solid;
+    border-color: #c1bdc1 !important;
+    background-color: #e0dbe0 !important;
+    cursor: default !important;
+    font-size: 9px;
+    font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    border-bottom-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.cssButtonAuto
+{
+  height: 25px;
+  cursor:pointer;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid;  
+  font-size   : 9px; 
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5; 
+  color: #000;
+  background-color: #FF9966;
+  border-color: #CC0033;
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  box-shadow: 2px 2px 2px #888888;  
+}
+
+.cssButtonAutoDisabled {
+    height: 25px;
+    color: #524c52;
+    font-weight: bold;
+    border-width: thin;
+    border-style: solid;
+    border-color: #c1bdc1;
+    background-color: #e0dbe0;
+    font-size: 9px;
+    font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    border-bottom-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.cssButtonMid
+{
+  height: 25px;
+  width: 100px; 
+  cursor:pointer;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid; 
+  font-size   : 9px;
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5;  
+  background-color: #FF9966;
+  border-color: #CC0033;
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  box-shadow: 2px 2px 2px #888888; 
+}
+.cssButtonMid:Hover
+{
+  color: #FFFFFF ;
+  background-color: #CC0033;
+  border  : none; 
+  background: -moz-linear-gradient(left, rgba(169,3,41,1) 0%, rgba(143,2,34,1) 44%, rgba(109,0,25,1) 100%);  
+  background: -webkit-gradient(linear, left top, right top, color-stop(0%,rgba(169,3,41,1)), color-stop(44%,rgba(143,2,34,1)), color-stop(100%,rgba(109,0,25,1))); /* Chrome,Safari4+ */
+  background: -webkit-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%);  
+  background: -o-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: -ms-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a90329', endColorstr='#6d0019',GradientType=1 );  
+}
+.cssButtonMidDisabled
+{
+  height: 25px;
+  width: 100px;
+  color: #b1adb1;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid;
+  border-color: #c1bdc1;
+  background-color: #e0dbe0;
+  font-size   : 9px;
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5;  
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+
+.cssButtonSemiLong
+{
+  height: 25px;
+  width: 130px; 
+  cursor:pointer;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid; 
+  font-size   : 9px;
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5;   
+  background-color: #FF9966;
+  border-color: #CC0033;
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  box-shadow: 2px 2px 2px #888888; 
+}
+
+
+.cssButtonSemiLong:Hover
+{
+  color: #FFFFFF ;
+  background-color: #CC0033;
+  border  : none; 
+  background: -moz-linear-gradient(left, rgba(169,3,41,1) 0%, rgba(143,2,34,1) 44%, rgba(109,0,25,1) 100%);  
+  background: -webkit-gradient(linear, left top, right top, color-stop(0%,rgba(169,3,41,1)), color-stop(44%,rgba(143,2,34,1)), color-stop(100%,rgba(109,0,25,1))); /* Chrome,Safari4+ */
+  background: -webkit-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%);  
+  background: -o-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: -ms-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a90329', endColorstr='#6d0019',GradientType=1 );  
+}
+
+
+.cssButtonSemiLongDisabled
+{
+  height: 25px;
+  width: 130px;
+  color: #b1adb1;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid;
+  border-color: #c1bdc1;
+  background-color: #e0dbe0;
+  font-size   : 9px;
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5;
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.cssButtonLong
+{
+  height: 25px;
+  width: 168px; 
+  cursor:pointer;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid; 
+  font-size   : 9px;
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5; 
+  background-color: #FF9966;
+  border-color: #CC0033;
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  box-shadow: 2px 2px 2px #888888; 
+}
+
+
+.cssButtonLong:Hover
+{
+  color: #FFFFFF ;
+  background-color: #CC0033;
+  border  : none; 
+  background: -moz-linear-gradient(left, rgba(169,3,41,1) 0%, rgba(143,2,34,1) 44%, rgba(109,0,25,1) 100%);  
+  background: -webkit-gradient(linear, left top, right top, color-stop(0%,rgba(169,3,41,1)), color-stop(44%,rgba(143,2,34,1)), color-stop(100%,rgba(109,0,25,1))); /* Chrome,Safari4+ */
+  background: -webkit-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%);  
+  background: -o-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: -ms-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a90329', endColorstr='#6d0019',GradientType=1 );  
+}
+.cssButtonLongDisabled
+{
+  height: 25px;
+  width: 168px;
+  color: #b1adb1;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid;
+  border-color: #c1bdc1;
+  background-color: #e0dbe0;
+  font-size   : 9px;
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5;
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+.cssButtonPopUp
+{
+  height: 25px;
+  width: 25px; 
+  cursor:pointer;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid;
+  color: #000;
+    background-color: #FF9966;
+    border-color: #CC0033;
+  text-align: center;
+  font-size   : 9px;
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5; 
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  box-shadow: 2px 2px 2px #888888; 
+}
+
+.cssButtonPopUp:Hover
+{
+  color: #FFFFFF ;
+  background-color: #CC0033;
+  border  : none; 
+  background: -moz-linear-gradient(left, rgba(169,3,41,1) 0%, rgba(143,2,34,1) 44%, rgba(109,0,25,1) 100%);  
+  background: -webkit-gradient(linear, left top, right top, color-stop(0%,rgba(169,3,41,1)), color-stop(44%,rgba(143,2,34,1)), color-stop(100%,rgba(109,0,25,1))); /* Chrome,Safari4+ */
+  background: -webkit-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%);  
+  background: -o-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: -ms-linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  background: linear-gradient(left, rgba(169,3,41,1) 0%,rgba(143,2,34,1) 44%,rgba(109,0,25,1) 100%); 
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a90329', endColorstr='#6d0019',GradientType=1 );  
+}
+
+
+.cssButtonPopUpDisabled
+{
+  height: 25px;
+  width: 65px;
+  color: #b1adb1;
+  cursor:pointer;
+  font-weight: bold;
+  border-width: thin;
+  border-style: solid;
+  border-color: #c1bdc1;
+  background-color: #e0dbe0;
+  text-align: center;
+  font-size   : 9px;
+  font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+  line-height : 1.5;
+  border-bottom-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.cssLink:Link
+{ 
+  color: #000000; 
+} 
+.cssLinkGreen:Link
+{
+  color: #228B22; 
+}
+
+ 
+.cssButtonLogin
+{
+    height: 25px;
+    width: 165px; 
+    cursor:pointer;  
+    font-weight: bold;  
+    font-size   : 11px;
+    font-family : Verdana, Geneva, Arial, Helvetica, sans-serif;
+    line-height : 1.5;   
+    border-width: thin;
+    border-style: solid;  
+    color: #000;
+    background-color: #FF9966;
+    border-color: #CC0033;
+    border-bottom-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    box-shadow: 2px 2px 2px #888888;  
+}
+
+ 
+
+ 

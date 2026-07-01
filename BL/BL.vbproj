@@ -1,0 +1,527 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{137C5037-AA1F-4F55-AA75-C68271185C90}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>
+    </RootNamespace>
+    <AssemblyName>BL</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>BL.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>BL.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit">
+      <HintPath>..\References\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="AppMon">
+      <HintPath>..\References\AppMon.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="AppMonProfilerNET48">
+      <HintPath>..\References\AppMonProfilerNET48.dll</HintPath>
+    </Reference>
+    <Reference Include="AppMonService, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\AppMonService.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.CommLayer.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.ReportSource.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Web, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="EPSBase">
+      <HintPath>..\References\EPSBase.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Abstractions">
+      <HintPath>..\References\Microsoft.AspNetCore.Http.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Features">
+      <HintPath>..\References\Microsoft.AspNetCore.Http.Features.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives">
+      <HintPath>..\References\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="MiniProfiler.Shared, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b44f9351044011a3, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\MiniProfiler.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="netstandard" />
+    <Reference Include="NPOI">
+      <HintPath>..\References\NPOI.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OOXML">
+      <HintPath>..\References\NPOI.OOXML.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXml4Net">
+      <HintPath>..\References\NPOI.OpenXml4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXmlFormats">
+      <HintPath>..\References\NPOI.OpenXmlFormats.dll</HintPath>
+    </Reference>
+    <Reference Include="nRadiusClassLibrary, Version=1.0.0.2, Culture=neutral, PublicKeyToken=fa003cb5531a000b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\nRadiusClassLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Activities" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="business_logic\AppMon.vb" />
+    <Compile Include="business_logic\AccessControlObjectManager.vb" />
+    <Compile Include="business_logic\ACMS.vb" />
+    <Compile Include="business_logic\ACMSManager.vb" />
+    <Compile Include="business_logic\ADServer.vb" />
+    <Compile Include="business_logic\ADServerManager.vb" />
+    <Compile Include="business_logic\AMSWebServiceManager.vb" />
+    <Compile Include="business_logic\Approval.vb" />
+    <Compile Include="business_logic\ApprovalInfo.vb" />
+    <Compile Include="business_logic\ApprovalManager.vb" />
+    <Compile Include="business_logic\AuthenticationManager.vb" />
+    <Compile Include="business_logic\CacheManager.vb" />
+    <Compile Include="business_logic\CFS.vb" />
+    <Compile Include="business_logic\CFSManager.vb" />
+    <Compile Include="business_logic\CLS.vb" />
+    <Compile Include="business_logic\CLSManager.vb" />
+    <Compile Include="business_logic\CMS.vb" />
+    <Compile Include="business_logic\CMSManager.vb" />
+    <Compile Include="business_logic\EMS.vb" />
+    <Compile Include="business_logic\EMSManager.vb" />
+    <Compile Include="business_logic\ExcelColMapping.vb" />
+    <Compile Include="business_logic\ExcelInputManager.vb" />
+    <Compile Include="business_logic\ITSM.vb" />
+    <Compile Include="business_logic\MgmtApproval.vb" />
+    <Compile Include="business_logic\NonceInjectorFilter.vb" />
+    <Compile Include="business_logic\OAuthApiClient.vb" />
+    <Compile Include="business_logic\SchedulerManager.vb" />
+    <Compile Include="business_logic\SharePointManager.vb" />
+    <Compile Include="business_logic\SharePoint.vb" />
+    <Compile Include="business_logic\CorpPass.vb" />
+    <Compile Include="business_logic\CorpPassManager.vb" />
+    <Compile Include="business_logic\Email.vb" />
+    <Compile Include="business_logic\EmailManager.vb" />
+    <Compile Include="business_logic\Employee.vb" />
+    <Compile Include="business_logic\EmployeeImportManager.vb" />
+    <Compile Include="business_logic\EmployeeManager.vb" />
+    <Compile Include="business_logic\EmployeeTransferHistory.vb" />
+    <Compile Include="business_logic\EmployeeTransferHistoryManager.vb" />
+    <Compile Include="business_logic\EPS.vb" />
+    <Compile Include="business_logic\EPSInputParameter.vb" />
+    <Compile Include="business_logic\EPSManager.vb" />
+    <Compile Include="business_logic\EPSReturnParameter.vb" />
+    <Compile Include="business_logic\ExcelOutputManager.vb" />
+    <Compile Include="business_logic\ExitClearance.vb" />
+    <Compile Include="business_logic\ExitClearanceDetail.vb" />
+    <Compile Include="business_logic\ExitClearanceDetailManager.vb" />
+    <Compile Include="business_logic\ExitClearanceManager.vb" />
+    <Compile Include="business_logic\ExitClearanceRemark.vb" />
+    <Compile Include="business_logic\ExitClearanceRemarkManager.vb" />
+    <Compile Include="business_logic\ExportDataManager.vb" />
+    <Compile Include="business_logic\External.vb" />
+    <Compile Include="business_logic\ExternalManager.vb" />
+    <Compile Include="business_logic\FPS.vb" />
+    <Compile Include="business_logic\FPSManager.vb" />
+    <Compile Include="business_logic\GeneralManager.vb" />
+    <Compile Include="business_logic\HandoverItem.vb" />
+    <Compile Include="business_logic\HandoverItemManager.vb" />
+    <Compile Include="business_logic\HDP.vb" />
+    <Compile Include="business_logic\HDPManager.vb" />
+    <Compile Include="business_logic\ICP.vb" />
+    <Compile Include="business_logic\ICPManager.vb" />
+    <Compile Include="business_logic\ItemAssignmentHistory.vb" />
+    <Compile Include="business_logic\ItemAssignmentHistoryManager.vb" />
+    <Compile Include="business_logic\EmployeeLocation.vb" />
+    <Compile Include="business_logic\EmployeeLocationManager.vb" />
+    <Compile Include="business_logic\Locker.vb" />
+    <Compile Include="business_logic\LockerManager.vb" />
+    <Compile Include="business_logic\OutstandingRequestManager.vb" />
+    <Compile Include="business_logic\PRManager.vb" />
+    <Compile Include="business_logic\ProcurementItem.vb" />
+    <Compile Include="business_logic\NCTS.vb" />
+    <Compile Include="business_logic\NCTSManager.vb" />
+    <Compile Include="business_logic\smtp.vb" />
+    <Compile Include="business_logic\Standard3.vb" />
+    <Compile Include="business_logic\Standard3LockingManager.vb" />
+    <Compile Include="business_logic\Standard3Manager.vb" />
+    <Compile Include="business_logic\UMManager.vb" />
+    <Compile Include="business_logic\UM.vb" />
+    <Compile Include="business_logic\ICTS.vb" />
+    <Compile Include="business_logic\ICTSManager.vb" />
+    <Compile Include="business_logic\IFUND.vb" />
+    <Compile Include="business_logic\IFUNDManager.vb" />
+    <Compile Include="business_logic\Item.vb" />
+    <Compile Include="business_logic\ItemBankToken.vb" />
+    <Compile Include="business_logic\ItemBankTokenDetail.vb" />
+    <Compile Include="business_logic\ItemBankTokenManager.vb" />
+    <Compile Include="business_logic\ItemCarPark.vb" />
+    <Compile Include="business_logic\ItemCarParkDetail.vb" />
+    <Compile Include="business_logic\ItemCarParkManager.vb" />
+    <Compile Include="business_logic\ItemCorporateCard.vb" />
+    <Compile Include="business_logic\ItemCorporateCardManager.vb" />
+    <Compile Include="business_logic\ItemManager.vb" />
+    <Compile Include="business_logic\ItemMobilePhone.vb" />
+    <Compile Include="business_logic\ItemMobilePhoneManager.vb" />
+    <Compile Include="business_logic\ItemMobilePlan.vb" />
+    <Compile Include="business_logic\ItemMobilePlanDetail.vb" />
+    <Compile Include="business_logic\ItemMobilePlanManager.vb" />
+    <Compile Include="business_logic\ItemMobilePlanValueAdded.vb" />
+    <Compile Include="business_logic\ItemProviderReviewManager.vb" />
+    <Compile Include="business_logic\Locking.vb" />
+    <Compile Include="business_logic\LockingManager.vb" />
+    <Compile Include="business_logic\MailMessageExtensions.vb" />
+    <Compile Include="business_logic\Master.vb" />
+    <Compile Include="business_logic\MasterBankTokenEntityGroup.vb" />
+    <Compile Include="business_logic\MasterBankTokenEntityGroupManager.vb" />
+    <Compile Include="business_logic\MasterManager.vb" />
+    <Compile Include="business_logic\Menu.vb" />
+    <Compile Include="business_logic\MenuManager.vb" />
+    <Compile Include="business_logic\MessageObject.vb" />
+    <Compile Include="business_logic\objFile.vb" />
+    <Compile Include="business_logic\OrgStruct.vb" />
+    <Compile Include="business_logic\OrgStructManager.vb" />
+    <Compile Include="business_logic\RCS.vb" />
+    <Compile Include="business_logic\RCSManager.vb" />
+    <Compile Include="business_logic\ReminderManager.vb" />
+    <Compile Include="business_logic\ReportManager.vb" />
+    <Compile Include="business_logic\RequestItem.vb" />
+    <Compile Include="business_logic\RequestItemManager.vb" />
+    <Compile Include="business_logic\RequestLost.vb" />
+    <Compile Include="business_logic\RequestLostManager.vb" />
+    <Compile Include="business_logic\RMI.vb" />
+    <Compile Include="business_logic\RMIManager.vb" />
+    <Compile Include="business_logic\Standard2.vb" />
+    <Compile Include="business_logic\Standard2Manager.vb" />
+    <Compile Include="business_logic\StandardAccessControlObjectManager.vb" />
+    <Compile Include="business_logic\StandardLockingManager.vb" />
+    <Compile Include="business_logic\StandardUser.vb" />
+    <Compile Include="business_logic\StandardUserManager.vb" />
+    <Compile Include="business_logic\SystemAccess.vb" />
+    <Compile Include="business_logic\SystemAccessManager.vb" />
+    <Compile Include="business_logic\SystemDeactivate.vb" />
+    <Compile Include="business_logic\TelephoneNumber.vb" />
+    <Compile Include="business_logic\SystemDeactivateManager.vb" />
+    <Compile Include="business_logic\TelephoneNumberManager.vb" />
+    <Compile Include="business_logic\UAMRequestParameter.vb" />
+    <Compile Include="business_logic\User.vb" />
+    <Compile Include="business_logic\eIRManager.vb" />
+    <Compile Include="business_logic\UserManager.vb" />
+    <Compile Include="business_logic\eIR.vb" />
+    <Compile Include="business_logic\WebServiceManager.vb" />
+    <Compile Include="data_access\AccessControlObjectDB.vb" />
+    <Compile Include="data_access\ACMSDB.vb" />
+    <Compile Include="data_access\ADServerDB.vb" />
+    <Compile Include="data_access\ApprovalDB.vb" />
+    <Compile Include="data_access\BaseUserDB.vb" />
+    <Compile Include="data_access\CFSDB.vb" />
+    <Compile Include="data_access\CLSDB.vb" />
+    <Compile Include="data_access\CMSDB.vb" />
+    <Compile Include="data_access\data_set\eIRRequest_Head.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>eIRRequest_Head.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="data_access\data_set\eIRRequest_Head.vb">
+      <DependentUpon>eIRRequest_Head.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="data_access\data_set\Request_Head.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Request_Head.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="data_access\data_set\Request_Head.vb">
+      <DependentUpon>Request_Head.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="data_access\EMSDB.vb" />
+    <Compile Include="data_access\SharePointDB.vb" />
+    <Compile Include="data_access\CorpPassDB.vb" />
+    <Compile Include="data_access\EmailDB.vb" />
+    <Compile Include="data_access\EmployeeDB.vb" />
+    <Compile Include="data_access\EmployeeTransferHistoryDB.vb" />
+    <Compile Include="data_access\EPSDB.vb" />
+    <Compile Include="data_access\ExitClearanceDB.vb" />
+    <Compile Include="data_access\ExitClearanceDetailDB.vb" />
+    <Compile Include="data_access\ExitClearanceRemarkDB.vb" />
+    <Compile Include="data_access\ExportDataDB.vb" />
+    <Compile Include="data_access\ExternalDB.vb" />
+    <Compile Include="data_access\FPSDB.vb" />
+    <Compile Include="data_access\HandoverItemDB.vb" />
+    <Compile Include="data_access\HDPDB.vb" />
+    <Compile Include="data_access\ICPDB.vb" />
+    <Compile Include="data_access\ICTSDB.vb" />
+    <Compile Include="data_access\IFUNDDB.vb" />
+    <Compile Include="data_access\ItemAssignmentHistoryDB.vb" />
+    <Compile Include="data_access\ItemBankTokenDB.vb" />
+    <Compile Include="data_access\ItemCarParkDB.vb" />
+    <Compile Include="data_access\EmployeeLocationDB.vb" />
+    <Compile Include="data_access\ItemCorporateCardDB.vb" />
+    <Compile Include="data_access\ItemDB.vb" />
+    <Compile Include="data_access\ItemMobilePhoneDB.vb" />
+    <Compile Include="data_access\ItemMobilePlanDB.vb" />
+    <Compile Include="data_access\ItemProviderReviewDB.vb" />
+    <Compile Include="data_access\LockerDB.vb" />
+    <Compile Include="data_access\LockingDB.vb" />
+    <Compile Include="data_access\MasterBankTokenEntityGroupDB.vb" />
+    <Compile Include="data_access\MasterDB.vb" />
+    <Compile Include="data_access\MenuDB.vb" />
+    <Compile Include="data_access\OrgStructDB.vb" />
+    <Compile Include="data_access\PRDB.vb" />
+    <Compile Include="data_access\RCSDB.vb" />
+    <Compile Include="data_access\ReminderDB.vb" />
+    <Compile Include="data_access\RequestItemDB.vb" />
+    <Compile Include="data_access\RequestLostDB.vb" />
+    <Compile Include="data_access\RMIDB.vb" />
+    <Compile Include="data_access\NCTSDB.vb" />
+    <Compile Include="data_access\Standard3DB.vb" />
+    <Compile Include="data_access\Standard3LockingDB.vb" />
+    <Compile Include="data_access\UMDB.vb" />
+    <Compile Include="data_access\Standard2DB.vb" />
+    <Compile Include="data_access\StandardAccessControlObjectDB.vb" />
+    <Compile Include="data_access\StandardLockingDB.vb" />
+    <Compile Include="data_access\StandardUserDB.vb" />
+    <Compile Include="data_access\SysConfigurationDB.vb" />
+    <Compile Include="data_access\SystemAccessDB.vb" />
+    <Compile Include="data_access\SystemDeactivateDB.vb" />
+    <Compile Include="data_access\TelephoneNumberDB.vb" />
+    <Compile Include="data_access\eIRDB.vb" />
+    <Compile Include="data_access\UserDB.vb" />
+    <Compile Include="data_access\WebServiceDB.vb" />
+    <Compile Include="deployment\DeploymentManager.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="overrides\BasePage.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="overrides\BaseUser.vb" />
+    <Compile Include="overrides\BaseUserManager.vb" />
+    <Compile Include="overrides\CustomFormView.vb" />
+    <Compile Include="overrides\CustomGridPager.vb" />
+    <Compile Include="overrides\CustomGridview.vb" />
+    <Compile Include="Web References\AMSWebService\Reference.vb">
+      <DependentUpon>Reference.map</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Web References\EPSService\Reference.vb" />
+    <Compile Include="Web References\ProcurementLocalITService\Reference.vb">
+      <DependentUpon>Reference.map</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="data_access\data_set\eIRRequest_Head.xsc">
+      <DependentUpon>eIRRequest_Head.xsd</DependentUpon>
+    </None>
+    <None Include="data_access\data_set\eIRRequest_Head.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>eIRRequest_Head.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="data_access\data_set\eIRRequest_Head.xss">
+      <DependentUpon>eIRRequest_Head.xsd</DependentUpon>
+    </None>
+    <None Include="data_access\data_set\Request_Head.xsc">
+      <DependentUpon>Request_Head.xsd</DependentUpon>
+    </None>
+    <None Include="data_access\data_set\Request_Head.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Request_Head.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="data_access\data_set\Request_Head.xss">
+      <DependentUpon>Request_Head.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\DataSources\System.Data.DataSet.datasource" />
+    <None Include="My Project\DataSources\System.Data.DataTable.datasource" />
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\AMSWebService\AMSWebService.disco" />
+    <None Include="Web References\AMSWebService\AMSWebService.wsdl" />
+    <None Include="Web References\AMSWebService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\EPSService\epsservice.wsdl" />
+    <None Include="Web References\EPSService\Reference.map" />
+    <None Include="Web References\ProcurementLocalITService\LPSWebService.disco" />
+    <None Include="Web References\ProcurementLocalITService\LPSWebService.wsdl" />
+    <None Include="Web References\ProcurementLocalITService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AppResources\AppResources.vbproj">
+      <Project>{ad027f68-4274-42c6-be0a-adf6ecdb409d}</Project>
+      <Name>AppResources</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AppMonAspectInjector">
+      <Version>1.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="ITSM.Logging.Contracts">
+      <Version>1.0.0.19</Version>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json">
+      <Version>13.0.1</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="https://apdb650ihasit01.icofgroup.coe.local/AMS_SIT/AMSwebservice.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\AMSWebService\</RelPath>
+      <UpdateFromURL>https://apdb650ihasit01.icofgroup.coe.local/AMS_SIT/AMSwebservice.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>BL_AMSWebService_AMSWebService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://apdb650ihasit01.icofgroup.coe.local/LPS_SIT/lpswebservice.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\ProcurementLocalITService\</RelPath>
+      <UpdateFromURL>https://apdb650ihasit01.icofgroup.coe.local/LPS_SIT/lpswebservice.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>BL_ProcurementLocalITService_WebService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Web References\EPSService\epsservice.disco" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

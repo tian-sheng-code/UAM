@@ -1,0 +1,2834 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{C84C8AF7-21FA-4A11-93E9-22B172E0F6A8}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>
+    </RootNamespace>
+    <AssemblyName>WebApp</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <MyType>Custom</MyType>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <Use64BitIISExpress>false</Use64BitIISExpress>
+    <UseGlobalApplicationHostFile />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>WebApp.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <FilesToIncludeForPublish>AllFilesInTheProject</FilesToIncludeForPublish>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>WebApp.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit, Version=3.5.40412.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="AppMon, Version=3.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\AppMon.dll</HintPath>
+    </Reference>
+    <Reference Include="AppMonProfilerNET48">
+      <HintPath>..\References\AppMonProfilerNET48.dll</HintPath>
+    </Reference>
+    <Reference Include="AppMonService, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\AppMonService.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.CommLayer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.ReportSource.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.Shared.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Web, Version=10.2.3600.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="EPSBase">
+      <HintPath>..\..\Release_2.4.0-CSP\References\EPSBase.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Abstractions">
+      <HintPath>..\..\Release_2.4.0-CSP\References\Microsoft.AspNetCore.Http.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Features">
+      <HintPath>..\..\Release_2.4.0-CSP\References\Microsoft.AspNetCore.Http.Features.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=9.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Release_2.4.0-CSP\References\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="MiniProfiler">
+      <HintPath>..\BL\bin\Debug\MiniProfiler.dll</HintPath>
+    </Reference>
+    <Reference Include="MiniProfiler.Shared">
+      <HintPath>..\References\MiniProfiler.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI, Version=2.1.1.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\NPOI.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OOXML, Version=2.1.1.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\NPOI.OOXML.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXml4Net, Version=2.1.1.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\NPOI.OpenXml4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXmlFormats, Version=2.1.1.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\NPOI.OpenXmlFormats.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Collections.Specialized" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Text" />
+    <Import Include="System.Text.RegularExpressions" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.Caching" />
+    <Import Include="System.Web.SessionState" />
+    <Import Include="System.Web.Security" />
+    <Import Include="System.Web.Profile" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.WebControls" />
+    <Import Include="System.Web.UI.WebControls.WebParts" />
+    <Import Include="System.Web.UI.HtmlControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AccessControlBrowse.aspx" />
+    <Content Include="AccessControlEntry.aspx" />
+    <Content Include="AcknowledgementLost.aspx" />
+    <Content Include="ACMSUserBrowse.aspx" />
+    <Content Include="ACMSUserCopyProfile.aspx" />
+    <Content Include="ACMSUserEntry.aspx" />
+    <Content Include="ACMSUserGroupBrowse.aspx" />
+    <Content Include="ACMSUserGroupEntry.aspx" />
+    <Content Include="ApprovalBrowse.aspx" />
+    <Content Include="ApprovalHistoryReport.aspx" />
+    <Content Include="ApprovalList.aspx" />
+    <Content Include="ApprovalSummary.aspx" />
+    <Content Include="BankTokenReport.aspx" />
+    <Content Include="bin\AjaxControlToolkit.dll" />
+    <Content Include="bin\AppMon.dll" />
+    <Content Include="bin\AppMonProfilerNET48.dll" />
+    <Content Include="bin\AppMonService.dll" />
+    <Content Include="bin\AppResources.dll" />
+    <Content Include="bin\AppResources.pdb" />
+    <Content Include="bin\AppResources.xml" />
+    <Content Include="bin\BL.dll" />
+    <Content Include="bin\BL.pdb" />
+    <Content Include="bin\BL.xml" />
+    <Content Include="bin\EPSBase.dll" />
+    <Content Include="bin\ITSM.Logging.Contracts.dll" />
+    <Content Include="bin\Microsoft.AspNetCore.Http.Abstractions.dll" />
+    <Content Include="bin\Microsoft.AspNetCore.Http.Features.dll" />
+    <Content Include="bin\Microsoft.Extensions.Primitives.dll" />
+    <Content Include="bin\MiniProfiler.dll" />
+    <Content Include="bin\MiniProfiler.Shared.dll" />
+    <Content Include="bin\Newtonsoft.Json.dll" />
+    <Content Include="bin\NPOI.dll" />
+    <Content Include="bin\NPOI.OOXML.dll" />
+    <Content Include="bin\NPOI.OpenXml4Net.dll" />
+    <Content Include="bin\NPOI.OpenXmlFormats.dll" />
+    <Content Include="bin\nRadiusClassLibrary.dll" />
+    <Content Include="bin\RestSharp.dll" />
+    <Content Include="bin\System.ComponentModel.Annotations.dll" />
+    <Content Include="bin\System.Net.Http.Formatting.dll" />
+    <Content Include="bin\System.Web.Http.dll" />
+    <Content Include="bin\System.Web.Http.WebHost.dll" />
+    <Content Include="bin\WebApiUtilities.dll" />
+    <Content Include="bin\WebApp.dll" />
+    <Content Include="bin\WebApp.pdb" />
+    <Content Include="bin\WebApp.xml" />
+    <Content Include="CFSUserBrowse.aspx" />
+    <Content Include="CFSUserCopyProfile.aspx" />
+    <Content Include="CFSUserEntry.aspx" />
+    <Content Include="ChangePassword.aspx" />
+    <Content Include="CLSUserBrowse.aspx" />
+    <Content Include="CLSUserCopyProfile.aspx" />
+    <Content Include="CLSUserEntry.aspx" />
+    <Content Include="CMSUserBrowse.aspx" />
+    <Content Include="CMSUserCopyProfile.aspx" />
+    <Content Include="CMSUserEntry.aspx" />
+    <Content Include="CMSUserGroupBrowse.aspx" />
+    <Content Include="CMSUserGroupEntry.aspx" />
+    <Content Include="CommonMasterPage.master" />
+    <Content Include="controls\Card.ascx" />
+    <Content Include="controls\CFSUserRoleBrowse.ascx" />
+    <Content Include="controls\EmployeeLockerBrowse.ascx" />
+    <Content Include="controls\EmployeeEmailBrowse.ascx" />
+    <Content Include="controls\ExternalUserDatabaseBrowse.ascx" />
+    <Content Include="controls\ExternalUserRoleBrowse.ascx" />
+    <Content Include="controls\HandoverItemGridview.ascx" />
+    <Content Include="controls\HandoverList.ascx" />
+    <Content Include="controls\HDPTechnicianGroupBrowse.ascx" />
+    <Content Include="controls\IfundCompanyBrowse.ascx" />
+    <Content Include="controls\ItemRequestBankToken.ascx" />
+    <Content Include="controls\MasterMenuTop.ascx" />
+    <Content Include="controls\OrgStructDefaultSysBrowse.ascx" />
+    <Content Include="controls\OrgStructDeptBrowse.ascx" />
+    <Content Include="controls\OrgStructDeptNotificationBrowse.ascx" />
+    <Content Include="controls\RequestLostList.ascx" />
+    <Content Include="controls\RequestStatus.ascx" />
+    <Content Include="controls\ShowPopup.ascx" />
+    <Content Include="controls\StandardUserGroupBrowse.ascx" />
+    <Content Include="controls\StandardUserListBrowse.ascx" />
+    <Content Include="controls\StandardUserSectionOwnerBrowse.ascx" />
+    <Content Include="controls\SystemDeptBrowse.ascx" />
+    <Content Include="controls\TextBoxPopup.ascx" />
+    <Content Include="controls\UserGroupBrowse.ascx" />
+    <Content Include="controls\UserItemProvider.ascx" />
+    <Content Include="controls\UserListBrowse.ascx" />
+    <Content Include="controls\UserSectionOwnerBrowse.ascx" />
+    <Content Include="controls_system_request\SysRequest_UserID.ascx" />
+    <Content Include="css\bootstrap-grid.css" />
+    <Content Include="css\bootstrap-grid.min.css" />
+    <Content Include="css\bootstrap-reboot.css" />
+    <Content Include="css\bootstrap-reboot.min.css" />
+    <Content Include="css\bootstrap.css" />
+    <Content Include="css\bootstrap.min.css" />
+    <Content Include="css\color-theme-1.css" />
+    <Content Include="css\font-awesome.min.css" />
+    <Content Include="css\Fontcss.css" />
+    <Content Include="css\jquery-ui-1.13.2.custom.min.css" />
+    <Content Include="css\jquery.mCustomScrollbar.min.css" />
+    <Content Include="css\style3.css" />
+    <Content Include="css\style4.css" />
+    <Content Include="css\style_login.css" />
+    <Content Include="E1DelegationBrowse.aspx" />
+    <Content Include="E1DelegationDetail.aspx" />
+    <Content Include="E1OnBehalfBrowse.aspx" />
+    <Content Include="E1OnBehalfDetail.aspx" />
+    <Content Include="eIRUserBrowse.aspx" />
+    <Content Include="E1sysUserBrowse.aspx" />
+    <Content Include="E1sysUserEntry.aspx" />
+    <Content Include="eIRUserEntry.aspx" />
+    <Content Include="EmployeeBankBrowse.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="images\icons\red-x-icon.png" />
+    <Content Include="images\icons\logo\Musim_Mas_Logo.png" />
+    <Content Include="images\icons\logo\Musim_Mas_Logo_Green.png" />
+    <Content Include="images\icons\tick_green.png" />
+    <Content Include="images\icons\Warning_Red.png" />
+    <Content Include="images\login1.png" />
+    <Content Include="images\login7.png" />
+    <Content Include="images\logo\C001.gif" />
+    <Content Include="images\logo\C001.png" />
+    <Content Include="images\logo\C001Backup.gif" />
+    <Content Include="images\logo\C001Europe.png" />
+    <Content Include="images\logo\C001Malaysia.png" />
+    <Content Include="images\logo\C001Others.png" />
+    <Content Include="images\logo\footer-logo.svg" />
+    <Content Include="images\logo\logo_app.png" />
+    <Content Include="images\logo\logo_app2.png" />
+    <Content Include="images\logo\logo_app3.png" />
+    <Content Include="images\logo\logo_app4.png" />
+    <Content Include="images\logo\Musim_Mas_Logo.png" />
+    <Content Include="images\logo\Musim_Mas_Logo_Green.png" />
+    <Content Include="images\logo\pngegg.png" />
+    <Content Include="images\logo\Report\C001.png" />
+    <Content Include="images\logo\Report\C001Original.png" />
+    <Content Include="images\logo\Report\ICOF LOGO2.JPG" />
+    <Content Include="images\logo\_Musim_Mas_Logo.png" />
+    <Content Include="images\maxresdefault2.png" />
+    <Content Include="js\bootstrap.bundle.js" />
+    <Content Include="js\bootstrap.bundle.min.js" />
+    <Content Include="js\bootstrap.js" />
+    <Content Include="js\bootstrap.min.js" />
+    <Content Include="js\fontawesome.js" />
+    <Content Include="js\jquery-3.3.1.min.js" />
+    <Content Include="js\jquery-3.3.1.slim.min.js" />
+    <Content Include="js\jquery-3.6.3.min.js" />
+    <Content Include="js\jquery.mCustomScrollbar.concat.min.js" />
+    <Content Include="js\main.js" />
+    <Content Include="js\popper.min.js" />
+    <Content Include="js\solid.js" />
+    <Content Include="MasterEmailNotification.aspx" />
+    <Content Include="MasterEmployeeBankEntry.aspx" />
+    <Content Include="MasterEmployeeBankBrowse.aspx" />
+    <Content Include="popup_pages\LocationList.aspx" />
+    <Content Include="RptMobileItem.aspx" />
+    <Content Include="scripts\jquery-ui-1.13.2.custom.min.js" />
+    <Content Include="SharePointUserEntry.aspx" />
+    <Content Include="SharePointUserBrowse.aspx" />
+    <Content Include="SharePointMasterAccessRightEntry.aspx" />
+    <Content Include="SharePointMasterAccessRightBrowse.aspx" />
+    <Content Include="SharePointMasterGroupEntry.aspx" />
+    <Content Include="SharePointMasterGroupBrowse.aspx" />
+    <Content Include="CorpPassMasterAgencyBrowse.aspx" />
+    <Content Include="CorpPassMasterAgencyEntry.aspx" />
+    <Content Include="CorpPassMasterAppBrowse.aspx" />
+    <Content Include="CorpPassMasterAppEntry.aspx" />
+    <Content Include="CorpPassMasterRoleBrowse.aspx" />
+    <Content Include="CorpPassMasterRoleEntry.aspx" />
+    <Content Include="CorpPassUserBrowse.aspx" />
+    <Content Include="CorpPassUserEntry.aspx" />
+    <Content Include="CrystalReportView.aspx" />
+    <Content Include="css\autocomplete.css" />
+    <Content Include="css\basic.css" />
+    <Content Include="css\button.css" />
+    <Content Include="css\calendar.css" />
+    <Content Include="css\grid.css" />
+    <Content Include="css\jquery-ui-1.10.4.custom.min.css" />
+    <Content Include="css\menu.css" />
+    <Content Include="css\panel.css" />
+    <Content Include="css\textbox.css" />
+    <Content Include="Default.aspx" />
+    <Content Include="DelegationRequesterAudit.aspx" />
+    <Content Include="DelegationRequesterSetup.aspx" />
+    <Content Include="DelegationSetup.aspx" />
+    <Content Include="DisableUserAccess.aspx" />
+    <Content Include="DisposalItemReport.aspx" />
+    <Content Include="DownloadExcel.aspx" />
+    <Content Include="EmailHistoryBrowse.aspx" />
+    <Content Include="EmployeeAudit.aspx" />
+    <Content Include="EmployeeBrowse.aspx" />
+    <Content Include="EmployeeEntry.aspx" />
+    <Content Include="EmployeeImport.aspx" />
+    <Content Include="EPSAccessControlEntry.aspx" />
+    <Content Include="EPSUserBrowse.aspx" />
+    <Content Include="EPSUserEntry.aspx" />
+    <Content Include="EPSUserGroupBrowse.aspx" />
+    <Content Include="EPSUserGroupEntry.aspx" />
+    <Content Include="ExitClearanceBrowse.aspx" />
+    <Content Include="ExitClearanceEntry.aspx" />
+    <Content Include="ExternalMasterUserDatabaseBrowse.aspx" />
+    <Content Include="ExternalMasterUserDatabaseEntry.aspx" />
+    <Content Include="ExternalMasterUserRoleBrowse.aspx" />
+    <Content Include="ExternalMasterUserRoleEntry.aspx" />
+    <Content Include="ExternalUserBrowse.aspx" />
+    <Content Include="ExternalUserCopyProfile.aspx" />
+    <Content Include="ExternalUserEntry.aspx" />
+    <Content Include="FPSUserBrowse.aspx" />
+    <Content Include="FPSUserCopyProfile.aspx" />
+    <Content Include="FPSUserEntry.aspx" />
+    <Content Include="GeneratePDF.aspx" />
+    <Content Include="HandoverItemAudit.aspx" />
+    <Content Include="HandoverItemBrowse.aspx" />
+    <Content Include="HandoverItemEntry.aspx" />
+    <Content Include="HDPRoleBrowse.aspx" />
+    <Content Include="HDPRoleEntry.aspx" />
+    <Content Include="HDPTechnicianBrowse.aspx" />
+    <Content Include="HDPTechnicianCopyProfile.aspx" />
+    <Content Include="HDPTechnicianEntry.aspx" />
+    <Content Include="HDPTechnicianGroupEntry.aspx" />
+    <Content Include="HDPTechnicianRoleEntry.aspx" />
+    <Content Include="HDPUserBrowse.aspx" />
+    <Content Include="HDPUserCopyProfile.aspx" />
+    <Content Include="HDPUserEntry.aspx" />
+    <Content Include="HelpBrowse.aspx" />
+    <Content Include="HistoryBrowse.aspx" />
+    <Content Include="ICPUserBrowse.aspx" />
+    <Content Include="ICPUserCopyProfile.aspx" />
+    <Content Include="ICPUserEntry.aspx" />
+    <Content Include="ICTSUserBrowse.aspx" />
+    <Content Include="ICTSUserEntry.aspx" />
+    <Content Include="IFUNDUserBrowse.aspx" />
+    <Content Include="IFUNDUserCopyProfile.aspx" />
+    <Content Include="IFUNDUserEntry.aspx" />
+    <Content Include="images\arrow_down.gif" />
+    <Content Include="images\calendar\calendar.jpg" />
+    <Content Include="images\calendar\sprite.png" />
+    <Content Include="images\gridview\add.png" />
+    <Content Include="images\gridview\adds.png" />
+    <Content Include="images\gridview\cancel.png" />
+    <Content Include="images\gridview\cancels.png" />
+    <Content Include="images\gridview\delete.png" />
+    <Content Include="images\gridview\edit.png" />
+    <Content Include="images\gridview\exclamation.png" />
+    <Content Include="images\gridview\ok.png" />
+    <Content Include="images\gridview\oks.png" />
+    <Content Include="images\gridview\search.png" />
+    <Content Include="images\gridview\status.png" />
+    <Content Include="images\icons\iconAttach.png" />
+    <Content Include="images\icons\iconClose.gif" />
+    <Content Include="images\icons\iconConfirmation.gif" />
+    <Content Include="images\icons\iconError.gif" />
+    <Content Include="images\icons\iconInformation.gif" />
+    <Content Include="images\icons\iconWarning.gif" />
+    <Content Include="images\icons\logo\C001.gif" />
+    <Content Include="images\icons\logo\C001.png" />
+    <Content Include="images\icons\logo\C001Backup.gif" />
+    <Content Include="images\icons\logo\C001Europe.png" />
+    <Content Include="images\icons\logo\C001Malaysia.png" />
+    <Content Include="images\icons\logo\C001Others.png" />
+    <Content Include="images\icons\logo\logo_app.png" />
+    <Content Include="images\icons\logo\Report\C001.png" />
+    <Content Include="images\icons\logo\Report\C001Original.png" />
+    <Content Include="images\icons\logo\Report\ICOF LOGO2.JPG" />
+    <Content Include="images\menu_left\menu_left_lv1.gif" />
+    <Content Include="images\menu_left\menu_left_lv2.gif" />
+    <Content Include="images\menu_left\menu_left_lv3.gif" />
+    <Content Include="images\spinner.gif" />
+    <Content Include="InformationErrorPage.aspx" />
+    <Content Include="IssuedItemReport.aspx" />
+    <Content Include="ItemBankTokenAudit.aspx" />
+    <Content Include="ItemBankTokenBrowse.aspx" />
+    <Content Include="ItemBankTokenEntry.aspx" />
+    <Content Include="ItemCarParkAudit.aspx" />
+    <Content Include="ItemCarParkBrowse.aspx" />
+    <Content Include="ItemCarParkEntry.aspx" />
+    <Content Include="ItemCorporateCardAudit.aspx" />
+    <Content Include="ItemCorporateCardBrowse.aspx" />
+    <Content Include="ItemCorporateCardEntry.aspx" />
+    <Content Include="ItemMobilePhoneAudit.aspx" />
+    <Content Include="ItemMobilePhoneBrowse.aspx" />
+    <Content Include="ItemMobilePhoneEntry.aspx" />
+    <Content Include="ItemMobilePlanAudit.aspx" />
+    <Content Include="ItemMobilePlanBrowse.aspx" />
+    <Content Include="ItemMobilePlanEntry.aspx" />
+    <Content Include="LockerAssignmentEntry.aspx" />
+    <Content Include="LockerMasterBrowse.aspx" />
+    <Content Include="LockerMasterEntry.aspx" />
+    <Content Include="LockingBrowse.aspx" />
+    <Content Include="Login.aspx" />
+    <Content Include="LostDamagedItemReport.aspx" />
+    <Content Include="MasterAudit.aspx" />
+    <Content Include="MasterBankTokenDeptBrowse.aspx" />
+    <Content Include="MasterBankTokenEntityGroupAudit.aspx" />
+    <Content Include="MasterBankTokenEntityGroupBrowse.aspx" />
+    <Content Include="MasterBankTokenEntityGroupEntry.aspx" />
+    <Content Include="MasterBrowse.aspx" />
+    <Content Include="MasterEntry.aspx" />
+    <Content Include="MasterExitClearanceAudit.aspx" />
+    <Content Include="MasterExitClearanceBrowse.aspx" />
+    <Content Include="MasterExitClearanceEntry.aspx" />
+    <Content Include="MasterItemAudit.aspx" />
+    <Content Include="MasterItemBrowse.aspx" />
+    <Content Include="MasterItemCategoryAudit.aspx" />
+    <Content Include="MasterEmployeeLocationBrowse.aspx" />
+    <Content Include="MasterItemCategoryBrowse.aspx" />
+    <Content Include="MasterItemCategoryEntry.aspx" />
+    <Content Include="MasterItemEntry.aspx" />
+    <Content Include="MasterUserItemProviderBrowse.aspx" />
+    <Content Include="MasterUserItemProviderEntry.aspx" />
+    <Content Include="MessagePage.aspx" />
+    <Content Include="OrgStructAudit.aspx" />
+    <Content Include="OrgStructBrowse.aspx" />
+    <Content Include="OrgStructEntry.aspx" />
+    <Content Include="OutstandingRequestReport.aspx" />
+    <Content Include="popup_pages\ADUserList.aspx" />
+    <Content Include="popup_pages\ApprovalForm.aspx" />
+    <Content Include="popup_pages\ApprovalHistoryList.aspx" />
+    <Content Include="popup_pages\BankTokenDetailPopup.aspx" />
+    <Content Include="popup_pages\BankTokenGroupList.aspx" />
+    <Content Include="popup_pages\BankTokenList.aspx" />
+    <Content Include="popup_pages\CarParkList.aspx" />
+    <Content Include="popup_pages\CorporateCardList.aspx" />
+    <Content Include="popup_pages\EmployeeList.aspx" />
+    <Content Include="popup_pages\HandoverItemList.aspx" />
+    <Content Include="popup_pages\ItemAttachmentPopup.aspx" />
+    <Content Include="popup_pages\LockerList.aspx" />
+    <Content Include="popup_pages\MobilePhoneList.aspx" />
+    <Content Include="popup_pages\MobilePlanList.aspx" />
+    <Content Include="popup_pages\OrgStructDeptMultipleEntry.aspx" />
+    <Content Include="popup_pages\PRApprovalForm.aspx" />
+    <Content Include="popup_pages\ProcItemList.aspx" />
+    <Content Include="popup_pages\ProcStatusTrackList.aspx" />
+    <Content Include="popup_pages\RequestItemList.aspx" />
+    <Content Include="popup_pages\scripts\TextBoxPopup.js" />
+    <Content Include="popup_pages\ViewRequestForm.aspx" />
+    <Content Include="PRApprovalBrowse.aspx" />
+    <Content Include="ProcessRequestBrowse.aspx" />
+    <Content Include="RCSUserBrowse.aspx" />
+    <Content Include="RCSUserCopyProfile.aspx" />
+    <Content Include="RCSUserEntry.aspx" />
+    <Content Include="RCSUserRoleBrowse.aspx" />
+    <Content Include="RCSUserRoleEntry.aspx" />
+    <Content Include="Redirect.aspx" />
+    <Content Include="report.html" />
+    <Content Include="RequestItemAppsBrowse.aspx" />
+    <Content Include="RequestItemAudit.aspx" />
+    <Content Include="RequestItemBrowse.aspx" />
+    <Content Include="RequestItemEntry.aspx" />
+    <Content Include="RequestItemFulFillment.aspx" />
+    <Content Include="RequestLostEntry.aspx" />
+    <Content Include="RequestSystemEntry.aspx" />
+    <Content Include="ReviewList.aspx" />
+    <Content Include="RMIUserBrowse.aspx" />
+    <Content Include="RMIUserCopyProfile.aspx" />
+    <Content Include="RMIUserEntry.aspx" />
+    <Content Include="RptEmployeeBankToken.aspx" />
+    <Content Include="RptEmployeeInfo.aspx" />
+    <Content Include="RptEmployeeItem.aspx" />
+    <Content Include="Scheduler.aspx" />
+    <Content Include="scripts\common.js" />
+    <Content Include="scripts\jquery-1.10.2.js" />
+    <Content Include="scripts\jquery-1.6.1.min.js" />
+    <Content Include="scripts\jquery-ui-1.10.4.js" />
+    <Content Include="scripts\jquery-ui-1.8.13.custom.min.js" />
+    <Content Include="scripts\jquery.noty.packaged.min.js" />
+    <Content Include="scripts\jquery.validate.js" />
+    <Content Include="help\zh-CN\UAM_Requester_How To Report Lost Damage Item_v2.2.pdf" />
+    <Content Include="help\zh-CN\UAM_HR_EmployeeList_v2.1.pdf" />
+    <Content Include="help\UAM_HR_EmployeeList_v2.1.pdf" />
+    <Content Include="help\UAM_Requester_How To Report Lost Damage Item_v2.2.pdf" />
+    <Content Include="help\UAM_ItemProvider_HowToAttachItem.pdf" />
+    <Content Include="NCTSUserBrowse.aspx" />
+    <Content Include="NCTSUserEntry.aspx" />
+    <Content Include="SystemRequestEntry_NCTS.aspx" />
+    <Content Include="TopManagementApprovalEntry.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="help\UAM_Requester_How To Request for Subscription v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_How To Request for Subscription v2.1.pdf" />
+    <Content Include="css\bootstrap-grid.css.map" />
+    <Content Include="css\bootstrap-grid.min.css.map" />
+    <Content Include="css\bootstrap-reboot.css.map" />
+    <Content Include="css\bootstrap-reboot.min.css.map" />
+    <Content Include="css\bootstrap.css.map" />
+    <Content Include="css\bootstrap.min.css.map" />
+    <Content Include="fonts\fontawesome-webfont.ttf" />
+    <Content Include="fonts\fontawesome-webfont.woff" />
+    <Content Include="js\bootstrap.bundle.js.map" />
+    <Content Include="js\bootstrap.bundle.min.js.map" />
+    <Content Include="js\bootstrap.js.map" />
+    <Content Include="js\bootstrap.min.js.map" />
+    <Content Include="handler\DownloadHandler.ashx" />
+    <Content Include="images\logo\Report\Thumbs.db" />
+    <Content Include="bin\BL.dll.config" />
+    <Content Include="bin\WebApp.dll.config" />
+    <Content Include="fonts\fontawesome-webfont.woff2" />
+    <Content Include="reports\UMApprovalForm.rpt" />
+    <Content Include="reports\RptDisposalItem.rpt" />
+    <Content Include="reports\EmployeeListReport.rpt" />
+    <None Include="My Project\PublishProfiles\UAT.pubxml" />
+    <Content Include="reports\RptLostDamagedItem.rpt" />
+    <Content Include="reports\RptEmployeeBankToken.rpt" />
+    <Content Include="reports\CorpPassApprovalForm.rpt" />
+    <Content Include="reports\EmployeeInfoItemSystemReport.rpt" />
+    <Content Include="reports\Standard3ApprovalForm.rpt" />
+    <Content Include="reports\SharePointApprovalForm.rpt" />
+    <Content Include="reports\Standard2ApprovalFormAdditional.rpt" />
+    <Content Include="reports\Standard3ApprovalFormAssetComp.rpt" />
+    <Content Include="reports\Standard3ApprovalFormItem.rpt" />
+    <Content Include="reports\Standard3ApprovalFormCatLoc.rpt" />
+    <Content Include="reports\NCTSApprovalForm.rpt" />
+    <Content Include="reports\Standard3ApprovalFormItemComp.rpt" />
+    <Content Include="reports\Standard3Approval_Sub.rpt" />
+    <Content Include="reports\E1SystemApprovalForm.rpt" />
+    <Content Include="reports\EIRSystemApprovalForm.rpt" />
+    <Content Include="reports\StandardApprovalFormAppendix.rpt" />
+    <None Include="scripts\script_standard.sql" />
+    <None Include="scripts\script_uam_07.12.2012.sql" />
+    <None Include="scripts\script_uam_2012.07.12.sql" />
+    <None Include="scripts\script_uam_21.11.2012.sql" />
+    <None Include="scripts\UAM Script 2012.17.02.sql" />
+    <None Include="scripts\UAM Script 2013.06.02.sql" />
+    <None Include="scripts\UAM Script Without Sample Data 2012.18.12.sql" />
+    <Content Include="help\UAM_Admin_Employee_v2.1.pdf" />
+    <Content Include="help\UAM_ADMIN_Employee_v2_0.pdf" />
+    <Content Include="help\UAM_Approver v2.1.pdf" />
+    <Content Include="help\UAM_Approver.pdf" />
+    <Content Include="help\UAM_Approver_History v2.1.pdf" />
+    <Content Include="help\UAM_Approver_V2_0.pdf" />
+    <Content Include="help\UAM_HR.pdf" />
+    <Content Include="help\UAM_HR_Employee_v2.1.pdf" />
+    <Content Include="help\UAM_HR_ExitClearance_v2.1.pdf" />
+    <Content Include="help\UAM_HR_Exit_Clearance_v2_0.pdf" />
+    <Content Include="help\UAM_HR_TransferDepartment_v2.1.pdf" />
+    <Content Include="help\UAM_HR_Transfer_Department_v2_0.pdf" />
+    <Content Include="help\UAM_HR_v2_0.pdf" />
+    <Content Include="help\UAM_ItemProvider_ExitClearance_v2.1.pdf" />
+    <Content Include="help\UAM_ItemProvider_Exit_Clearance_v2_0.pdf" />
+    <Content Include="help\UAM_ItemProvider_Handover_Item_Partially_v2_0.pdf" />
+    <Content Include="help\UAM_ItemProvider_Handover_Item_v2_0.pdf" />
+    <Content Include="help\UAM_ItemProvider_Handover_Mobile_Recontract_v2_0.pdf" />
+    <Content Include="help\UAM_ItemProvider_Handover_Mobile_Recontract_v2_1.pdf" />
+    <Content Include="help\UAM_ItemProvider_Modify_HandoverItem_v2.1.pdf" />
+    <Content Include="help\UAM_ItemProvider_Modify_Handover_Item_Status_v2_0.pdf" />
+    <Content Include="help\UAM_ItemProvider_ProcessItem_v2.1.pdf" />
+    <Content Include="help\UAM_ItemProvider_ReviewItem_v2.1.pdf" />
+    <Content Include="help\UAM_ItemProvider_Review_Item_v2_0.pdf" />
+    <Content Include="help\UAM_IT_Employee_v2.1.pdf" />
+    <Content Include="help\UAM_IT_Employee_v2_0.pdf" />
+    <Content Include="help\UAM_Requester_Delegation.pdf" />
+    <Content Include="help\UAM_Requester_Delegation_v2.1.pdf" />
+    <Content Include="help\UAM_Requester_Employee v2.1.pdf" />
+    <Content Include="help\UAM_Requester_Employee.pdf" />
+    <Content Include="help\UAM_Requester_Employee_v2_0.pdf" />
+    <Content Include="help\UAM_Requester_Exit Clearance_v2.1.pdf" />
+    <Content Include="help\UAM_Requester_Exit Clearance_v2_0.pdf" />
+    <Content Include="help\UAM_Requester_How To Create Bank Token Request v2.2.pdf" />
+    <Content Include="help\UAM_Requester_How To Create Item Request v2.1.pdf" />
+    <Content Include="help\UAM_Requester_How To Create System Request v2.1.pdf" />
+    <Content Include="help\UAM_Requester_How to Follow up Rejected Request v2.1.pdf" />
+    <Content Include="help\UAM_Requester_How to Open Pending Request v2.1.pdf" />
+    <Content Include="help\UAM_Requester_How to View Completed Cancelled Request v2.1.pdf" />
+    <Content Include="help\UAM_Requester_Item Request_Rejected_v2_0.pdf" />
+    <Content Include="help\UAM_Requester_Modify.pdf" />
+    <Content Include="help\UAM_Requester_Modify_v2.0.pdf" />
+    <Content Include="help\UAM_Requester_New.pdf" />
+    <Content Include="help\UAM_Requester_New_v2_0.pdf" />
+    <Content Include="help\UAM_Requester_NotSubmitted.pdf" />
+    <Content Include="help\UAM_Requester_Outstanding.pdf" />
+    <Content Include="help\UAM_Requester_Print.pdf" />
+    <Content Include="help\UAM_Requester_Reactivate.pdf" />
+    <Content Include="help\UAM_Requester_Rejected.pdf" />
+    <Content Include="help\zh-CN\UAM_Admin_Employee_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_AppOwner_How To Edit User Role.pdf" />
+    <Content Include="help\zh-CN\UAM_Approver v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Approver_History v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_HR.pdf" />
+    <Content Include="help\zh-CN\UAM_HR_Employee_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_HR_ExitClearance_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_HR_TransferDepartment_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_ItemProvider_ExitClearance_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_ItemProvider_Handover_Mobile_Recontract_v2_1.pdf" />
+    <Content Include="help\zh-CN\UAM_ItemProvider_Modify_HandoverItem_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_ItemProvider_ProcessItem_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_ItemProvider_ReviewItem_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_IT_Employee_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Delegation_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Draft.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Employee v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Exit Clearance_v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_How To Create Bank Token Request v2.2.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_How To Create Item Request v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_How To Create System Request v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_How to Follow up Rejected Request v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_How to Open Pending Request v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_How to View Completed Cancelled Request v2.1.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Modify.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_New.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Pending.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Print.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Reactivate.pdf" />
+    <Content Include="help\zh-CN\UAM_Requester_Rejected.pdf" />
+    <None Include="scripts\UAMv2.0.1\UAM_Set1_R2.0.1.sql" />
+    <None Include="scripts\UAMv2.0.1\UAM_Set2_R2.0.1.sql" />
+    <None Include="scripts\UAMv2.0.1\UAM_V2.0.1_BankTokenMMH_01.sql" />
+    <None Include="scripts\UAMv2.0.1\UAM_V2.0.1_BankTokenMMH_02.sql" />
+    <None Include="scripts\UAMv2.0.1\UAM_V2.0.1_BankTokenOthers_01.sql" />
+    <None Include="scripts\UAMv2.0.1\UAM_V2.0.1_BankTokenOthers_02.sql" />
+    <None Include="scripts\UAMv2.0.1\UAM_v2.0.1_ExtensionNumber.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\00-UAMv1_db_structure.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\01-UAMv2_new_tables.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\02-UAMv2_update_tables.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\03-UAMv2_sys_data.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\04-UAMv2_item_data.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\05-UAMv2_temp_tables.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\06-UAMv2_IT_data %28MMH%29.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\06-UAMv2_IT_data %28Non-MMH%29.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\07-UAMv2_HR_data %28MMH%29.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\07-UAMv2_HR_data %28Non-MMH%29.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\08-UAMv2_CorpSec_data %28MMH%29.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\08-UAMv2_CorpSec_data %28Non-MMH%29.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\09-UAMv2_process_HR_data.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\10-UAMv2_process_CorpSec_data.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\11-UAMv2_process_temp_handover.sql" />
+    <None Include="scripts\UAMv2_SQL_Scripts\12-UAMv2_Help.sql" />
+    <Content Include="ServerBrowse.aspx" />
+    <Content Include="ServerEntry.aspx" />
+    <Content Include="Standard3UserBrowse.aspx" />
+    <Content Include="Standard3UserEntry.aspx" />
+    <Content Include="UMUserBrowse.aspx" />
+    <Content Include="Standard2UserBrowse.aspx" />
+    <Content Include="UMUserEntry.aspx" />
+    <Content Include="Standard2UserEntry.aspx" />
+    <Content Include="StandardAccessControlEntry.aspx" />
+    <Content Include="StandardUserAccessControlBrowse.aspx" />
+    <Content Include="StandardUserAccessControlEntry.aspx" />
+    <Content Include="StandardUserBrowse.aspx" />
+    <Content Include="StandardUserCopyProfile.aspx" />
+    <Content Include="StandardUserEntry.aspx" />
+    <Content Include="StandardUserGroup.aspx" />
+    <Content Include="StandardUserGroupAccessControlBrowse.aspx" />
+    <Content Include="StandardUserGroupAccessControlEntry.aspx" />
+    <Content Include="StandardUserGroupEntry.aspx" />
+    <Content Include="StandardUserSectionOwnerEntry.aspx" />
+    <Content Include="SystemUserBrowse.aspx" />
+    <Content Include="TelephoneNumberAudit.aspx" />
+    <Content Include="TelephoneNumberBrowse.aspx" />
+    <Content Include="TelephoneNumberEntry.aspx" />
+    <Content Include="UAMData.asmx" />
+    <Content Include="UserAccessControlBrowse.aspx" />
+    <Content Include="UserAccessControlEntry.aspx" />
+    <Content Include="SystemDeactivateAudit.aspx" />
+    <Content Include="UserAudit.aspx" />
+    <Content Include="SystemDeactivateBrowse.aspx" />
+    <Content Include="UserBrowse.aspx" />
+    <Content Include="SystemDeactivateEntry.aspx" />
+    <Content Include="UserEntry.aspx" />
+    <Content Include="UserGroupAccessControlAudit.aspx" />
+    <Content Include="UserGroupAccessControlBrowse.aspx" />
+    <Content Include="UserGroupAccessControlEntry.aspx" />
+    <Content Include="UserGroupAudit.aspx" />
+    <Content Include="UserGroupEntry.aspx" />
+    <Content Include="UserSectionOwnerAudit.aspx" />
+    <Content Include="UserSectionOwnerEntry.aspx" />
+    <Content Include="UserSystemAccessReport.aspx" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccessControlBrowse.aspx.designer.vb">
+      <DependentUpon>AccessControlBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AccessControlBrowse.aspx.vb">
+      <DependentUpon>AccessControlBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AccessControlEntry.aspx.designer.vb">
+      <DependentUpon>AccessControlEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AccessControlEntry.aspx.vb">
+      <DependentUpon>AccessControlEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AcknowledgementLost.aspx.designer.vb">
+      <DependentUpon>AcknowledgementLost.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AcknowledgementLost.aspx.vb">
+      <DependentUpon>AcknowledgementLost.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ACMSUserBrowse.aspx.designer.vb">
+      <DependentUpon>ACMSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ACMSUserBrowse.aspx.vb">
+      <DependentUpon>ACMSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ACMSUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>ACMSUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ACMSUserCopyProfile.aspx.vb">
+      <DependentUpon>ACMSUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ACMSUserEntry.aspx.designer.vb">
+      <DependentUpon>ACMSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ACMSUserEntry.aspx.vb">
+      <DependentUpon>ACMSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ACMSUserGroupBrowse.aspx.designer.vb">
+      <DependentUpon>ACMSUserGroupBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ACMSUserGroupBrowse.aspx.vb">
+      <DependentUpon>ACMSUserGroupBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ACMSUserGroupEntry.aspx.designer.vb">
+      <DependentUpon>ACMSUserGroupEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ACMSUserGroupEntry.aspx.vb">
+      <DependentUpon>ACMSUserGroupEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="APIAuthentication\BasicAuthenticationAttribute.vb" />
+    <Compile Include="ApprovalBrowse.aspx.designer.vb">
+      <DependentUpon>ApprovalBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ApprovalBrowse.aspx.vb">
+      <DependentUpon>ApprovalBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ApprovalHistoryReport.aspx.designer.vb">
+      <DependentUpon>ApprovalHistoryReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ApprovalHistoryReport.aspx.vb">
+      <DependentUpon>ApprovalHistoryReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ApprovalList.aspx.designer.vb">
+      <DependentUpon>ApprovalList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ApprovalList.aspx.vb">
+      <DependentUpon>ApprovalList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ApprovalSummary.aspx.designer.vb">
+      <DependentUpon>ApprovalSummary.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ApprovalSummary.aspx.vb">
+      <DependentUpon>ApprovalSummary.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\Card.ascx.designer.vb">
+      <DependentUpon>Card.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\Card.ascx.vb">
+      <DependentUpon>Card.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\EmployeeLockerBrowse.ascx.designer.vb">
+      <DependentUpon>EmployeeLockerBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\EmployeeLockerBrowse.ascx.vb">
+      <DependentUpon>EmployeeLockerBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\HandoverItemGridview.ascx.designer.vb">
+      <DependentUpon>HandoverItemGridview.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\HandoverItemGridview.ascx.vb">
+      <DependentUpon>HandoverItemGridview.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\OrgStructDeptNotificationBrowse.ascx.designer.vb">
+      <DependentUpon>OrgStructDeptNotificationBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\OrgStructDeptNotificationBrowse.ascx.vb">
+      <DependentUpon>OrgStructDeptNotificationBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls_system_request\SysRequest_UserID.ascx.designer.vb">
+      <DependentUpon>SysRequest_UserID.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls_system_request\SysRequest_UserID.ascx.vb">
+      <DependentUpon>SysRequest_UserID.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="E1DelegationBrowse.aspx.designer.vb">
+      <DependentUpon>E1DelegationBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="E1DelegationBrowse.aspx.vb">
+      <DependentUpon>E1DelegationBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="E1DelegationDetail.aspx.designer.vb">
+      <DependentUpon>E1DelegationDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="E1DelegationDetail.aspx.vb">
+      <DependentUpon>E1DelegationDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="E1OnBehalfBrowse.aspx.designer.vb">
+      <DependentUpon>E1OnBehalfBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="E1OnBehalfBrowse.aspx.vb">
+      <DependentUpon>E1OnBehalfBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="E1OnBehalfDetail.aspx.designer.vb">
+      <DependentUpon>E1OnBehalfDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="E1OnBehalfDetail.aspx.vb">
+      <DependentUpon>E1OnBehalfDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="eIRUserBrowse.aspx.designer.vb">
+      <DependentUpon>eIRUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="eIRUserBrowse.aspx.vb">
+      <DependentUpon>eIRUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="E1sysUserBrowse.aspx.designer.vb">
+      <DependentUpon>E1sysUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="E1sysUserBrowse.aspx.vb">
+      <DependentUpon>E1sysUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="E1sysUserEntry.aspx.designer.vb">
+      <DependentUpon>E1sysUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="E1sysUserEntry.aspx.vb">
+      <DependentUpon>E1sysUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="eIRUserEntry.aspx.designer.vb">
+      <DependentUpon>eIRUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="eIRUserEntry.aspx.vb">
+      <DependentUpon>eIRUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="EmployeeBankBrowse.aspx.designer.vb">
+      <DependentUpon>EmployeeBankBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeeBankBrowse.aspx.vb">
+      <DependentUpon>EmployeeBankBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Global.asax.vb">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="handler\DownloadHandler.ashx.vb">
+      <DependentUpon>DownloadHandler.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterEmailNotification.aspx.designer.vb">
+      <DependentUpon>MasterEmailNotification.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterEmailNotification.aspx.vb">
+      <DependentUpon>MasterEmailNotification.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterEmployeeBankEntry.aspx.designer.vb">
+      <DependentUpon>MasterEmployeeBankEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterEmployeeBankEntry.aspx.vb">
+      <DependentUpon>MasterEmployeeBankEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterEmployeeBankBrowse.aspx.designer.vb">
+      <DependentUpon>MasterEmployeeBankBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterEmployeeBankBrowse.aspx.vb">
+      <DependentUpon>MasterEmployeeBankBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\LocationList.aspx.designer.vb">
+      <DependentUpon>LocationList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\LocationList.aspx.vb">
+      <DependentUpon>LocationList.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="RptMobileItem.aspx.designer.vb">
+      <DependentUpon>RptMobileItem.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RptMobileItem.aspx.vb">
+      <DependentUpon>RptMobileItem.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="SharePointUserEntry.aspx.designer.vb">
+      <DependentUpon>SharePointUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SharePointUserEntry.aspx.vb">
+      <DependentUpon>SharePointUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SharePointUserBrowse.aspx.designer.vb">
+      <DependentUpon>SharePointUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SharePointUserBrowse.aspx.vb">
+      <DependentUpon>SharePointUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SharePointMasterAccessRightEntry.aspx.designer.vb">
+      <DependentUpon>SharePointMasterAccessRightEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SharePointMasterAccessRightEntry.aspx.vb">
+      <DependentUpon>SharePointMasterAccessRightEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SharePointMasterAccessRightBrowse.aspx.designer.vb">
+      <DependentUpon>SharePointMasterAccessRightBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SharePointMasterAccessRightBrowse.aspx.vb">
+      <DependentUpon>SharePointMasterAccessRightBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SharePointMasterGroupEntry.aspx.designer.vb">
+      <DependentUpon>SharePointMasterGroupEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SharePointMasterGroupEntry.aspx.vb">
+      <DependentUpon>SharePointMasterGroupEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SharePointMasterGroupBrowse.aspx.designer.vb">
+      <DependentUpon>SharePointMasterGroupBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SharePointMasterGroupBrowse.aspx.vb">
+      <DependentUpon>SharePointMasterGroupBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorpPassMasterAgencyBrowse.aspx.designer.vb">
+      <DependentUpon>CorpPassMasterAgencyBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorpPassMasterAgencyBrowse.aspx.vb">
+      <DependentUpon>CorpPassMasterAgencyBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorpPassMasterAgencyEntry.aspx.designer.vb">
+      <DependentUpon>CorpPassMasterAgencyEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorpPassMasterAgencyEntry.aspx.vb">
+      <DependentUpon>CorpPassMasterAgencyEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorpPassMasterAppBrowse.aspx.designer.vb">
+      <DependentUpon>CorpPassMasterAppBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorpPassMasterAppBrowse.aspx.vb">
+      <DependentUpon>CorpPassMasterAppBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorpPassMasterAppEntry.aspx.designer.vb">
+      <DependentUpon>CorpPassMasterAppEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorpPassMasterAppEntry.aspx.vb">
+      <DependentUpon>CorpPassMasterAppEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorpPassMasterRoleBrowse.aspx.designer.vb">
+      <DependentUpon>CorpPassMasterRoleBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorpPassMasterRoleBrowse.aspx.vb">
+      <DependentUpon>CorpPassMasterRoleBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorpPassMasterRoleEntry.aspx.designer.vb">
+      <DependentUpon>CorpPassMasterRoleEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorpPassMasterRoleEntry.aspx.vb">
+      <DependentUpon>CorpPassMasterRoleEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorpPassUserBrowse.aspx.designer.vb">
+      <DependentUpon>CorpPassUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorpPassUserBrowse.aspx.vb">
+      <DependentUpon>CorpPassUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CorpPassUserEntry.aspx.designer.vb">
+      <DependentUpon>CorpPassUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CorpPassUserEntry.aspx.vb">
+      <DependentUpon>CorpPassUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisposalItemReport.aspx.designer.vb">
+      <DependentUpon>DisposalItemReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisposalItemReport.aspx.vb">
+      <DependentUpon>DisposalItemReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LockerAssignmentEntry.aspx.designer.vb">
+      <DependentUpon>LockerAssignmentEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LockerAssignmentEntry.aspx.vb">
+      <DependentUpon>LockerAssignmentEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LockerMasterBrowse.aspx.designer.vb">
+      <DependentUpon>LockerMasterBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LockerMasterBrowse.aspx.vb">
+      <DependentUpon>LockerMasterBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LockerMasterEntry.aspx.designer.vb">
+      <DependentUpon>LockerMasterEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LockerMasterEntry.aspx.vb">
+      <DependentUpon>LockerMasterEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LostDamagedItemReport.aspx.designer.vb">
+      <DependentUpon>LostDamagedItemReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LostDamagedItemReport.aspx.vb">
+      <DependentUpon>LostDamagedItemReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterEmployeeLocationBrowse.aspx.designer.vb">
+      <DependentUpon>MasterEmployeeLocationBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterEmployeeLocationBrowse.aspx.vb">
+      <DependentUpon>MasterEmployeeLocationBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OutstandingRequestReport.aspx.designer.vb">
+      <DependentUpon>OutstandingRequestReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OutstandingRequestReport.aspx.vb">
+      <DependentUpon>OutstandingRequestReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PartialClasses.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BankTokenReport.aspx.designer.vb">
+      <DependentUpon>BankTokenReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BankTokenReport.aspx.vb">
+      <DependentUpon>BankTokenReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CFSUserBrowse.aspx.designer.vb">
+      <DependentUpon>CFSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CFSUserBrowse.aspx.vb">
+      <DependentUpon>CFSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CFSUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>CFSUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CFSUserCopyProfile.aspx.vb">
+      <DependentUpon>CFSUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CFSUserEntry.aspx.designer.vb">
+      <DependentUpon>CFSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CFSUserEntry.aspx.vb">
+      <DependentUpon>CFSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChangePassword.aspx.designer.vb">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChangePassword.aspx.vb">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CLSUserBrowse.aspx.designer.vb">
+      <DependentUpon>CLSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CLSUserBrowse.aspx.vb">
+      <DependentUpon>CLSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CLSUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>CLSUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CLSUserCopyProfile.aspx.vb">
+      <DependentUpon>CLSUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CLSUserEntry.aspx.designer.vb">
+      <DependentUpon>CLSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CLSUserEntry.aspx.vb">
+      <DependentUpon>CLSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CMSUserBrowse.aspx.designer.vb">
+      <DependentUpon>CMSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CMSUserBrowse.aspx.vb">
+      <DependentUpon>CMSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CMSUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>CMSUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CMSUserCopyProfile.aspx.vb">
+      <DependentUpon>CMSUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CMSUserEntry.aspx.designer.vb">
+      <DependentUpon>CMSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CMSUserEntry.aspx.vb">
+      <DependentUpon>CMSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CMSUserGroupBrowse.aspx.designer.vb">
+      <DependentUpon>CMSUserGroupBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CMSUserGroupBrowse.aspx.vb">
+      <DependentUpon>CMSUserGroupBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CMSUserGroupEntry.aspx.designer.vb">
+      <DependentUpon>CMSUserGroupEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CMSUserGroupEntry.aspx.vb">
+      <DependentUpon>CMSUserGroupEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CommonMasterPage.master.designer.vb">
+      <DependentUpon>CommonMasterPage.master</DependentUpon>
+    </Compile>
+    <Compile Include="CommonMasterPage.master.vb">
+      <DependentUpon>CommonMasterPage.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\CFSUserRoleBrowse.ascx.designer.vb">
+      <DependentUpon>CFSUserRoleBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\CFSUserRoleBrowse.ascx.vb">
+      <DependentUpon>CFSUserRoleBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\EmployeeEmailBrowse.ascx.designer.vb">
+      <DependentUpon>EmployeeEmailBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\EmployeeEmailBrowse.ascx.vb">
+      <DependentUpon>EmployeeEmailBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\ExternalUserDatabaseBrowse.ascx.designer.vb">
+      <DependentUpon>ExternalUserDatabaseBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\ExternalUserDatabaseBrowse.ascx.vb">
+      <DependentUpon>ExternalUserDatabaseBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\ExternalUserRoleBrowse.ascx.designer.vb">
+      <DependentUpon>ExternalUserRoleBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\ExternalUserRoleBrowse.ascx.vb">
+      <DependentUpon>ExternalUserRoleBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\HandoverList.ascx.designer.vb">
+      <DependentUpon>HandoverList.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\HandoverList.ascx.vb">
+      <DependentUpon>HandoverList.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\HDPTechnicianGroupBrowse.ascx.designer.vb">
+      <DependentUpon>HDPTechnicianGroupBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\HDPTechnicianGroupBrowse.ascx.vb">
+      <DependentUpon>HDPTechnicianGroupBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\IfundCompanyBrowse.ascx.designer.vb">
+      <DependentUpon>IfundCompanyBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\IfundCompanyBrowse.ascx.vb">
+      <DependentUpon>IfundCompanyBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\ItemRequestBankToken.ascx.designer.vb">
+      <DependentUpon>ItemRequestBankToken.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\ItemRequestBankToken.ascx.vb">
+      <DependentUpon>ItemRequestBankToken.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\MasterMenuTop.ascx.designer.vb">
+      <DependentUpon>MasterMenuTop.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\MasterMenuTop.ascx.vb">
+      <DependentUpon>MasterMenuTop.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\OrgStructDefaultSysBrowse.ascx.designer.vb">
+      <DependentUpon>OrgStructDefaultSysBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\OrgStructDefaultSysBrowse.ascx.vb">
+      <DependentUpon>OrgStructDefaultSysBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\OrgStructDeptBrowse.ascx.designer.vb">
+      <DependentUpon>OrgStructDeptBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\OrgStructDeptBrowse.ascx.vb">
+      <DependentUpon>OrgStructDeptBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\RequestLostList.ascx.designer.vb">
+      <DependentUpon>RequestLostList.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\RequestLostList.ascx.vb">
+      <DependentUpon>RequestLostList.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\RequestStatus.ascx.designer.vb">
+      <DependentUpon>RequestStatus.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\RequestStatus.ascx.vb">
+      <DependentUpon>RequestStatus.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\ShowPopup.ascx.designer.vb">
+      <DependentUpon>ShowPopup.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\ShowPopup.ascx.vb">
+      <DependentUpon>ShowPopup.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\StandardUserGroupBrowse.ascx.designer.vb">
+      <DependentUpon>StandardUserGroupBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\StandardUserGroupBrowse.ascx.vb">
+      <DependentUpon>StandardUserGroupBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\StandardUserListBrowse.ascx.designer.vb">
+      <DependentUpon>StandardUserListBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\StandardUserListBrowse.ascx.vb">
+      <DependentUpon>StandardUserListBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\StandardUserSectionOwnerBrowse.ascx.designer.vb">
+      <DependentUpon>StandardUserSectionOwnerBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\StandardUserSectionOwnerBrowse.ascx.vb">
+      <DependentUpon>StandardUserSectionOwnerBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\SystemDeptBrowse.ascx.designer.vb">
+      <DependentUpon>SystemDeptBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\SystemDeptBrowse.ascx.vb">
+      <DependentUpon>SystemDeptBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\TextBoxPopup.ascx.designer.vb">
+      <DependentUpon>TextBoxPopup.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\TextBoxPopup.ascx.vb">
+      <DependentUpon>TextBoxPopup.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\UserGroupBrowse.ascx.designer.vb">
+      <DependentUpon>UserGroupBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\UserGroupBrowse.ascx.vb">
+      <DependentUpon>UserGroupBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\UserItemProvider.ascx.designer.vb">
+      <DependentUpon>UserItemProvider.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\UserItemProvider.ascx.vb">
+      <DependentUpon>UserItemProvider.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\UserListBrowse.ascx.designer.vb">
+      <DependentUpon>UserListBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\UserListBrowse.ascx.vb">
+      <DependentUpon>UserListBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="controls\UserSectionOwnerBrowse.ascx.designer.vb">
+      <DependentUpon>UserSectionOwnerBrowse.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="controls\UserSectionOwnerBrowse.ascx.vb">
+      <DependentUpon>UserSectionOwnerBrowse.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CrystalReportView.aspx.designer.vb">
+      <DependentUpon>CrystalReportView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CrystalReportView.aspx.vb">
+      <DependentUpon>CrystalReportView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.vb">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.vb">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DelegationRequesterAudit.aspx.designer.vb">
+      <DependentUpon>DelegationRequesterAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DelegationRequesterAudit.aspx.vb">
+      <DependentUpon>DelegationRequesterAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DelegationRequesterSetup.aspx.designer.vb">
+      <DependentUpon>DelegationRequesterSetup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DelegationRequesterSetup.aspx.vb">
+      <DependentUpon>DelegationRequesterSetup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DelegationSetup.aspx.designer.vb">
+      <DependentUpon>DelegationSetup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DelegationSetup.aspx.vb">
+      <DependentUpon>DelegationSetup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisableUserAccess.aspx.designer.vb">
+      <DependentUpon>DisableUserAccess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisableUserAccess.aspx.vb">
+      <DependentUpon>DisableUserAccess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DownloadExcel.aspx.designer.vb">
+      <DependentUpon>DownloadExcel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DownloadExcel.aspx.vb">
+      <DependentUpon>DownloadExcel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EmailHistoryBrowse.aspx.designer.vb">
+      <DependentUpon>EmailHistoryBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EmailHistoryBrowse.aspx.vb">
+      <DependentUpon>EmailHistoryBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EmployeeAudit.aspx.designer.vb">
+      <DependentUpon>EmployeeAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeeAudit.aspx.vb">
+      <DependentUpon>EmployeeAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EmployeeBrowse.aspx.designer.vb">
+      <DependentUpon>EmployeeBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeeBrowse.aspx.vb">
+      <DependentUpon>EmployeeBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EmployeeEntry.aspx.designer.vb">
+      <DependentUpon>EmployeeEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeeEntry.aspx.vb">
+      <DependentUpon>EmployeeEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EmployeeImport.aspx.designer.vb">
+      <DependentUpon>EmployeeImport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeeImport.aspx.vb">
+      <DependentUpon>EmployeeImport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EPSAccessControlEntry.aspx.designer.vb">
+      <DependentUpon>EPSAccessControlEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EPSAccessControlEntry.aspx.vb">
+      <DependentUpon>EPSAccessControlEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EPSUserBrowse.aspx.designer.vb">
+      <DependentUpon>EPSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EPSUserBrowse.aspx.vb">
+      <DependentUpon>EPSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EPSUserEntry.aspx.designer.vb">
+      <DependentUpon>EPSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EPSUserEntry.aspx.vb">
+      <DependentUpon>EPSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EPSUserGroupBrowse.aspx.designer.vb">
+      <DependentUpon>EPSUserGroupBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EPSUserGroupBrowse.aspx.vb">
+      <DependentUpon>EPSUserGroupBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EPSUserGroupEntry.aspx.designer.vb">
+      <DependentUpon>EPSUserGroupEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EPSUserGroupEntry.aspx.vb">
+      <DependentUpon>EPSUserGroupEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExitClearanceBrowse.aspx.designer.vb">
+      <DependentUpon>ExitClearanceBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExitClearanceBrowse.aspx.vb">
+      <DependentUpon>ExitClearanceBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExitClearanceEntry.aspx.designer.vb">
+      <DependentUpon>ExitClearanceEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExitClearanceEntry.aspx.vb">
+      <DependentUpon>ExitClearanceEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExternalMasterUserDatabaseBrowse.aspx.designer.vb">
+      <DependentUpon>ExternalMasterUserDatabaseBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExternalMasterUserDatabaseBrowse.aspx.vb">
+      <DependentUpon>ExternalMasterUserDatabaseBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExternalMasterUserDatabaseEntry.aspx.designer.vb">
+      <DependentUpon>ExternalMasterUserDatabaseEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExternalMasterUserDatabaseEntry.aspx.vb">
+      <DependentUpon>ExternalMasterUserDatabaseEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExternalMasterUserRoleBrowse.aspx.designer.vb">
+      <DependentUpon>ExternalMasterUserRoleBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExternalMasterUserRoleBrowse.aspx.vb">
+      <DependentUpon>ExternalMasterUserRoleBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExternalMasterUserRoleEntry.aspx.designer.vb">
+      <DependentUpon>ExternalMasterUserRoleEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExternalMasterUserRoleEntry.aspx.vb">
+      <DependentUpon>ExternalMasterUserRoleEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExternalUserBrowse.aspx.designer.vb">
+      <DependentUpon>ExternalUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExternalUserBrowse.aspx.vb">
+      <DependentUpon>ExternalUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExternalUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>ExternalUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExternalUserCopyProfile.aspx.vb">
+      <DependentUpon>ExternalUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExternalUserEntry.aspx.designer.vb">
+      <DependentUpon>ExternalUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExternalUserEntry.aspx.vb">
+      <DependentUpon>ExternalUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FPSUserBrowse.aspx.designer.vb">
+      <DependentUpon>FPSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FPSUserBrowse.aspx.vb">
+      <DependentUpon>FPSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FPSUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>FPSUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FPSUserCopyProfile.aspx.vb">
+      <DependentUpon>FPSUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FPSUserEntry.aspx.designer.vb">
+      <DependentUpon>FPSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FPSUserEntry.aspx.vb">
+      <DependentUpon>FPSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GeneratePDF.aspx.designer.vb">
+      <DependentUpon>GeneratePDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GeneratePDF.aspx.vb">
+      <DependentUpon>GeneratePDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HandoverItemAudit.aspx.designer.vb">
+      <DependentUpon>HandoverItemAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HandoverItemAudit.aspx.vb">
+      <DependentUpon>HandoverItemAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HandoverItemBrowse.aspx.designer.vb">
+      <DependentUpon>HandoverItemBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HandoverItemBrowse.aspx.vb">
+      <DependentUpon>HandoverItemBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HandoverItemEntry.aspx.designer.vb">
+      <DependentUpon>HandoverItemEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HandoverItemEntry.aspx.vb">
+      <DependentUpon>HandoverItemEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPRoleBrowse.aspx.designer.vb">
+      <DependentUpon>HDPRoleBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPRoleBrowse.aspx.vb">
+      <DependentUpon>HDPRoleBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPRoleEntry.aspx.designer.vb">
+      <DependentUpon>HDPRoleEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPRoleEntry.aspx.vb">
+      <DependentUpon>HDPRoleEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPTechnicianBrowse.aspx.designer.vb">
+      <DependentUpon>HDPTechnicianBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPTechnicianBrowse.aspx.vb">
+      <DependentUpon>HDPTechnicianBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPTechnicianCopyProfile.aspx.designer.vb">
+      <DependentUpon>HDPTechnicianCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPTechnicianCopyProfile.aspx.vb">
+      <DependentUpon>HDPTechnicianCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPTechnicianEntry.aspx.designer.vb">
+      <DependentUpon>HDPTechnicianEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPTechnicianEntry.aspx.vb">
+      <DependentUpon>HDPTechnicianEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPTechnicianGroupEntry.aspx.designer.vb">
+      <DependentUpon>HDPTechnicianGroupEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPTechnicianGroupEntry.aspx.vb">
+      <DependentUpon>HDPTechnicianGroupEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPTechnicianRoleEntry.aspx.designer.vb">
+      <DependentUpon>HDPTechnicianRoleEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPTechnicianRoleEntry.aspx.vb">
+      <DependentUpon>HDPTechnicianRoleEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPUserBrowse.aspx.designer.vb">
+      <DependentUpon>HDPUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPUserBrowse.aspx.vb">
+      <DependentUpon>HDPUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>HDPUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPUserCopyProfile.aspx.vb">
+      <DependentUpon>HDPUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HDPUserEntry.aspx.designer.vb">
+      <DependentUpon>HDPUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HDPUserEntry.aspx.vb">
+      <DependentUpon>HDPUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HelpBrowse.aspx.designer.vb">
+      <DependentUpon>HelpBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HelpBrowse.aspx.vb">
+      <DependentUpon>HelpBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HistoryBrowse.aspx.designer.vb">
+      <DependentUpon>HistoryBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HistoryBrowse.aspx.vb">
+      <DependentUpon>HistoryBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ICPUserBrowse.aspx.designer.vb">
+      <DependentUpon>ICPUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ICPUserBrowse.aspx.vb">
+      <DependentUpon>ICPUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ICPUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>ICPUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ICPUserCopyProfile.aspx.vb">
+      <DependentUpon>ICPUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ICPUserEntry.aspx.designer.vb">
+      <DependentUpon>ICPUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ICPUserEntry.aspx.vb">
+      <DependentUpon>ICPUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ICTSUserBrowse.aspx.designer.vb">
+      <DependentUpon>ICTSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ICTSUserBrowse.aspx.vb">
+      <DependentUpon>ICTSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ICTSUserEntry.aspx.designer.vb">
+      <DependentUpon>ICTSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ICTSUserEntry.aspx.vb">
+      <DependentUpon>ICTSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IFUNDUserBrowse.aspx.designer.vb">
+      <DependentUpon>IFUNDUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IFUNDUserBrowse.aspx.vb">
+      <DependentUpon>IFUNDUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IFUNDUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>IFUNDUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IFUNDUserCopyProfile.aspx.vb">
+      <DependentUpon>IFUNDUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IFUNDUserEntry.aspx.designer.vb">
+      <DependentUpon>IFUNDUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IFUNDUserEntry.aspx.vb">
+      <DependentUpon>IFUNDUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="InformationErrorPage.aspx.designer.vb">
+      <DependentUpon>InformationErrorPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="InformationErrorPage.aspx.vb">
+      <DependentUpon>InformationErrorPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IssuedItemReport.aspx.designer.vb">
+      <DependentUpon>IssuedItemReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IssuedItemReport.aspx.vb">
+      <DependentUpon>IssuedItemReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemBankTokenAudit.aspx.designer.vb">
+      <DependentUpon>ItemBankTokenAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemBankTokenAudit.aspx.vb">
+      <DependentUpon>ItemBankTokenAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemBankTokenBrowse.aspx.designer.vb">
+      <DependentUpon>ItemBankTokenBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemBankTokenBrowse.aspx.vb">
+      <DependentUpon>ItemBankTokenBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemBankTokenEntry.aspx.designer.vb">
+      <DependentUpon>ItemBankTokenEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemBankTokenEntry.aspx.vb">
+      <DependentUpon>ItemBankTokenEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemCarParkAudit.aspx.designer.vb">
+      <DependentUpon>ItemCarParkAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemCarParkAudit.aspx.vb">
+      <DependentUpon>ItemCarParkAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemCarParkBrowse.aspx.designer.vb">
+      <DependentUpon>ItemCarParkBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemCarParkBrowse.aspx.vb">
+      <DependentUpon>ItemCarParkBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemCarParkEntry.aspx.designer.vb">
+      <DependentUpon>ItemCarParkEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemCarParkEntry.aspx.vb">
+      <DependentUpon>ItemCarParkEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemCorporateCardAudit.aspx.designer.vb">
+      <DependentUpon>ItemCorporateCardAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemCorporateCardAudit.aspx.vb">
+      <DependentUpon>ItemCorporateCardAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemCorporateCardBrowse.aspx.designer.vb">
+      <DependentUpon>ItemCorporateCardBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemCorporateCardBrowse.aspx.vb">
+      <DependentUpon>ItemCorporateCardBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemCorporateCardEntry.aspx.designer.vb">
+      <DependentUpon>ItemCorporateCardEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemCorporateCardEntry.aspx.vb">
+      <DependentUpon>ItemCorporateCardEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemMobilePhoneAudit.aspx.designer.vb">
+      <DependentUpon>ItemMobilePhoneAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemMobilePhoneAudit.aspx.vb">
+      <DependentUpon>ItemMobilePhoneAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemMobilePhoneBrowse.aspx.designer.vb">
+      <DependentUpon>ItemMobilePhoneBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemMobilePhoneBrowse.aspx.vb">
+      <DependentUpon>ItemMobilePhoneBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemMobilePhoneEntry.aspx.designer.vb">
+      <DependentUpon>ItemMobilePhoneEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemMobilePhoneEntry.aspx.vb">
+      <DependentUpon>ItemMobilePhoneEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemMobilePlanAudit.aspx.designer.vb">
+      <DependentUpon>ItemMobilePlanAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemMobilePlanAudit.aspx.vb">
+      <DependentUpon>ItemMobilePlanAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemMobilePlanBrowse.aspx.designer.vb">
+      <DependentUpon>ItemMobilePlanBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemMobilePlanBrowse.aspx.vb">
+      <DependentUpon>ItemMobilePlanBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ItemMobilePlanEntry.aspx.designer.vb">
+      <DependentUpon>ItemMobilePlanEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ItemMobilePlanEntry.aspx.vb">
+      <DependentUpon>ItemMobilePlanEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LockingBrowse.aspx.designer.vb">
+      <DependentUpon>LockingBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LockingBrowse.aspx.vb">
+      <DependentUpon>LockingBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.vb">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.vb">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterAudit.aspx.designer.vb">
+      <DependentUpon>MasterAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterAudit.aspx.vb">
+      <DependentUpon>MasterAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterBankTokenDeptBrowse.aspx.designer.vb">
+      <DependentUpon>MasterBankTokenDeptBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterBankTokenDeptBrowse.aspx.vb">
+      <DependentUpon>MasterBankTokenDeptBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterBankTokenEntityGroupAudit.aspx.designer.vb">
+      <DependentUpon>MasterBankTokenEntityGroupAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterBankTokenEntityGroupAudit.aspx.vb">
+      <DependentUpon>MasterBankTokenEntityGroupAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterBankTokenEntityGroupBrowse.aspx.designer.vb">
+      <DependentUpon>MasterBankTokenEntityGroupBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterBankTokenEntityGroupBrowse.aspx.vb">
+      <DependentUpon>MasterBankTokenEntityGroupBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterBankTokenEntityGroupEntry.aspx.designer.vb">
+      <DependentUpon>MasterBankTokenEntityGroupEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterBankTokenEntityGroupEntry.aspx.vb">
+      <DependentUpon>MasterBankTokenEntityGroupEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterBrowse.aspx.designer.vb">
+      <DependentUpon>MasterBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterBrowse.aspx.vb">
+      <DependentUpon>MasterBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterEntry.aspx.designer.vb">
+      <DependentUpon>MasterEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterEntry.aspx.vb">
+      <DependentUpon>MasterEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterExitClearanceAudit.aspx.designer.vb">
+      <DependentUpon>MasterExitClearanceAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterExitClearanceAudit.aspx.vb">
+      <DependentUpon>MasterExitClearanceAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterExitClearanceBrowse.aspx.designer.vb">
+      <DependentUpon>MasterExitClearanceBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterExitClearanceBrowse.aspx.vb">
+      <DependentUpon>MasterExitClearanceBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterExitClearanceEntry.aspx.designer.vb">
+      <DependentUpon>MasterExitClearanceEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterExitClearanceEntry.aspx.vb">
+      <DependentUpon>MasterExitClearanceEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterItemAudit.aspx.designer.vb">
+      <DependentUpon>MasterItemAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterItemAudit.aspx.vb">
+      <DependentUpon>MasterItemAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterItemBrowse.aspx.designer.vb">
+      <DependentUpon>MasterItemBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterItemBrowse.aspx.vb">
+      <DependentUpon>MasterItemBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterItemCategoryAudit.aspx.designer.vb">
+      <DependentUpon>MasterItemCategoryAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterItemCategoryAudit.aspx.vb">
+      <DependentUpon>MasterItemCategoryAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterItemCategoryBrowse.aspx.designer.vb">
+      <DependentUpon>MasterItemCategoryBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterItemCategoryBrowse.aspx.vb">
+      <DependentUpon>MasterItemCategoryBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterItemCategoryEntry.aspx.designer.vb">
+      <DependentUpon>MasterItemCategoryEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterItemCategoryEntry.aspx.vb">
+      <DependentUpon>MasterItemCategoryEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterItemEntry.aspx.designer.vb">
+      <DependentUpon>MasterItemEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterItemEntry.aspx.vb">
+      <DependentUpon>MasterItemEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterUserItemProviderBrowse.aspx.designer.vb">
+      <DependentUpon>MasterUserItemProviderBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterUserItemProviderBrowse.aspx.vb">
+      <DependentUpon>MasterUserItemProviderBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterUserItemProviderEntry.aspx.designer.vb">
+      <DependentUpon>MasterUserItemProviderEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterUserItemProviderEntry.aspx.vb">
+      <DependentUpon>MasterUserItemProviderEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MessagePage.aspx.designer.vb">
+      <DependentUpon>MessagePage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MessagePage.aspx.vb">
+      <DependentUpon>MessagePage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="OrgStructAudit.aspx.designer.vb">
+      <DependentUpon>OrgStructAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OrgStructAudit.aspx.vb">
+      <DependentUpon>OrgStructAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OrgStructBrowse.aspx.designer.vb">
+      <DependentUpon>OrgStructBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OrgStructBrowse.aspx.vb">
+      <DependentUpon>OrgStructBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OrgStructEntry.aspx.designer.vb">
+      <DependentUpon>OrgStructEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OrgStructEntry.aspx.vb">
+      <DependentUpon>OrgStructEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PopupMasterPage.master.designer.vb">
+      <DependentUpon>PopupMasterPage.master</DependentUpon>
+    </Compile>
+    <Compile Include="PopupMasterPage.master.vb">
+      <DependentUpon>PopupMasterPage.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\ADUserList.aspx.designer.vb">
+      <DependentUpon>ADUserList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\ADUserList.aspx.vb">
+      <DependentUpon>ADUserList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\ApprovalForm.aspx.designer.vb">
+      <DependentUpon>ApprovalForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\ApprovalForm.aspx.vb">
+      <DependentUpon>ApprovalForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\ApprovalHistoryList.aspx.designer.vb">
+      <DependentUpon>ApprovalHistoryList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\ApprovalHistoryList.aspx.vb">
+      <DependentUpon>ApprovalHistoryList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\BankTokenDetailPopup.aspx.designer.vb">
+      <DependentUpon>BankTokenDetailPopup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\BankTokenDetailPopup.aspx.vb">
+      <DependentUpon>BankTokenDetailPopup.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\BankTokenGroupList.aspx.designer.vb">
+      <DependentUpon>BankTokenGroupList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\BankTokenGroupList.aspx.vb">
+      <DependentUpon>BankTokenGroupList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\BankTokenList.aspx.designer.vb">
+      <DependentUpon>BankTokenList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\BankTokenList.aspx.vb">
+      <DependentUpon>BankTokenList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\CarParkList.aspx.designer.vb">
+      <DependentUpon>CarParkList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\CarParkList.aspx.vb">
+      <DependentUpon>CarParkList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\CorporateCardList.aspx.designer.vb">
+      <DependentUpon>CorporateCardList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\CorporateCardList.aspx.vb">
+      <DependentUpon>CorporateCardList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\EmployeeList.aspx.designer.vb">
+      <DependentUpon>EmployeeList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\EmployeeList.aspx.vb">
+      <DependentUpon>EmployeeList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\HandoverItemList.aspx.designer.vb">
+      <DependentUpon>HandoverItemList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\HandoverItemList.aspx.vb">
+      <DependentUpon>HandoverItemList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\ItemAttachmentPopup.aspx.designer.vb">
+      <DependentUpon>ItemAttachmentPopup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\ItemAttachmentPopup.aspx.vb">
+      <DependentUpon>ItemAttachmentPopup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\LockerList.aspx.designer.vb">
+      <DependentUpon>LockerList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\LockerList.aspx.vb">
+      <DependentUpon>LockerList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\MobilePhoneList.aspx.designer.vb">
+      <DependentUpon>MobilePhoneList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\MobilePhoneList.aspx.vb">
+      <DependentUpon>MobilePhoneList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\MobilePlanList.aspx.designer.vb">
+      <DependentUpon>MobilePlanList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\MobilePlanList.aspx.vb">
+      <DependentUpon>MobilePlanList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\OrgStructDeptMultipleEntry.aspx.designer.vb">
+      <DependentUpon>OrgStructDeptMultipleEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\OrgStructDeptMultipleEntry.aspx.vb">
+      <DependentUpon>OrgStructDeptMultipleEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\PRApprovalForm.aspx.designer.vb">
+      <DependentUpon>PRApprovalForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\PRApprovalForm.aspx.vb">
+      <DependentUpon>PRApprovalForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\ProcItemList.aspx.designer.vb">
+      <DependentUpon>ProcItemList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\ProcItemList.aspx.vb">
+      <DependentUpon>ProcItemList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\ProcStatusTrackList.aspx.designer.vb">
+      <DependentUpon>ProcStatusTrackList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\ProcStatusTrackList.aspx.vb">
+      <DependentUpon>ProcStatusTrackList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\RequestItemList.aspx.designer.vb">
+      <DependentUpon>RequestItemList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\RequestItemList.aspx.vb">
+      <DependentUpon>RequestItemList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="popup_pages\ViewRequestForm.aspx.designer.vb">
+      <DependentUpon>ViewRequestForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="popup_pages\ViewRequestForm.aspx.vb">
+      <DependentUpon>ViewRequestForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PRApprovalBrowse.aspx.designer.vb">
+      <DependentUpon>PRApprovalBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PRApprovalBrowse.aspx.vb">
+      <DependentUpon>PRApprovalBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProcessRequestBrowse.aspx.designer.vb">
+      <DependentUpon>ProcessRequestBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProcessRequestBrowse.aspx.vb">
+      <DependentUpon>ProcessRequestBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RCSUserBrowse.aspx.designer.vb">
+      <DependentUpon>RCSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RCSUserBrowse.aspx.vb">
+      <DependentUpon>RCSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RCSUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>RCSUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RCSUserCopyProfile.aspx.vb">
+      <DependentUpon>RCSUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RCSUserEntry.aspx.designer.vb">
+      <DependentUpon>RCSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RCSUserEntry.aspx.vb">
+      <DependentUpon>RCSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RCSUserRoleBrowse.aspx.designer.vb">
+      <DependentUpon>RCSUserRoleBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RCSUserRoleBrowse.aspx.vb">
+      <DependentUpon>RCSUserRoleBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RCSUserRoleEntry.aspx.designer.vb">
+      <DependentUpon>RCSUserRoleEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RCSUserRoleEntry.aspx.vb">
+      <DependentUpon>RCSUserRoleEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Redirect.aspx.designer.vb">
+      <DependentUpon>Redirect.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Redirect.aspx.vb">
+      <DependentUpon>Redirect.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReportMasterPage.master.designer.vb">
+      <DependentUpon>ReportMasterPage.master</DependentUpon>
+    </Compile>
+    <Compile Include="ReportMasterPage.master.vb">
+      <DependentUpon>ReportMasterPage.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RequestItemAppsBrowse.aspx.designer.vb">
+      <DependentUpon>RequestItemAppsBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RequestItemAppsBrowse.aspx.vb">
+      <DependentUpon>RequestItemAppsBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RequestItemAudit.aspx.designer.vb">
+      <DependentUpon>RequestItemAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RequestItemAudit.aspx.vb">
+      <DependentUpon>RequestItemAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RequestItemBrowse.aspx.designer.vb">
+      <DependentUpon>RequestItemBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RequestItemBrowse.aspx.vb">
+      <DependentUpon>RequestItemBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RequestItemEntry.aspx.designer.vb">
+      <DependentUpon>RequestItemEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RequestItemEntry.aspx.vb">
+      <DependentUpon>RequestItemEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RequestItemFulfillment.aspx.designer.vb">
+      <DependentUpon>RequestItemFulFillment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RequestItemFulfillment.aspx.vb">
+      <DependentUpon>RequestItemFulFillment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RequestLostEntry.aspx.designer.vb">
+      <DependentUpon>RequestLostEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RequestLostEntry.aspx.vb">
+      <DependentUpon>RequestLostEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RequestSystemEntry.aspx.designer.vb">
+      <DependentUpon>RequestSystemEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RequestSystemEntry.aspx.vb">
+      <DependentUpon>RequestSystemEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReviewList.aspx.designer.vb">
+      <DependentUpon>ReviewList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ReviewList.aspx.vb">
+      <DependentUpon>ReviewList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RMIUserBrowse.aspx.designer.vb">
+      <DependentUpon>RMIUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RMIUserBrowse.aspx.vb">
+      <DependentUpon>RMIUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RMIUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>RMIUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RMIUserCopyProfile.aspx.vb">
+      <DependentUpon>RMIUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RMIUserEntry.aspx.designer.vb">
+      <DependentUpon>RMIUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RMIUserEntry.aspx.vb">
+      <DependentUpon>RMIUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RptEmployeeBankToken.aspx.designer.vb">
+      <DependentUpon>RptEmployeeBankToken.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RptEmployeeBankToken.aspx.vb">
+      <DependentUpon>RptEmployeeBankToken.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RptEmployeeInfo.aspx.designer.vb">
+      <DependentUpon>RptEmployeeInfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RptEmployeeInfo.aspx.vb">
+      <DependentUpon>RptEmployeeInfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RptEmployeeItem.aspx.designer.vb">
+      <DependentUpon>RptEmployeeItem.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RptEmployeeItem.aspx.vb">
+      <DependentUpon>RptEmployeeItem.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Scheduler.aspx.designer.vb">
+      <DependentUpon>Scheduler.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Scheduler.aspx.vb">
+      <DependentUpon>Scheduler.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ServerBrowse.aspx.designer.vb">
+      <DependentUpon>ServerBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ServerBrowse.aspx.vb">
+      <DependentUpon>ServerBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ServerEntry.aspx.designer.vb">
+      <DependentUpon>ServerEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ServerEntry.aspx.vb">
+      <DependentUpon>ServerEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NCTSUserBrowse.aspx.designer.vb">
+      <DependentUpon>NCTSUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NCTSUserBrowse.aspx.vb">
+      <DependentUpon>NCTSUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NCTSUserEntry.aspx.designer.vb">
+      <DependentUpon>NCTSUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NCTSUserEntry.aspx.vb">
+      <DependentUpon>NCTSUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Standard3UserBrowse.aspx.designer.vb">
+      <DependentUpon>Standard3UserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Standard3UserBrowse.aspx.vb">
+      <DependentUpon>Standard3UserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Standard3UserEntry.aspx.designer.vb">
+      <DependentUpon>Standard3UserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Standard3UserEntry.aspx.vb">
+      <DependentUpon>Standard3UserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SystemRequestEntry_NCTS.aspx.designer.vb">
+      <DependentUpon>SystemRequestEntry_NCTS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SystemRequestEntry_NCTS.aspx.vb">
+      <DependentUpon>SystemRequestEntry_NCTS.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="TopManagementApprovalEntry.aspx.designer.vb">
+      <DependentUpon>TopManagementApprovalEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TopManagementApprovalEntry.aspx.vb">
+      <DependentUpon>TopManagementApprovalEntry.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="UMUserBrowse.aspx.designer.vb">
+      <DependentUpon>UMUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UMUserBrowse.aspx.vb">
+      <DependentUpon>UMUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Standard2UserBrowse.aspx.designer.vb">
+      <DependentUpon>Standard2UserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Standard2UserBrowse.aspx.vb">
+      <DependentUpon>Standard2UserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UMUserEntry.aspx.designer.vb">
+      <DependentUpon>UMUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UMUserEntry.aspx.vb">
+      <DependentUpon>UMUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Standard2UserEntry.aspx.designer.vb">
+      <DependentUpon>Standard2UserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Standard2UserEntry.aspx.vb">
+      <DependentUpon>Standard2UserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardAccessControlEntry.aspx.designer.vb">
+      <DependentUpon>StandardAccessControlEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardAccessControlEntry.aspx.vb">
+      <DependentUpon>StandardAccessControlEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserAccessControlBrowse.aspx.designer.vb">
+      <DependentUpon>StandardUserAccessControlBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserAccessControlBrowse.aspx.vb">
+      <DependentUpon>StandardUserAccessControlBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserAccessControlEntry.aspx.designer.vb">
+      <DependentUpon>StandardUserAccessControlEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserAccessControlEntry.aspx.vb">
+      <DependentUpon>StandardUserAccessControlEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserBrowse.aspx.designer.vb">
+      <DependentUpon>StandardUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserBrowse.aspx.vb">
+      <DependentUpon>StandardUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserCopyProfile.aspx.designer.vb">
+      <DependentUpon>StandardUserCopyProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserCopyProfile.aspx.vb">
+      <DependentUpon>StandardUserCopyProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserEntry.aspx.designer.vb">
+      <DependentUpon>StandardUserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserEntry.aspx.vb">
+      <DependentUpon>StandardUserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserGroup.aspx.designer.vb">
+      <DependentUpon>StandardUserGroup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserGroup.aspx.vb">
+      <DependentUpon>StandardUserGroup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserGroupAccessControlBrowse.aspx.designer.vb">
+      <DependentUpon>StandardUserGroupAccessControlBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserGroupAccessControlBrowse.aspx.vb">
+      <DependentUpon>StandardUserGroupAccessControlBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserGroupAccessControlEntry.aspx.designer.vb">
+      <DependentUpon>StandardUserGroupAccessControlEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserGroupAccessControlEntry.aspx.vb">
+      <DependentUpon>StandardUserGroupAccessControlEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserGroupEntry.aspx.designer.vb">
+      <DependentUpon>StandardUserGroupEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserGroupEntry.aspx.vb">
+      <DependentUpon>StandardUserGroupEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StandardUserSectionOwnerEntry.aspx.designer.vb">
+      <DependentUpon>StandardUserSectionOwnerEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StandardUserSectionOwnerEntry.aspx.vb">
+      <DependentUpon>StandardUserSectionOwnerEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SystemUserBrowse.aspx.designer.vb">
+      <DependentUpon>SystemUserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SystemUserBrowse.aspx.vb">
+      <DependentUpon>SystemUserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TelephoneNumberAudit.aspx.designer.vb">
+      <DependentUpon>TelephoneNumberAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TelephoneNumberAudit.aspx.vb">
+      <DependentUpon>TelephoneNumberAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TelephoneNumberBrowse.aspx.designer.vb">
+      <DependentUpon>TelephoneNumberBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TelephoneNumberBrowse.aspx.vb">
+      <DependentUpon>TelephoneNumberBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TelephoneNumberEntry.aspx.designer.vb">
+      <DependentUpon>TelephoneNumberEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TelephoneNumberEntry.aspx.vb">
+      <DependentUpon>TelephoneNumberEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UAMData.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UserAccessControlBrowse.aspx.designer.vb">
+      <DependentUpon>UserAccessControlBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserAccessControlBrowse.aspx.vb">
+      <DependentUpon>UserAccessControlBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserAccessControlEntry.aspx.designer.vb">
+      <DependentUpon>UserAccessControlEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserAccessControlEntry.aspx.vb">
+      <DependentUpon>UserAccessControlEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SystemDeactivateAudit.aspx.designer.vb">
+      <DependentUpon>SystemDeactivateAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SystemDeactivateAudit.aspx.vb">
+      <DependentUpon>SystemDeactivateAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserAudit.aspx.designer.vb">
+      <DependentUpon>UserAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserAudit.aspx.vb">
+      <DependentUpon>UserAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SystemDeactivateBrowse.aspx.designer.vb">
+      <DependentUpon>SystemDeactivateBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SystemDeactivateBrowse.aspx.vb">
+      <DependentUpon>SystemDeactivateBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserBrowse.aspx.designer.vb">
+      <DependentUpon>UserBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserBrowse.aspx.vb">
+      <DependentUpon>UserBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SystemDeactivateEntry.aspx.designer.vb">
+      <DependentUpon>SystemDeactivateEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SystemDeactivateEntry.aspx.vb">
+      <DependentUpon>SystemDeactivateEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserEntry.aspx.designer.vb">
+      <DependentUpon>UserEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserEntry.aspx.vb">
+      <DependentUpon>UserEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserGroupAccessControlAudit.aspx.designer.vb">
+      <DependentUpon>UserGroupAccessControlAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserGroupAccessControlAudit.aspx.vb">
+      <DependentUpon>UserGroupAccessControlAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserGroupAccessControlBrowse.aspx.designer.vb">
+      <DependentUpon>UserGroupAccessControlBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserGroupAccessControlBrowse.aspx.vb">
+      <DependentUpon>UserGroupAccessControlBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserGroupAccessControlEntry.aspx.designer.vb">
+      <DependentUpon>UserGroupAccessControlEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserGroupAccessControlEntry.aspx.vb">
+      <DependentUpon>UserGroupAccessControlEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserGroupAudit.aspx.designer.vb">
+      <DependentUpon>UserGroupAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserGroupAudit.aspx.vb">
+      <DependentUpon>UserGroupAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserGroupEntry.aspx.designer.vb">
+      <DependentUpon>UserGroupEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserGroupEntry.aspx.vb">
+      <DependentUpon>UserGroupEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserSectionOwnerAudit.aspx.designer.vb">
+      <DependentUpon>UserSectionOwnerAudit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserSectionOwnerAudit.aspx.vb">
+      <DependentUpon>UserSectionOwnerAudit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserSectionOwnerEntry.aspx.designer.vb">
+      <DependentUpon>UserSectionOwnerEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserSectionOwnerEntry.aspx.vb">
+      <DependentUpon>UserSectionOwnerEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserSystemAccessReport.aspx.designer.vb">
+      <DependentUpon>UserSystemAccessReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserSystemAccessReport.aspx.vb">
+      <DependentUpon>UserSystemAccessReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EmployeeController.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="images\icons\logo\Report\Thumbs.db" />
+    <Content Include="images\menu_left\Thumbs.db" />
+    <Content Include="handler\FormHandler.ashx" />
+    <Content Include="handler\Handler.ashx" />
+    <Content Include="handler\ProcessEmailHandler.ashx" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <Content Include="reports\ACMSApprovalForm.rpt" />
+    <Content Include="reports\ACMSApprovalForm2.rpt" />
+    <Content Include="reports\ApprovalHistoryReport.rpt" />
+    <Content Include="reports\BankTokenListSubReport.rpt" />
+    <Content Include="reports\CarParkList.rpt" />
+    <Content Include="reports\CFSApprovalForm.rpt" />
+    <Content Include="reports\CFS_Access_Control.pdf" />
+    <Content Include="reports\CFS_Access_Control_bak.pdf" />
+    <Content Include="reports\ClearanceReport.rpt" />
+    <Content Include="reports\CMSApprovalForm.rpt" />
+    <Content Include="reports\CMS_Aspen_Access_Control.pdf" />
+    <Content Include="reports\CMS_ICOF_Access_Control.pdf" />
+    <Content Include="reports\CMS_Loyaline_Access_Control.pdf" />
+    <Content Include="reports\Copy of CMSApprovalForm.rpt" />
+    <Content Include="reports\Copy of RCSApprovalForm.rpt" />
+    <Content Include="reports\EmployeeExitClearanceForm.rpt" />
+    <Content Include="reports\EmployeeInfoReport.rpt" />
+    <Content Include="reports\EmployeeItem.rpt" />
+    <Content Include="reports\EmployeeItemListReport.rpt" />
+    <Content Include="reports\EmployeeSystemListReport.rpt" />
+    <Content Include="reports\EPSApprovalForm.rpt" />
+    <Content Include="reports\EPS_Access_Control.pdf" />
+    <Content Include="reports\ExternalApprovalForm.rpt" />
+    <Content Include="reports\FPSApprovalForm.rpt" />
+    <Content Include="reports\FPS_Access_Control.pdf" />
+    <Content Include="reports\GCTMS_Access_Control.pdf" />
+    <Content Include="reports\HDPApprovalForm.rpt" />
+    <Content Include="reports\HDPTApprovalForm.rpt" />
+    <Content Include="reports\HistoryReport.rpt" />
+    <Content Include="reports\ICPApprovalForm.rpt" />
+    <Content Include="reports\ICP_Access_Control.pdf" />
+    <Content Include="reports\ICTSApprovalForm.rpt" />
+    <Content Include="reports\ICTS_Access_Control.pdf" />
+    <Content Include="reports\IFUNDApprovalForm.rpt" />
+    <Content Include="reports\iFUND_Access_Control.pdf" />
+    <Content Include="reports\iFUND_MM_Access_Control.pdf" />
+    <Content Include="reports\iFUND_SG_Access_Control.pdf" />
+    <Content Include="reports\ItemHandoverForm.rpt" />
+    <Content Include="reports\ItemHandoverForm_MPhone.rpt" />
+    <Content Include="reports\ItemRequestForm.rpt" />
+    <Content Include="reports\MobilePlanList.rpt" />
+    <Content Include="reports\NETSUITE BESDALE_Access_Control.pdf" />
+    <Content Include="reports\NETSUITE ICOF_Access_Control.pdf" />
+    <Content Include="reports\NetSuite Login User Guide.pdf" />
+    <Content Include="reports\Netsuite_Besdale_Access_Control.pdf" />
+    <Content Include="reports\Netsuite_ICOF_Access_Control.pdf" />
+    <Content Include="reports\Netsuite_IES_Access_Control.pdf" />
+    <Content Include="reports\PROCUREMENT_Access_Control_v2.pdf" />
+    <Content Include="reports\PurchaseForm.rpt" />
+    <Content Include="reports\RCSApprovalForm.rpt" />
+    <Content Include="reports\RCS_Access_Control.pdf" />
+    <Content Include="reports\RequestFulfillmentForm.rpt" />
+    <Content Include="reports\RMIApprovalForm.rpt" />
+    <Content Include="reports\RMI_Access_Control.pdf" />
+    <Content Include="reports\RptBankToken.rpt" />
+    <Content Include="reports\RptEmployeeItem.rpt" />
+    <Content Include="reports\RptIssuedItem.rpt" />
+    <Content Include="reports\RptUserListByEmployee.rpt" />
+    <Content Include="reports\RptUserListBySystem.rpt" />
+    <Content Include="reports\RptUserSystemAccess.rpt" />
+    <Content Include="reports\SampleReport.rpt" />
+    <Content Include="reports\SAP_Access_Control.pdf" />
+    <Content Include="reports\Standard2ApprovalForm.rpt" />
+    <Content Include="reports\StandardApprovalForm.rpt" />
+    <Content Include="reports\TelephoneExtensionList.rpt" />
+    <Content Include="reports\Thumbs.db" />
+    <Content Include="reports\TrademarkIP_Access_Control.pdf" />
+    <Content Include="reports\Travel_Access_Control.pdf" />
+    <Content Include="reports\UAM_Access_Control.pdf" />
+    <Content Include="reports\WPS_Access_Control.pdf" />
+    <Content Include="PopupMasterPage.master" />
+    <Content Include="ReportMasterPage.master" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AppResources\AppResources.vbproj">
+      <Project>{ad027f68-4274-42c6-be0a-adf6ecdb409d}</Project>
+      <Name>AppResources</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL\BL.vbproj">
+      <Project>{137c5037-aa1f-4f55-aa75-c68271185c90}</Project>
+      <Name>BL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\zh-CN\" />
+    <Folder Include="logs\" />
+    <Folder Include="reports\EmployeeInfo\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNet.WebApi">
+      <Version>5.2.7</Version>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json">
+      <Version>13.0.1</Version>
+    </PackageReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>50684</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:50685/UAM_SIT</IISUrl>
+          <OverrideIISAppRootUrl>True</OverrideIISAppRootUrl>
+          <IISAppRootUrl>http://localhost:50685/UAM</IISAppRootUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

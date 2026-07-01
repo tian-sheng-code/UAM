@@ -1,0 +1,3146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Access" xml:space="preserve">
+    <value>访问</value>
+    <comment>Access</comment>
+  </data>
+  <data name="ActiveFrom" xml:space="preserve">
+    <value>生效日期</value>
+    <comment>Active From</comment>
+  </data>
+  <data name="ActiveUntil" xml:space="preserve">
+    <value>有效日期至</value>
+    <comment>Active Until</comment>
+  </data>
+  <data name="AutoNum" xml:space="preserve">
+    <value>(自动)</value>
+    <comment>(auto)</comment>
+  </data>
+  <data name="ButtonAccessible" xml:space="preserve">
+    <value>可进入的</value>
+    <comment>Accessible</comment>
+  </data>
+  <data name="ButtonAddNew" xml:space="preserve">
+    <value>添新</value>
+    <comment>Add New</comment>
+  </data>
+  <data name="ButtonAssign" xml:space="preserve">
+    <value>分配</value>
+    <comment>Assign</comment>
+  </data>
+  <data name="ButtonAudit" xml:space="preserve">
+    <value>审计</value>
+    <comment>Audit</comment>
+  </data>
+  <data name="ButtonCancel" xml:space="preserve">
+    <value>取消</value>
+    <comment>Cancel</comment>
+  </data>
+  <data name="ButtonClose" xml:space="preserve">
+    <value>关闭</value>
+    <comment>Close</comment>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>删除</value>
+    <comment>Delete</comment>
+  </data>
+  <data name="ButtonOK" xml:space="preserve">
+    <value>OK</value>
+    <comment>OK</comment>
+  </data>
+  <data name="ButtonRestriction" xml:space="preserve">
+    <value>限制</value>
+    <comment>Restriction</comment>
+  </data>
+  <data name="ButtonRevoke" xml:space="preserve">
+    <value>撤消</value>
+    <comment>Revoke</comment>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>储存</value>
+    <comment>Save</comment>
+  </data>
+  <data name="ButtonSaveNew" xml:space="preserve">
+    <value>储存及添新</value>
+    <comment>Save &amp; New</comment>
+  </data>
+  <data name="ButtonSearch" xml:space="preserve">
+    <value>搜索</value>
+    <comment>Search</comment>
+  </data>
+  <data name="ButtonSetActiveDate" xml:space="preserve">
+    <value>设置有效日期</value>
+    <comment>Set Active Date</comment>
+  </data>
+  <data name="ButtonUnlock" xml:space="preserve">
+    <value>解锁</value>
+    <comment>Unlock</comment>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>代码</value>
+    <comment>Code</comment>
+  </data>
+  <data name="CompanyCode" xml:space="preserve">
+    <value>公司代码</value>
+    <comment>Company Code</comment>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>公司名称</value>
+    <comment>Company Name</comment>
+  </data>
+  <data name="Confirmation" xml:space="preserve">
+    <value>确认</value>
+    <comment>Confirmation</comment>
+  </data>
+  <data name="CreatedBy" xml:space="preserve">
+    <value>由...制作</value>
+    <comment>Created By</comment>
+  </data>
+  <data name="CreationDate" xml:space="preserve">
+    <value>创建日期</value>
+    <comment>Creation Date</comment>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>说明</value>
+    <comment>Description</comment>
+  </data>
+  <data name="DescriptionLocal" xml:space="preserve">
+    <value>说明(按地区)</value>
+    <comment>Description (Local)</comment>
+  </data>
+  <data name="DropdownAllRecords" xml:space="preserve">
+    <value>(所有)</value>
+    <comment>(all)</comment>
+  </data>
+  <data name="EditMode" xml:space="preserve">
+    <value>更改</value>
+    <comment>Edit</comment>
+  </data>
+  <data name="_Error" xml:space="preserve">
+    <value>错误</value>
+    <comment>Error</comment>
+  </data>
+  <data name="Functions" xml:space="preserve">
+    <value>功能</value>
+    <comment>Functions</comment>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>组合ID</value>
+    <comment>Group</comment>
+  </data>
+  <data name="GroupCode" xml:space="preserve">
+    <value>用户分组代码</value>
+    <comment>Group Code</comment>
+  </data>
+  <data name="GroupDescription" xml:space="preserve">
+    <value>用户分组说明</value>
+    <comment>Group Description</comment>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>信息</value>
+    <comment>Information</comment>
+  </data>
+  <data name="LastUpdatedBy" xml:space="preserve">
+    <value>最后更新</value>
+    <comment>Last Updated By</comment>
+  </data>
+  <data name="LastUpdatedDate" xml:space="preserve">
+    <value>最后更新日期</value>
+    <comment>Last Updated Date</comment>
+  </data>
+  <data name="LockedDate" xml:space="preserve">
+    <value>锁定日期</value>
+    <comment>Locked Date</comment>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>模式</value>
+    <comment>Mode</comment>
+  </data>
+  <data name="Section" xml:space="preserve">
+    <value>分部</value>
+    <comment>Section</comment>
+  </data>
+  <data name="SectionDescription" xml:space="preserve">
+    <value>分部说明</value>
+    <comment>Section Description</comment>
+  </data>
+  <data name="SectionID" xml:space="preserve">
+    <value>分部ID</value>
+    <comment>Section ID</comment>
+  </data>
+  <data name="_Object" xml:space="preserve">
+    <value>对象</value>
+    <comment>Object</comment>
+  </data>
+  <data name="RecordID" xml:space="preserve">
+    <value>记录ID</value>
+    <comment>Record ID</comment>
+  </data>
+  <data name="Screen" xml:space="preserve">
+    <value>屏幕</value>
+    <comment>Screen</comment>
+  </data>
+  <data name="ScreenAccessControlBrowse" xml:space="preserve">
+    <value>访问控制列表</value>
+    <comment>Access Control List</comment>
+  </data>
+  <data name="ScreenAccessControlEntry" xml:space="preserve">
+    <value>访问控制条目</value>
+    <comment>Access Control Entry</comment>
+  </data>
+  <data name="ScreenAudit" xml:space="preserve">
+    <value>审计</value>
+    <comment>Audit</comment>
+  </data>
+  <data name="ScreenBrowse" xml:space="preserve">
+    <value>浏览</value>
+    <comment>Browse</comment>
+  </data>
+  <data name="ScreenCompanyAudit" xml:space="preserve">
+    <value>公司审计</value>
+    <comment>Company Audit</comment>
+  </data>
+  <data name="ScreenCompanyBrowse" xml:space="preserve">
+    <value>公司列表</value>
+    <comment>Company List</comment>
+  </data>
+  <data name="ScreenCompanyEntry" xml:space="preserve">
+    <value>公司输入</value>
+    <comment>Company Entry</comment>
+  </data>
+  <data name="ScreenEntry" xml:space="preserve">
+    <value>输入</value>
+    <comment>Entry</comment>
+  </data>
+  <data name="ScreenError" xml:space="preserve">
+    <value>发行页面</value>
+    <comment>Issue Page</comment>
+  </data>
+  <data name="ScreenLockingBrowse" xml:space="preserve">
+    <value>被锁数据列表</value>
+    <comment>Locking List</comment>
+  </data>
+  <data name="ScreenMasterCountryAudit" xml:space="preserve">
+    <value>主要国家审计</value>
+    <comment>Master Country Audit</comment>
+  </data>
+  <data name="ScreenMasterCountryBrowse" xml:space="preserve">
+    <value>主要国家列表</value>
+    <comment>Master Country List</comment>
+  </data>
+  <data name="ScreenMasterCountryEntry" xml:space="preserve">
+    <value>主要国家输入</value>
+    <comment>Master Country Entry</comment>
+  </data>
+  <data name="ScreenMasterCurrencyAudit" xml:space="preserve">
+    <value>主货币审计</value>
+    <comment>Master Currency Audit</comment>
+  </data>
+  <data name="ScreenMasterCurrencyBrowse" xml:space="preserve">
+    <value>主货币列表</value>
+    <comment>Master Currency List</comment>
+  </data>
+  <data name="ScreenMasterCurrencyEntry" xml:space="preserve">
+    <value>主货币输入</value>
+    <comment>Master Currency Entry</comment>
+  </data>
+  <data name="ScreenMasterUserGroupAudit" xml:space="preserve">
+    <value>主用户组审计</value>
+    <comment>Master User Group Audit</comment>
+  </data>
+  <data name="ScreenMasterUserGroupBrowse" xml:space="preserve">
+    <value>用户分组列表</value>
+    <comment>Master User Group List</comment>
+  </data>
+  <data name="ScreenMasterUserGroupEntry" xml:space="preserve">
+    <value>用户分组输入</value>
+    <comment>Master User Group Entry</comment>
+  </data>
+  <data name="ScreenUserAudit" xml:space="preserve">
+    <value>用户审计</value>
+    <comment>User Audit</comment>
+  </data>
+  <data name="ScreenUserBrowse" xml:space="preserve">
+    <value>用户列表</value>
+    <comment>User List</comment>
+  </data>
+  <data name="ScreenUserEntry" xml:space="preserve">
+    <value>用户输入</value>
+    <comment>User Entry</comment>
+  </data>
+  <data name="ScreenUserItemProviderBrowse" xml:space="preserve">
+    <value>用户产品提供者列表</value>
+    <comment>User Item Provider List</comment>
+  </data>
+  <data name="ScreenUserItemProviderEntry" xml:space="preserve">
+    <value>用户项目提供者输入</value>
+    <comment>User Item Provider Entry</comment>
+  </data>
+  <data name="ScreenUserGroupAudit" xml:space="preserve">
+    <value>用户组审计</value>
+    <comment>User &amp; Group Audit</comment>
+  </data>
+  <data name="ScreenUserGroupBrowse" xml:space="preserve">
+    <value>用户组</value>
+    <comment>User Group</comment>
+  </data>
+  <data name="ScreenUserGroupEntry" xml:space="preserve">
+    <value>用户组输入</value>
+    <comment>User Group Entry</comment>
+  </data>
+  <data name="ScreenUserSectionOwnerAudit" xml:space="preserve">
+    <value>用户及组所有者审计</value>
+    <comment>User &amp; Section Owner Audit</comment>
+  </data>
+  <data name="ScreenUserSectionOwnerBrowse" xml:space="preserve">
+    <value>用户及组所有者部分</value>
+    <comment>User &amp; Section Owner Section</comment>
+  </data>
+  <data name="ScreenUserSectionOwnerEntry" xml:space="preserve">
+    <value>用户及组所有者输入</value>
+    <comment>User &amp; Section Owner Entry</comment>
+  </data>
+  <data name="SearchFunctions" xml:space="preserve">
+    <value>搜索功能</value>
+    <comment>Search Functions</comment>
+  </data>
+  <data name="SearchPanel" xml:space="preserve">
+    <value>搜索面板</value>
+    <comment>Search Panel</comment>
+  </data>
+  <data name="SearchUserGroup" xml:space="preserve">
+    <value>搜索用户或组</value>
+    <comment>Search User or Group</comment>
+  </data>
+  <data name="Seq" xml:space="preserve">
+    <value>序列</value>
+    <comment>Seq</comment>
+  </data>
+  <data name="SequenceNo" xml:space="preserve">
+    <value>序列号</value>
+    <comment>Sequence No.</comment>
+  </data>
+  <data name="ShortName" xml:space="preserve">
+    <value>简称</value>
+    <comment>Short Name</comment>
+  </data>
+  <data name="SpecialCode" xml:space="preserve">
+    <value>特别代码</value>
+    <comment>Special Code</comment>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>状态</value>
+    <comment>Status</comment>
+  </data>
+  <data name="UserGroupID" xml:space="preserve">
+    <value>ID</value>
+    <comment>ID</comment>
+  </data>
+  <data name="UserGroupName" xml:space="preserve">
+    <value>名字</value>
+    <comment>Name</comment>
+  </data>
+  <data name="UserGroups" xml:space="preserve">
+    <value>用户/组</value>
+    <comment>Users / Groups</comment>
+  </data>
+  <data name="UserGroupType" xml:space="preserve">
+    <value>类型</value>
+    <comment>Type</comment>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>用户ID</value>
+    <comment>User ID</comment>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>用户姓名</value>
+    <comment>User Name</comment>
+  </data>
+  <data name="ViewMode" xml:space="preserve">
+    <value>取消更改</value>
+    <comment>Cancel Edit</comment>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>警告</value>
+    <comment>Warning</comment>
+  </data>
+  <data name="ButtonForgotPassword" xml:space="preserve">
+    <value>忘记密码</value>
+    <comment>Forgot Password</comment>
+  </data>
+  <data name="ButtonLogin" xml:space="preserve">
+    <value>登录</value>
+    <comment>Login</comment>
+  </data>
+  <data name="ButtonResetPassword" xml:space="preserve">
+    <value>重设密码</value>
+    <comment>Reset Password</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>更改密码</value>
+    <comment>Change Password</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>确认新密码</value>
+    <comment>Confirm New Password</comment>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>登出</value>
+    <comment>Logout</comment>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>新密码</value>
+    <comment>New Password</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>密码</value>
+    <comment>Password</comment>
+  </data>
+  <data name="ScreenChangePassword" xml:space="preserve">
+    <value>更改密码</value>
+    <comment>Change Password</comment>
+  </data>
+  <data name="ScreenLogin" xml:space="preserve">
+    <value>登录</value>
+    <comment>Login</comment>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>欢迎</value>
+    <comment>Welcome</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>电子邮箱</value>
+    <comment>Email</comment>
+  </data>
+  <data name="ButtonEdit" xml:space="preserve">
+    <value>更改</value>
+    <comment>Edit</comment>
+  </data>
+  <data name="ButtonNoParent" xml:space="preserve">
+    <value>没有parent</value>
+    <comment>No Parent</comment>
+  </data>
+  <data name="Menus" xml:space="preserve">
+    <value>菜单</value>
+    <comment>Menus</comment>
+  </data>
+  <data name="NavigateUrl" xml:space="preserve">
+    <value>Navigate Url</value>
+    <comment>Navigate Url</comment>
+  </data>
+  <data name="Parent" xml:space="preserve">
+    <value>Parent</value>
+    <comment>Parent</comment>
+  </data>
+  <data name="ScreenMenuAudit" xml:space="preserve">
+    <value>菜单审计</value>
+    <comment>Menu Audit</comment>
+  </data>
+  <data name="ScreenMenuBrowse" xml:space="preserve">
+    <value>菜单列表</value>
+    <comment>Menu List</comment>
+  </data>
+  <data name="ScreenMenuEntry" xml:space="preserve">
+    <value>菜单输入</value>
+    <comment>Menu Entry</comment>
+  </data>
+  <data name="ScreenSubMenuBrowse" xml:space="preserve">
+    <value>子菜单部分</value>
+    <comment>Sub Menu Section</comment>
+  </data>
+  <data name="Target" xml:space="preserve">
+    <value>目标</value>
+    <comment>Target</comment>
+  </data>
+  <data name="ScreenMasterPortAudit" xml:space="preserve">
+    <value>主要港口审计</value>
+    <comment>Master Port Audit</comment>
+  </data>
+  <data name="ScreenMasterPortBrowse" xml:space="preserve">
+    <value>主要港口列表</value>
+    <comment>Master Port List</comment>
+  </data>
+  <data name="ScreenMasterPortEntry" xml:space="preserve">
+    <value>主要港口输入</value>
+    <comment>Master Port Entry</comment>
+  </data>
+  <data name="DropDownSelectOneRecord" xml:space="preserve">
+    <value>(选择)</value>
+    <comment>(select)</comment>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>国家</value>
+    <comment>Country</comment>
+  </data>
+  <data name="ButtonPrint" xml:space="preserve">
+    <value>打印预览</value>
+    <comment>Print Preview</comment>
+  </data>
+  <data name="ConnPassword" xml:space="preserve">
+    <value>Password</value>
+    <comment>Conn Password</comment>
+  </data>
+  <data name="ConnUserID" xml:space="preserve">
+    <value>User ID</value>
+    <comment>Conn User ID</comment>
+  </data>
+  <data name="Database" xml:space="preserve">
+    <value>Database</value>
+    <comment>Database</comment>
+  </data>
+  <data name="Remarks" xml:space="preserve">
+    <value>备注</value>
+    <comment>Remarks</comment>
+  </data>
+  <data name="ScreenHistory" xml:space="preserve">
+    <value>申请记录</value>
+    <comment>History</comment>
+  </data>
+  <data name="ScreenServerSetup" xml:space="preserve">
+    <value>Server设置</value>
+    <comment>Server Setup</comment>
+  </data>
+  <data name="ScreenDisableUserAccess" xml:space="preserve">
+    <value>大量禁用账户</value>
+    <comment>Mass User Access</comment>
+  </data>
+  <data name="Server" xml:space="preserve">
+    <value>Server</value>
+    <comment>Server</comment>
+  </data>
+  <data name="StatusField" xml:space="preserve">
+    <value>Status Field</value>
+    <comment>Status Field</comment>
+  </data>
+  <data name="StatusInactiveValue" xml:space="preserve">
+    <value>Status Inactive Value</value>
+    <comment>Status Inactive Value</comment>
+  </data>
+  <data name="SystemDesc" xml:space="preserve">
+    <value>系统说明</value>
+    <comment>System Desc</comment>
+  </data>
+  <data name="TableName" xml:space="preserve">
+    <value>Table Name</value>
+    <comment>Table Name</comment>
+  </data>
+  <data name="UserIDField" xml:space="preserve">
+    <value>User ID Field</value>
+    <comment>User ID Field</comment>
+  </data>
+  <data name="ConnStatus" xml:space="preserve">
+    <value>连接状态</value>
+    <comment>Conn Status</comment>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>失败</value>
+    <comment>FAILED</comment>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+    <comment>OK</comment>
+  </data>
+  <data name="OldStatusValue" xml:space="preserve">
+    <value>旧的状态值</value>
+    <comment>Old Status Value</comment>
+  </data>
+  <data name="UserIDValue" xml:space="preserve">
+    <value>用户ID值</value>
+    <comment>User ID Value</comment>
+  </data>
+  <data name="DisableAccount" xml:space="preserve">
+    <value>禁用帐户</value>
+    <comment>Disable Account(s)</comment>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>全选</value>
+    <comment>Select All</comment>
+  </data>
+  <data name="DeselectAll" xml:space="preserve">
+    <value>取消全部选定</value>
+    <comment>Deselect All</comment>
+  </data>
+  <data name="ButtonUpdateConnStatus" xml:space="preserve">
+    <value>更新连接状态</value>
+    <comment>Update Conn Status</comment>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>有效</value>
+    <comment>Active</comment>
+  </data>
+  <data name="ButtonUserAccountStatus" xml:space="preserve">
+    <value>账户状态</value>
+    <comment>User Account Status</comment>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>无效</value>
+    <comment>Inactive</comment>
+  </data>
+  <data name="AccountStatus" xml:space="preserve">
+    <value>帐户状态</value>
+    <comment>Account Status</comment>
+  </data>
+  <data name="ButtonUserAccess" xml:space="preserve">
+    <value>用户访问</value>
+    <comment>User Access</comment>
+  </data>
+  <data name="ScreenSystemUserBrowse" xml:space="preserve">
+    <value>系统用户列表</value>
+    <comment>System User List</comment>
+  </data>
+  <data name="ButtonReactivateUser" xml:space="preserve">
+    <value>恢复有效</value>
+    <comment>Reactivate</comment>
+  </data>
+  <data name="ExistingUser" xml:space="preserve">
+    <value>现有用户</value>
+    <comment>Existing User</comment>
+  </data>
+  <data name="NewUserInformation" xml:space="preserve">
+    <value>新的用户信息</value>
+    <comment>New User Information</comment>
+  </data>
+  <data name="ScreenCopyProfile" xml:space="preserve">
+    <value>副本介绍</value>
+    <comment>Copy Profile</comment>
+  </data>
+  <data name="LoginTitle" xml:space="preserve">
+    <value>User Access Management</value>
+    <comment>User Access Management</comment>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>版本</value>
+    <comment>Version</comment>
+  </data>
+  <data name="Approval" xml:space="preserve">
+    <value>批准</value>
+    <comment>Approval</comment>
+  </data>
+  <data name="ButtonApproveAll" xml:space="preserve">
+    <value>选定的批准</value>
+    <comment>Approve Selected</comment>
+  </data>
+  <data name="ButtonRejectAll" xml:space="preserve">
+    <value>选定拒批</value>
+    <comment>Reject Selected</comment>
+  </data>
+  <data name="Company" xml:space="preserve">
+    <value>公司</value>
+    <comment>Company</comment>
+  </data>
+  <data name="RequestType" xml:space="preserve">
+    <value>申请类型</value>
+    <comment>Request Type</comment>
+  </data>
+  <data name="ScreenApprovalBrowse" xml:space="preserve">
+    <value>批准清单</value>
+    <comment>Approval List</comment>
+  </data>
+  <data name="UserNameUserID" xml:space="preserve">
+    <value>用户姓名（用户ID）</value>
+    <comment>User Name (User ID)</comment>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>查看</value>
+    <comment>View</comment>
+  </data>
+  <data name="Approver" xml:space="preserve">
+    <value>审批者</value>
+    <comment>Approver</comment>
+  </data>
+  <data name="Delegatee" xml:space="preserve">
+    <value>授权人</value>
+    <comment>Delegatee</comment>
+  </data>
+  <data name="DelegatePeriodFrom" xml:space="preserve">
+    <value>授权日期(从)</value>
+    <comment>Delegation Period From</comment>
+  </data>
+  <data name="DelegatePeriodTo" xml:space="preserve">
+    <value>授权日期(至)</value>
+    <comment>Delegation Period To</comment>
+  </data>
+  <data name="ScreenDelegationBrowse" xml:space="preserve">
+    <value>审批者授权列表</value>
+    <comment>Approver Delegation List</comment>
+  </data>
+  <data name="ApprovalCondition" xml:space="preserve">
+    <value>批准条件</value>
+    <comment>Approval Condition</comment>
+  </data>
+  <data name="Approver1" xml:space="preserve">
+    <value>系统负责人</value>
+    <comment>Application Owner</comment>
+  </data>
+  <data name="Approver2" xml:space="preserve">
+    <value>审批者2</value>
+    <comment>Approver 2</comment>
+  </data>
+  <data name="EmployeeID" xml:space="preserve">
+    <value>雇员工号</value>
+    <comment>Employee ID</comment>
+  </data>
+  <data name="UserAccount" xml:space="preserve">
+    <value>用户帐户</value>
+    <comment>User Account</comment>
+  </data>
+  <data name="ApprovalRemark" xml:space="preserve">
+    <value>审批备注</value>
+    <comment>Approval Remark</comment>
+  </data>
+  <data name="ApprovalStatus" xml:space="preserve">
+    <value>审批状态</value>
+    <comment>Approval Status</comment>
+  </data>
+  <data name="NotSent" xml:space="preserve">
+    <value>未发送</value>
+    <comment>Not Sent</comment>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>待处理</value>
+    <comment>Pending</comment>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>拒绝</value>
+    <comment>Rejected</comment>
+  </data>
+  <data name="ViewUserList" xml:space="preserve">
+    <value>查看用户清单</value>
+    <comment>View User List</comment>
+  </data>
+  <data name="Approver1Date" xml:space="preserve">
+    <value>日期 ( 系统负责人)</value>
+    <comment>Date (by Application Owner)</comment>
+  </data>
+  <data name="Approver1Remark" xml:space="preserve">
+    <value>应用程序所有者备注</value>
+    <comment>Application Owner Remarks</comment>
+  </data>
+  <data name="Approver2Date" xml:space="preserve">
+    <value>审批者2 日期</value>
+    <comment>Approver 2 Date</comment>
+  </data>
+  <data name="Approver2Remark" xml:space="preserve">
+    <value>审批者2备注</value>
+    <comment>Approver 2 Remarks</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>保存并提交</value>
+    <comment>Save &amp; Submit</comment>
+  </data>
+  <data name="Acknowledge" xml:space="preserve">
+    <value>确认</value>
+    <comment>Acknowledge</comment>
+  </data>
+  <data name="DateFrom" xml:space="preserve">
+    <value>日期(从)</value>
+    <comment>Date From</comment>
+  </data>
+  <data name="DateTo" xml:space="preserve">
+    <value>日期(至)</value>
+    <comment>Date To</comment>
+  </data>
+  <data name="ScreenApprovalSummary" xml:space="preserve">
+    <value>批准摘要</value>
+    <comment>Approval Summary</comment>
+  </data>
+  <data name="ApprovalInformation" xml:space="preserve">
+    <value>审批信息</value>
+    <comment>Approval Information</comment>
+  </data>
+  <data name="MasterApprovalSettings" xml:space="preserve">
+    <value>主批准设置</value>
+    <comment>Master Approval Settings</comment>
+  </data>
+  <data name="AccessControl" xml:space="preserve">
+    <value>访问控制</value>
+    <comment>Access Control</comment>
+  </data>
+  <data name="ApprovalSummary" xml:space="preserve">
+    <value>批准摘要</value>
+    <comment>Approval Summary</comment>
+  </data>
+  <data name="Delegation" xml:space="preserve">
+    <value>授权</value>
+    <comment>Delegation</comment>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>申请记录</value>
+    <comment>History</comment>
+  </data>
+  <data name="LockingBrowse" xml:space="preserve">
+    <value>被锁数据列表</value>
+    <comment>Locking List</comment>
+  </data>
+  <data name="MassUserAccess" xml:space="preserve">
+    <value>大量禁用账户</value>
+    <comment>Mass User Access</comment>
+  </data>
+  <data name="ServerSetup" xml:space="preserve">
+    <value>Server设置</value>
+    <comment>Server Setup</comment>
+  </data>
+  <data name="SystemUserBrowse" xml:space="preserve">
+    <value>系统用户列表</value>
+    <comment>System User List</comment>
+  </data>
+  <data name="UserBrowse" xml:space="preserve">
+    <value>用户列表</value>
+    <comment>User List</comment>
+  </data>
+  <data name="UserGroup" xml:space="preserve">
+    <value>用户组</value>
+    <comment>User Group</comment>
+  </data>
+  <data name="ButtonDisable" xml:space="preserve">
+    <value>禁用</value>
+    <comment>Disable</comment>
+  </data>
+  <data name="DeleteAccount" xml:space="preserve">
+    <value>删除帐户</value>
+    <comment>Delete Account(s)</comment>
+  </data>
+  <data name="ButtonInactive" xml:space="preserve">
+    <value>停用用户</value>
+    <comment>Deactivate User</comment>
+  </data>
+  <data name="EmployeeName" xml:space="preserve">
+    <value>雇员姓名</value>
+    <comment>Employee Name</comment>
+  </data>
+  <data name="JoinedDate" xml:space="preserve">
+    <value>入职日期</value>
+    <comment>Joined Date</comment>
+  </data>
+  <data name="OrgStructCode" xml:space="preserve">
+    <value>公司代码</value>
+    <comment>Company Code</comment>
+  </data>
+  <data name="OrgStructName" xml:space="preserve">
+    <value>公司名称</value>
+    <comment>Company Name</comment>
+  </data>
+  <data name="PseudoID" xml:space="preserve">
+    <value>伪账户</value>
+    <comment>Pseudo ID</comment>
+  </data>
+  <data name="ScreenMasterOrgStructBrowse" xml:space="preserve">
+    <value>公司列表</value>
+    <comment>Company List</comment>
+  </data>
+  <data name="ScreenMasterOrgStructEntry" xml:space="preserve">
+    <value>公司输入</value>
+    <comment>Company Entry</comment>
+  </data>
+  <data name="ScreenMasterOrgStructAudit" xml:space="preserve">
+    <value>公司审计</value>
+    <comment>Company Audit</comment>
+  </data>
+  <data name="ParentOrgStruct" xml:space="preserve">
+    <value>Parent 结构</value>
+    <comment>Parent Structure</comment>
+  </data>
+  <data name="Level" xml:space="preserve">
+    <value>级别</value>
+    <comment>Level</comment>
+  </data>
+  <data name="ScreenEmployeeAudit" xml:space="preserve">
+    <value>员工审计</value>
+    <comment>Employee Audit</comment>
+  </data>
+  <data name="ScreenEmployeeBrowse" xml:space="preserve">
+    <value>雇员列表</value>
+    <comment>Employee List</comment>
+  </data>
+  <data name="ScreenEmployeeEntry" xml:space="preserve">
+    <value>雇员资料</value>
+    <comment>Employee Info</comment>
+  </data>
+  <data name="Primary" xml:space="preserve">
+    <value>主要的</value>
+    <comment>Primary</comment>
+  </data>
+  <data name="ScreenEmployeeEmailBrowse" xml:space="preserve">
+    <value>电子邮件</value>
+    <comment>Email</comment>
+  </data>
+  <data name="EffectiveDate" xml:space="preserve">
+    <value>生效日期</value>
+    <comment>Effective Date</comment>
+  </data>
+  <data name="RequestedEffectiveDate" xml:space="preserve">
+    <value>要求生效日期</value>
+    <comment>Requested Effective Date</comment>
+  </data>
+  <data name="PhoneNo" xml:space="preserve">
+    <value>电话号码</value>
+    <comment>Phone No</comment>
+  </data>
+  <data name="User_GroupID" xml:space="preserve">
+    <value>用户/组合 ID</value>
+    <comment>User / Group ID</comment>
+  </data>
+  <data name="User_GroupName" xml:space="preserve">
+    <value>用户/组名</value>
+    <comment>User / Group Name</comment>
+  </data>
+  <data name="UserIDFormat" xml:space="preserve">
+    <value>User ID Format</value>
+    <comment>User ID Format</comment>
+  </data>
+  <data name="Department" xml:space="preserve">
+    <value>部门</value>
+    <comment>Department</comment>
+  </data>
+  <data name="Ext" xml:space="preserve">
+    <value>电话分机号码</value>
+    <comment>Ext</comment>
+  </data>
+  <data name="Floor" xml:space="preserve">
+    <value>楼层</value>
+    <comment>Floor</comment>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>职位</value>
+    <comment>Position</comment>
+  </data>
+  <data name="ReportingTo" xml:space="preserve">
+    <value>直属上司</value>
+    <comment>Reporting To</comment>
+  </data>
+  <data name="UserAccessControl" xml:space="preserve">
+    <value>用户访问控制</value>
+    <comment>User Access Control</comment>
+  </data>
+  <data name="AppDesc" xml:space="preserve">
+    <value>系统负责人</value>
+    <comment>Application Owner</comment>
+  </data>
+  <data name="SystemOwner" xml:space="preserve">
+    <value>应用程序所有者</value>
+    <comment>Application Owner</comment>
+  </data>
+  <data name="ScreenSystemEntry" xml:space="preserve">
+    <value>系统输入</value>
+    <comment>System Entry</comment>
+  </data>
+  <data name="ScreenDepartmentSelectionBrowse" xml:space="preserve">
+    <value>部门选择列表</value>
+    <comment>Department Selection List</comment>
+  </data>
+  <data name="ADAccount" xml:space="preserve">
+    <value>AD帐户</value>
+    <comment>AD Account</comment>
+  </data>
+  <data name="HOD" xml:space="preserve">
+    <value>部门负责人</value>
+    <comment>HOD</comment>
+  </data>
+  <data name="PositionDescription" xml:space="preserve">
+    <value>职位描述</value>
+    <comment>Position Dscpt</comment>
+  </data>
+  <data name="PositionType" xml:space="preserve">
+    <value>职位类型</value>
+    <comment>Position Type</comment>
+  </data>
+  <data name="SameAccessAs" xml:space="preserve">
+    <value>相同的访问</value>
+    <comment>Same Access as</comment>
+  </data>
+  <data name="TemplateURL" xml:space="preserve">
+    <value>模板链接</value>
+    <comment>Template URL</comment>
+  </data>
+  <data name="UserRole" xml:space="preserve">
+    <value>用户角色</value>
+    <comment>User Role</comment>
+  </data>
+  <data name="ScreenMasterUserRoleAudit" xml:space="preserve">
+    <value>用户角色审计</value>
+    <comment>Master User Role Audit</comment>
+  </data>
+  <data name="ScreenMasterUserRoleBrowse" xml:space="preserve">
+    <value>用户角色列表</value>
+    <comment>Master User Role List</comment>
+  </data>
+  <data name="ScreenMasterUserRoleEntry" xml:space="preserve">
+    <value>用户角色输入</value>
+    <comment>Master User Role Entry</comment>
+  </data>
+  <data name="JoinedDateFrom" xml:space="preserve">
+    <value>入职日期(从)</value>
+    <comment>Joined Date From</comment>
+  </data>
+  <data name="JoinedDateTo" xml:space="preserve">
+    <value>入职日期(至)</value>
+    <comment>Joined Date To</comment>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>说明</value>
+    <comment>Details</comment>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>修改</value>
+    <comment>Modify</comment>
+  </data>
+  <data name="RequesterBy" xml:space="preserve">
+    <value>申请人</value>
+    <comment>Request By</comment>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>连接失败</value>
+    <comment>ConnectionFailed</comment>
+  </data>
+  <data name="ScreenRequesterDelegationBrowse" xml:space="preserve">
+    <value>申请者授权列表</value>
+    <comment>Requester Delegation List</comment>
+  </data>
+  <data name="Requester" xml:space="preserve">
+    <value>申请人</value>
+    <comment>Requester</comment>
+  </data>
+  <data name="CreateRCSAccount" xml:space="preserve">
+    <value>创建RCS帐户</value>
+    <comment>Create RCS Account.</comment>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>银行账户姓名</value>
+    <comment>Full Name:</comment>
+  </data>
+  <data name="RequestID" xml:space="preserve">
+    <value>申请ID</value>
+    <comment>Request ID</comment>
+  </data>
+  <data name="LoginName" xml:space="preserve">
+    <value>登录者姓名</value>
+    <comment>Login Name</comment>
+  </data>
+  <data name="ScreenRequesterDelegationAudit" xml:space="preserve">
+    <value>申请人授权审计</value>
+    <comment>Requester Delegation Audit</comment>
+  </data>
+  <data name="ScreenOutstandingRequestBrowse" xml:space="preserve">
+    <value>未完成的系统申请列表</value>
+    <comment>Outstanding System Request List</comment>
+  </data>
+  <data name="DefaultSystem" xml:space="preserve">
+    <value>默认系统</value>
+    <comment>Default System</comment>
+  </data>
+  <data name="EmployeeModule" xml:space="preserve">
+    <value>雇员模块</value>
+    <comment>Employee Module</comment>
+  </data>
+  <data name="HowToApprove" xml:space="preserve">
+    <value>如何批准/拒绝</value>
+    <comment>How to Approve / Reject</comment>
+  </data>
+  <data name="HowToCreateNewRequest" xml:space="preserve">
+    <value>如何创建新的访问/项目申请</value>
+    <comment>How to create New Access/ Item Request</comment>
+  </data>
+  <data name="HowToDelegation" xml:space="preserve">
+    <value>如何创建授权</value>
+    <comment>How to Create Delegation</comment>
+  </data>
+  <data name="HowToModifyRequest" xml:space="preserve">
+    <value>如何创建修改/停用访问申请</value>
+    <comment>How to create Modify / Deactivate Access Request</comment>
+  </data>
+  <data name="HowToNotSubmitted" xml:space="preserve">
+    <value>如何修改[未提交]申请</value>
+    <comment>How to modify [Not Submitted] Request</comment>
+  </data>
+  <data name="HowToPrint" xml:space="preserve">
+    <value>如何打印已批准表格</value>
+    <comment>How to Print Approval Form</comment>
+  </data>
+  <data name="HowToReactivateRequest" xml:space="preserve">
+    <value>如何创建重新激活访问请求</value>
+    <comment>How to create Reactivation Access Request</comment>
+  </data>
+  <data name="HowToRejected" xml:space="preserve">
+    <value>如何修改被拒申请</value>
+    <comment>How to Modify Rejected Request</comment>
+  </data>
+  <data name="HR" xml:space="preserve">
+    <value>人力资源</value>
+    <comment>HR</comment>
+  </data>
+  <data name="OutstandingRequest" xml:space="preserve">
+    <value>未完成的系统申请</value>
+    <comment>Outstanding System Request</comment>
+  </data>
+  <data name="ScreenHelpBrowse" xml:space="preserve">
+    <value>帮助列表</value>
+    <comment>Help List</comment>
+  </data>
+  <data name="CreateTravelAccount" xml:space="preserve">
+    <value>创建Travel帐户</value>
+    <comment>Create Travel Account.</comment>
+  </data>
+  <data name="RequestForm" xml:space="preserve">
+    <value>申请编号</value>
+    <comment>Request Ref No</comment>
+  </data>
+  <data name="_Date" xml:space="preserve">
+    <value>日期</value>
+    <comment>Date</comment>
+  </data>
+  <data name="AdminStatus" xml:space="preserve">
+    <value>Admin 状态</value>
+    <comment>Admin Status</comment>
+  </data>
+  <data name="CorpSecStatus" xml:space="preserve">
+    <value>公司秘书状态</value>
+    <comment>Corp. Sec. Status</comment>
+  </data>
+  <data name="FormStatus" xml:space="preserve">
+    <value>交接项目状态</value>
+    <comment>Form Status</comment>
+  </data>
+  <data name="ITStatus" xml:space="preserve">
+    <value>IT 状态</value>
+    <comment>IT Status</comment>
+  </data>
+  <data name="ScreenRequestItemBrowse" xml:space="preserve">
+    <value>项目申请列表</value>
+    <comment>Item Request List</comment>
+  </data>
+  <data name="Owner" xml:space="preserve">
+    <value>所有者</value>
+    <comment>Owner</comment>
+  </data>
+  <data name="ApprovalManager" xml:space="preserve">
+    <value>审批经理</value>
+    <comment>Approval Manager</comment>
+  </data>
+  <data name="ItemCategory" xml:space="preserve">
+    <value>项目类别</value>
+    <comment>Item Category</comment>
+  </data>
+  <data name="ItemColumn" xml:space="preserve">
+    <value>项目竖列</value>
+    <comment>Item Column</comment>
+  </data>
+  <data name="ItemControlType" xml:space="preserve">
+    <value>项目控制类型</value>
+    <comment>Item Control Type</comment>
+  </data>
+  <data name="ItemForm" xml:space="preserve">
+    <value>项目形式</value>
+    <comment>Item Form</comment>
+  </data>
+  <data name="ItemProvider" xml:space="preserve">
+    <value>项目供应</value>
+    <comment>Item Provider</comment>
+  </data>
+  <data name="Remark_External" xml:space="preserve">
+    <value>备注(外)</value>
+    <comment>External Remark</comment>
+  </data>
+  <data name="Remark_Internal" xml:space="preserve">
+    <value>备注(内)</value>
+    <comment>Internal Remark</comment>
+  </data>
+  <data name="ScreenItemAudit" xml:space="preserve">
+    <value>项目审计</value>
+    <comment>Item Audit</comment>
+  </data>
+  <data name="ScreenItemBrowse" xml:space="preserve">
+    <value>项目列表</value>
+    <comment>Item List</comment>
+  </data>
+  <data name="ScreenItemCategoryAudit" xml:space="preserve">
+    <value>项目分类审核</value>
+    <comment>Item Category Audit</comment>
+  </data>
+  <data name="ScreenItemCategoryBrowse" xml:space="preserve">
+    <value>项目类别列表</value>
+    <comment>Item Category List</comment>
+  </data>
+  <data name="ScreenItemCategoryEntry" xml:space="preserve">
+    <value>项目类别输入</value>
+    <comment>Item Category Entry</comment>
+  </data>
+  <data name="ScreenItemEntry" xml:space="preserve">
+    <value>项目输入</value>
+    <comment>Item Entry</comment>
+  </data>
+  <data name="TotalQuantity" xml:space="preserve">
+    <value>总数量</value>
+    <comment>Total Quantity</comment>
+  </data>
+  <data name="OnBoardingForm" xml:space="preserve">
+    <value>入职表格</value>
+    <comment>On-boarding form</comment>
+  </data>
+  <data name="Handler" xml:space="preserve">
+    <value>处理者</value>
+    <comment>Handler</comment>
+  </data>
+  <data name="Mandatory" xml:space="preserve">
+    <value>必须的</value>
+    <comment>Mandatory</comment>
+  </data>
+  <data name="ScreenMasterExitClearanceChecklistAudit" xml:space="preserve">
+    <value>主要离职清单审计</value>
+    <comment>Master Exit Clearance Audit</comment>
+  </data>
+  <data name="ScreenMasterExitClearanceChecklistBrowse" xml:space="preserve">
+    <value>设置离职清单列表</value>
+    <comment>Master Exit Clearance List</comment>
+  </data>
+  <data name="ScreenMasterExitClearanceChecklistEntry" xml:space="preserve">
+    <value>主要离职清单输入</value>
+    <comment>Master Exit Clearance Entry</comment>
+  </data>
+  <data name="HRStatus" xml:space="preserve">
+    <value>HR 状态</value>
+    <comment>HR Status</comment>
+  </data>
+  <data name="LastDayofService" xml:space="preserve">
+    <value>最后工作日</value>
+    <comment>Last Day of Service</comment>
+  </data>
+  <data name="Supervisor" xml:space="preserve">
+    <value>直属上司</value>
+    <comment>Supervisor</comment>
+  </data>
+  <data name="SupervisorStatus" xml:space="preserve">
+    <value>直属上司状态</value>
+    <comment>Supervisor Status</comment>
+  </data>
+  <data name="ScreenExitClearanceBrowse" xml:space="preserve">
+    <value>离职清单</value>
+    <comment>Exit Clearance List</comment>
+  </data>
+  <data name="ScreenExitClearanceEntry" xml:space="preserve">
+    <value>离职输入</value>
+    <comment>Exit Clearance Entry</comment>
+  </data>
+  <data name="OfficialLastDate" xml:space="preserve">
+    <value>官方最后工作日</value>
+    <comment>Official Last Date</comment>
+  </data>
+  <data name="PhysicalLastDate" xml:space="preserve">
+    <value>实际最后工作日</value>
+    <comment>Physical Last Date</comment>
+  </data>
+  <data name="ScreenReviewItemBrowse" xml:space="preserve">
+    <value>审查项目列表</value>
+    <comment>Review Item List</comment>
+  </data>
+  <data name="HandoverForm" xml:space="preserve">
+    <value>交接表格</value>
+    <comment>Handover Form</comment>
+  </data>
+  <data name="ScreenHandoverItemBrowse" xml:space="preserve">
+    <value>交接项目列表</value>
+    <comment>Handover Item List</comment>
+  </data>
+  <data name="ScreenHandoverItemEntry" xml:space="preserve">
+    <value>交接项目输入</value>
+    <comment>Handover Item Entry</comment>
+  </data>
+  <data name="ScreenRequestFormSelectionBrowse" xml:space="preserve">
+    <value>申请表格选择列表</value>
+    <comment>Request Form Selection List</comment>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>项目</value>
+    <comment>Item</comment>
+  </data>
+  <data name="ItemDescription" xml:space="preserve">
+    <value>项目说明</value>
+    <comment>Item Description</comment>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>No.</value>
+    <comment>No.</comment>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>数量</value>
+    <comment>Quantity</comment>
+  </data>
+  <data name="ScreenHandoverItemAudit" xml:space="preserve">
+    <value>交接项目审计</value>
+    <comment>Handover Item Audit</comment>
+  </data>
+  <data name="ScreenRequestItemAudit" xml:space="preserve">
+    <value>项目申请审核</value>
+    <comment>Item Request Audit</comment>
+  </data>
+  <data name="ScreenRequestItemEntry" xml:space="preserve">
+    <value>申请项目输入</value>
+    <comment>Item Request Entry</comment>
+  </data>
+  <data name="BusinessApplications" xml:space="preserve">
+    <value>系统名称</value>
+    <comment>Business Application(s)</comment>
+  </data>
+  <data name="ItemRequestAppsApply" xml:space="preserve">
+    <value>您选择安装 以下业务应用程序。 请在各应用程序申请访问控制.</value>
+    <comment>You have chosen the following Business Application(s) to be installed. Please apply for access-control for each application.</comment>
+  </data>
+  <data name="ItemRemark" xml:space="preserve">
+    <value>项目备注</value>
+    <comment>Item Remark</comment>
+  </data>
+  <data name="StatusRemark" xml:space="preserve">
+    <value>状态备注</value>
+    <comment>Status Remark</comment>
+  </data>
+  <data name="ItemProviderCode" xml:space="preserve">
+    <value>项目提供代码</value>
+    <comment>Item Provider Code</comment>
+  </data>
+  <data name="ItemProviderDescription" xml:space="preserve">
+    <value>项目提供说明</value>
+    <comment>Item Provider Description</comment>
+  </data>
+  <data name="UserItemProviderSection" xml:space="preserve">
+    <value>用户及项目提供者部分</value>
+    <comment>User &amp; Item Provider Section</comment>
+  </data>
+  <data name="CommencementDate" xml:space="preserve">
+    <value>生效日期</value>
+    <comment>Commencement Date</comment>
+  </data>
+  <data name="Fulfilled" xml:space="preserve">
+    <value>完成</value>
+    <comment>Fulfilled</comment>
+  </data>
+  <data name="ApprovedWaitForHandover" xml:space="preserve">
+    <value>已批准的交接</value>
+    <comment>Approved for Handover</comment>
+  </data>
+  <data name="ItemStatus" xml:space="preserve">
+    <value>项目状态</value>
+    <comment>Item Status</comment>
+  </data>
+  <data name="StatusDate" xml:space="preserve">
+    <value>遗失/损坏日期</value>
+    <comment>Status Date</comment>
+  </data>
+  <data name="Approver1Approval" xml:space="preserve">
+    <value>审批者1的审批</value>
+    <comment>Application Owner Approval</comment>
+  </data>
+  <data name="ApproverHODApproval" xml:space="preserve">
+    <value>部门负责人审批</value>
+    <comment>HOD Approval</comment>
+  </data>
+  <data name="ApproverHODDate" xml:space="preserve">
+    <value>日期 (部门负责人)</value>
+    <comment>Date (By HOD)</comment>
+  </data>
+  <data name="ApproverHODRemark" xml:space="preserve">
+    <value>部门负责人备注</value>
+    <comment>HOD Remarks</comment>
+  </data>
+  <data name="Approver2Approval" xml:space="preserve">
+    <value>审批者2的审批</value>
+    <comment>Approver 2 Approval</comment>
+  </data>
+  <data name="ActiveOrPartial" xml:space="preserve">
+    <value>有效的/部分</value>
+    <comment>Active/Partial</comment>
+  </data>
+  <data name="ItemMobilePhoneCompany" xml:space="preserve">
+    <value>公司</value>
+    <comment>Company</comment>
+  </data>
+  <data name="ItemMobilePhoneIMEINumber" xml:space="preserve">
+    <value>IMEI#</value>
+    <comment>IMEI#</comment>
+  </data>
+  <data name="ItemMobilePhoneModel" xml:space="preserve">
+    <value>型号</value>
+    <comment>Model</comment>
+  </data>
+  <data name="ScreenItemMobilePhoneBrowse" xml:space="preserve">
+    <value>项目手机信息列表</value>
+    <comment>Item Mobile Phone Information List</comment>
+  </data>
+  <data name="ItemMobilePhoneSelectionBrowse" xml:space="preserve">
+    <value>手机列表</value>
+    <comment>Mobile Phone Information Selection List</comment>
+  </data>
+  <data name="ItemMobilePlanSelectionBrowse" xml:space="preserve">
+    <value>移动计划信息选择列表</value>
+    <comment>Mobile Plan Information Selection List</comment>
+  </data>
+  <data name="ItemCarParkSelectionBrowse" xml:space="preserve">
+    <value>停车场信息选择列表</value>
+    <comment>Car Park Information Selection List</comment>
+  </data>
+  <data name="ItemCorporateCardSelectionBrowse" xml:space="preserve">
+    <value>公司卡信息的选择列表</value>
+    <comment>Corporate Card Information Selection List</comment>
+  </data>
+  <data name="ItemMobilePhoneBrand" xml:space="preserve">
+    <value>品牌</value>
+    <comment>Brand</comment>
+  </data>
+  <data name="ItemMobilePhoneCode" xml:space="preserve">
+    <value>代码</value>
+    <comment>Code</comment>
+  </data>
+  <data name="ItemMobilePhonePINNumber" xml:space="preserve">
+    <value>密码</value>
+    <comment>PIN#</comment>
+  </data>
+  <data name="ItemMobilePhoneProvider" xml:space="preserve">
+    <value>供应商</value>
+    <comment>Provider</comment>
+  </data>
+  <data name="ItemMobilePhoneSerialNumber" xml:space="preserve">
+    <value>序列号</value>
+    <comment>Serial No</comment>
+  </data>
+  <data name="ScreenMasterItemMobilePhoneAudit" xml:space="preserve">
+    <value>手机品牌审计</value>
+    <comment>Mobile Phone Brand Audit</comment>
+  </data>
+  <data name="ScreenMasterItemMobilePhoneBrowse" xml:space="preserve">
+    <value>手机品牌列表</value>
+    <comment>Mobile Phone Brand List</comment>
+  </data>
+  <data name="ScreenMasterItemMobilePhoneEntry" xml:space="preserve">
+    <value>手机品牌输入</value>
+    <comment>Mobile Phone Brand Entry</comment>
+  </data>
+  <data name="ScreenMasterItemMobileProviderAudit" xml:space="preserve">
+    <value>移动服务供应商审计</value>
+    <comment>Mobile Provider Audit</comment>
+  </data>
+  <data name="ScreenMasterItemMobileProviderBrowse" xml:space="preserve">
+    <value>通讯服务供应商列表</value>
+    <comment>Mobile Provider List</comment>
+  </data>
+  <data name="ScreenMasterItemMobileProviderEntry" xml:space="preserve">
+    <value>通讯服务供应商输入</value>
+    <comment>Mobile Provider Entry</comment>
+  </data>
+  <data name="ItemMobilePhoneDescription" xml:space="preserve">
+    <value>手机</value>
+    <comment>Mobile Phone</comment>
+  </data>
+  <data name="ItemMobilePhoneRemark" xml:space="preserve">
+    <value>备注</value>
+    <comment>Remarks</comment>
+  </data>
+  <data name="ItemMobilePhoneStatus" xml:space="preserve">
+    <value>状态</value>
+    <comment>Status</comment>
+  </data>
+  <data name="ScreenItemMobilePhoneEntry" xml:space="preserve">
+    <value>项目手机信息输入</value>
+    <comment>Item Mobile Phone Information Entry</comment>
+  </data>
+  <data name="ScreenItemMobilePhoneAudit" xml:space="preserve">
+    <value>项目手机信息审计</value>
+    <comment>Item Mobile Phone Information Audit</comment>
+  </data>
+  <data name="ScreenMasterItemMobilePlanValueAddedAudit" xml:space="preserve">
+    <value>移动计划增值审计</value>
+    <comment>Mobile Plan Value Added Audit</comment>
+  </data>
+  <data name="ScreenMasterItemMobilePlanValueAddedBrowse" xml:space="preserve">
+    <value>附加通讯服务列表</value>
+    <comment>Mobile Plan Value Added List</comment>
+  </data>
+  <data name="ScreenMasterItemMobilePlanValueAddedEntry" xml:space="preserve">
+    <value>附加通讯服务输入</value>
+    <comment>Mobile Plan Value Added Entry</comment>
+  </data>
+  <data name="ScreenItemMobilePlanAudit" xml:space="preserve">
+    <value>项目移动计划信息审计</value>
+    <comment>Item Mobile Plan Information Audit</comment>
+  </data>
+  <data name="ScreenItemMobilePlanBrowse" xml:space="preserve">
+    <value>通讯服务计划列表</value>
+    <comment>Item Mobile Plan Information List</comment>
+  </data>
+  <data name="ScreenItemMobilePlanEntry" xml:space="preserve">
+    <value>通讯服务计划输入</value>
+    <comment>Item Mobile Plan Information Entry</comment>
+  </data>
+  <data name="ItemMobilePlanAccountNo" xml:space="preserve">
+    <value>账户编号</value>
+    <comment>Account No</comment>
+  </data>
+  <data name="ItemMobilePlanCode" xml:space="preserve">
+    <value>代码</value>
+    <comment>Code</comment>
+  </data>
+  <data name="ItemMobilePlanCompany" xml:space="preserve">
+    <value>公司</value>
+    <comment>Company</comment>
+  </data>
+  <data name="ItemMobilePlanPhoneNo" xml:space="preserve">
+    <value>电话号码</value>
+    <comment>Phone No</comment>
+  </data>
+  <data name="ItemMobilePlanProvider" xml:space="preserve">
+    <value>供应商</value>
+    <comment>Provider</comment>
+  </data>
+  <data name="ItemMobilePlanDescription" xml:space="preserve">
+    <value>通讯方案</value>
+    <comment>Mobile Plan</comment>
+  </data>
+  <data name="ItemMobilePlanStatus" xml:space="preserve">
+    <value>状态</value>
+    <comment>Status</comment>
+  </data>
+  <data name="ButtonAdd" xml:space="preserve">
+    <value>添新</value>
+    <comment>Add</comment>
+  </data>
+  <data name="ButtonUpdate" xml:space="preserve">
+    <value>更新</value>
+    <comment>Update</comment>
+  </data>
+  <data name="ItemCarParkCarPlateNo" xml:space="preserve">
+    <value>车牌号码</value>
+    <comment>Car Plate#</comment>
+  </data>
+  <data name="ItemCarParkCode" xml:space="preserve">
+    <value>代码</value>
+    <comment>Code</comment>
+  </data>
+  <data name="ItemCarParkCompany" xml:space="preserve">
+    <value>公司</value>
+    <comment>Company</comment>
+  </data>
+  <data name="ItemCarParkIUCode" xml:space="preserve">
+    <value>IU#</value>
+    <comment>IU#</comment>
+  </data>
+  <data name="ItemMobilePlanDetail" xml:space="preserve">
+    <value>计划说明</value>
+    <comment>Plan Detail</comment>
+  </data>
+  <data name="ItemMobilePlanDetailComeWithMobilePhone" xml:space="preserve">
+    <value>配有手机</value>
+    <comment>Has Phone</comment>
+  </data>
+  <data name="ItemMobilePlanDetailContractStatus" xml:space="preserve">
+    <value>合同</value>
+    <comment>Contract</comment>
+  </data>
+  <data name="ItemMobilePlanDetailMobilePhoneIssued" xml:space="preserve">
+    <value>手机签发</value>
+    <comment>Phone Issued</comment>
+  </data>
+  <data name="ItemMobilePlanDetailPeriodEndDate" xml:space="preserve">
+    <value>结束</value>
+    <comment>End</comment>
+  </data>
+  <data name="ItemMobilePlanDetailPeriodStartDate" xml:space="preserve">
+    <value>开始</value>
+    <comment>Start</comment>
+  </data>
+  <data name="ItemMobilePlanDetailPlanDescription" xml:space="preserve">
+    <value>服务</value>
+    <comment>Services</comment>
+  </data>
+  <data name="ItemMobilePlanDetailRecontractEligibilityDate" xml:space="preserve">
+    <value>续约日期</value>
+    <comment>Recontract Date</comment>
+  </data>
+  <data name="ItemMobilePlanDetailRemark" xml:space="preserve">
+    <value>备注</value>
+    <comment>Remark</comment>
+  </data>
+  <data name="ItemMobilePlanDetailSimCardNumber" xml:space="preserve">
+    <value>SIM 卡号码</value>
+    <comment>SIM Card No</comment>
+  </data>
+  <data name="ItemMobilePlanDetailStatus" xml:space="preserve">
+    <value>状态</value>
+    <comment>Status</comment>
+  </data>
+  <data name="ItemMobilePlanValueadded" xml:space="preserve">
+    <value>附加服务</value>
+    <comment>Value Added Service</comment>
+  </data>
+  <data name="ItemMobilePlanValueAddedCode" xml:space="preserve">
+    <value>服务</value>
+    <comment>Services</comment>
+  </data>
+  <data name="ItemMobilePlanValueAddedPeriodEndDate" xml:space="preserve">
+    <value>结束</value>
+    <comment>End</comment>
+  </data>
+  <data name="ItemMobilePlanValueAddedPeriodStartDate" xml:space="preserve">
+    <value>开始</value>
+    <comment>Start</comment>
+  </data>
+  <data name="ScreenItemCarParkAudit" xml:space="preserve">
+    <value>项目停车场信息审计</value>
+    <comment>Item Car Park Information Audit</comment>
+  </data>
+  <data name="ScreenItemCarParkBrowse" xml:space="preserve">
+    <value>停车位列表</value>
+    <comment>Item Car Park Information List</comment>
+  </data>
+  <data name="ScreenItemCarParkEntry" xml:space="preserve">
+    <value>项目停车场信息输入</value>
+    <comment>Item Car Park Information Entry</comment>
+  </data>
+  <data name="ItemCarParkDescription" xml:space="preserve">
+    <value>停车场</value>
+    <comment>Car Park</comment>
+  </data>
+  <data name="ItemCarParkDetail" xml:space="preserve">
+    <value>备用车</value>
+    <comment>Alternate Car</comment>
+  </data>
+  <data name="ItemCarParkDetailCarPlateNo" xml:space="preserve">
+    <value>车牌号码</value>
+    <comment>Car Plate#</comment>
+  </data>
+  <data name="ItemCarParkDetailIUCode" xml:space="preserve">
+    <value>IU#</value>
+    <comment>IU#</comment>
+  </data>
+  <data name="ItemCarParkDetailPeriodEndDate" xml:space="preserve">
+    <value>结束日期</value>
+    <comment>End Date</comment>
+  </data>
+  <data name="ItemCarParkDetailPeriodStartDate" xml:space="preserve">
+    <value>开始日期</value>
+    <comment>Start Date</comment>
+  </data>
+  <data name="ItemCarParkDetailRemark" xml:space="preserve">
+    <value>备注</value>
+    <comment>Remark</comment>
+  </data>
+  <data name="ItemCarParkPeriodEndDate" xml:space="preserve">
+    <value>结束日期</value>
+    <comment>End Date</comment>
+  </data>
+  <data name="ItemCarParkPeriodStartDate" xml:space="preserve">
+    <value>开始日期</value>
+    <comment>Start Date</comment>
+  </data>
+  <data name="ItemCarParkRemark" xml:space="preserve">
+    <value>备注</value>
+    <comment>Remark</comment>
+  </data>
+  <data name="ItemCarParkStatus" xml:space="preserve">
+    <value>状态</value>
+    <comment>Status</comment>
+  </data>
+  <data name="ItemCorporateCardBank" xml:space="preserve">
+    <value>银行</value>
+    <comment>Bank</comment>
+  </data>
+  <data name="ItemCorporateCardCardholderName" xml:space="preserve">
+    <value>持卡人姓名</value>
+    <comment>Cardholder Name</comment>
+  </data>
+  <data name="ItemCorporateCardCardNo" xml:space="preserve">
+    <value>卡号</value>
+    <comment>Card No</comment>
+  </data>
+  <data name="ItemCorporateCardCardType" xml:space="preserve">
+    <value>卡类型</value>
+    <comment>Card Type</comment>
+  </data>
+  <data name="ItemCorporateCardCode" xml:space="preserve">
+    <value>代码</value>
+    <comment>Code</comment>
+  </data>
+  <data name="ItemCorporateCardCompany" xml:space="preserve">
+    <value>公司</value>
+    <comment>Company</comment>
+  </data>
+  <data name="ItemCorporateCardExpiryDate" xml:space="preserve">
+    <value>有效日期</value>
+    <comment>Expiry Date</comment>
+  </data>
+  <data name="ScreenItemCorporateCardAudit" xml:space="preserve">
+    <value>项目公司卡信息审计</value>
+    <comment>Item Corporate Card Information Audit</comment>
+  </data>
+  <data name="ScreenItemCorporateCardBrowse" xml:space="preserve">
+    <value>公司信用卡列表</value>
+    <comment>Item Corporate Card Information List</comment>
+  </data>
+  <data name="ItemCorporateCardCreditLimit" xml:space="preserve">
+    <value>信用额度</value>
+    <comment>Credit Limit</comment>
+  </data>
+  <data name="ItemCorporateCardCurrency" xml:space="preserve">
+    <value>货币</value>
+    <comment>Currency</comment>
+  </data>
+  <data name="ItemCorporateCardDescription" xml:space="preserve">
+    <value>公司卡</value>
+    <comment>Corporate Card</comment>
+  </data>
+  <data name="ItemCorporateCardDisplayedName" xml:space="preserve">
+    <value>信用卡显示的名字</value>
+    <comment>Name Displayed in Card</comment>
+  </data>
+  <data name="ItemCorporateCardRemark" xml:space="preserve">
+    <value>备注</value>
+    <comment>Remark</comment>
+  </data>
+  <data name="ItemCorporateCardStatus" xml:space="preserve">
+    <value>状态</value>
+    <comment>Status</comment>
+  </data>
+  <data name="ScreenItemCorporateCardEntry" xml:space="preserve">
+    <value>项目公司卡信息输入</value>
+    <comment>Item Corporate Card Information Entry</comment>
+  </data>
+  <data name="ItemInfo" xml:space="preserve">
+    <value>项目说明</value>
+    <comment>Item Info</comment>
+  </data>
+  <data name="SelectAsset" xml:space="preserve">
+    <value>选择项目</value>
+    <comment>Select Asset</comment>
+  </data>
+  <data name="CommentedByReviewer" xml:space="preserve">
+    <value>审核人评论</value>
+    <comment>Commented By Reviewer</comment>
+  </data>
+  <data name="ScreenIssuedItemReport" xml:space="preserve">
+    <value>已发布的项目报告(实际的项目)</value>
+    <comment>Issued Item Report (Physical Item)</comment>
+  </data>
+  <data name="ScreenUserSystemAccessReport" xml:space="preserve">
+    <value>用户系统访问报告</value>
+    <comment>User System Access Report</comment>
+  </data>
+  <data name="ScreenBankTokenReport" xml:space="preserve">
+    <value>银行网银盾报告</value>
+    <comment>Bank Token Report</comment>
+  </data>
+  <data name="DefaultValueAdded" xml:space="preserve">
+    <value>设为默认</value>
+    <comment>Set as Default</comment>
+  </data>
+  <data name="ScreenBankTokenEntityGroupAudit" xml:space="preserve">
+    <value>主银行网银盾实体集团审计</value>
+    <comment>Master Bank Token Entity Group Audit</comment>
+  </data>
+  <data name="ScreenBankTokenEntityGroupBrowse" xml:space="preserve">
+    <value>主银行网银盾实体组列表</value>
+    <comment>Master Bank Token Entity Group List</comment>
+  </data>
+  <data name="ScreenBankTokenEntityGroupEntry" xml:space="preserve">
+    <value>主银行网银盾实体组条目</value>
+    <comment>Master Bank Token Entity Group Entry</comment>
+  </data>
+  <data name="ScreenItemBankTokenAudit" xml:space="preserve">
+    <value>银行网银盾信息审计</value>
+    <comment>Bank Token Information Audit</comment>
+  </data>
+  <data name="ScreenItemBankTokenBrowse" xml:space="preserve">
+    <value>银行网银盾列表</value>
+    <comment>Bank Token Information List</comment>
+  </data>
+  <data name="ScreenItemBankTokenEntry" xml:space="preserve">
+    <value>银行网银盾输入</value>
+    <comment>Bank Token Information Entry</comment>
+  </data>
+  <data name="ScreenMasterBankTokenAccessRightBrowse" xml:space="preserve">
+    <value>银行网银盾(访问权限)列表</value>
+    <comment>Bank Token (Access Rights) Information List</comment>
+  </data>
+  <data name="ScreenMasterBankTokenAccessRightEntry" xml:space="preserve">
+    <value>银行网银盾(访问权限)输入</value>
+    <comment>Bank Token (Access Rights) Information Entry</comment>
+  </data>
+  <data name="ScreenMasterBankTokenBankAudit" xml:space="preserve">
+    <value>银行网银盾(银行)审计</value>
+    <comment>Bank Token (Bank) Information Audit</comment>
+  </data>
+  <data name="ScreenMasterBankTokenBankBrowse" xml:space="preserve">
+    <value>银行网银盾(银行)列表</value>
+    <comment>Bank Token (Bank) Information List</comment>
+  </data>
+  <data name="ScreenMasterBankTokenBankEntry" xml:space="preserve">
+    <value>银行网银盾(银行)输入</value>
+    <comment>Bank Token (Bank) Information Entry</comment>
+  </data>
+  <data name="ScreenMasterBankTokenEntityAudit" xml:space="preserve">
+    <value>银行网银盾(公司)审计</value>
+    <comment>Bank Token (Company) Information Audit</comment>
+  </data>
+  <data name="ScreenMasterBankTokenEntityBrowse" xml:space="preserve">
+    <value>银行网银盾(公司)列表</value>
+    <comment>Bank Token (Company) Information List</comment>
+  </data>
+  <data name="ScreenMasterBankTokenEntityEntry" xml:space="preserve">
+    <value>银行网银盾(公司)输入</value>
+    <comment>Bank Token (Company) Information Entry</comment>
+  </data>
+  <data name="ScreenMasterBankTokenAccessRightAudit" xml:space="preserve">
+    <value>银行网银盾(访问权限)审计</value>
+    <comment>Bank Token (Access Rights) Information Audit</comment>
+  </data>
+  <data name="Bank" xml:space="preserve">
+    <value>银行</value>
+    <comment>Bank</comment>
+  </data>
+  <data name="Entity" xml:space="preserve">
+    <value>实体</value>
+    <comment>Entity</comment>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>所在地</value>
+    <comment>Location</comment>
+  </data>
+  <data name="ScreenMasterBankTokenEntityGroupBrowse" xml:space="preserve">
+    <value>银行网银盾(银行)列表</value>
+    <comment>Bank Token (Group ID) Information List</comment>
+  </data>
+  <data name="ScreenMasterBankTokenEntityGroupEntry" xml:space="preserve">
+    <value>银行网银盾(集团公司)输入</value>
+    <comment>Bank Token (Group ID) Information Entry</comment>
+  </data>
+  <data name="ScreenMasterBankTokenEntityGroupAudit" xml:space="preserve">
+    <value>银行网银盾(集团公司)审计</value>
+    <comment>Bank Token (Group ID) Information Audit</comment>
+  </data>
+  <data name="MasterBankTokenEntityGroupDescription" xml:space="preserve">
+    <value>组合 ID</value>
+    <comment>Group ID</comment>
+  </data>
+  <data name="MasterBankTokenEntityGroupDetail" xml:space="preserve">
+    <value>银行组合资料</value>
+    <comment>Bank Group Details</comment>
+  </data>
+  <data name="CompanySettings" xml:space="preserve">
+    <value>公司设置</value>
+    <comment>Company Settings</comment>
+  </data>
+  <data name="SerialNo" xml:space="preserve">
+    <value>序列号</value>
+    <comment>Serial No</comment>
+  </data>
+  <data name="ItemBankTokenDescription" xml:space="preserve">
+    <value>银行网银盾</value>
+    <comment>Bank Token</comment>
+  </data>
+  <data name="DID" xml:space="preserve">
+    <value>电话直拨号码</value>
+    <comment>DID</comment>
+  </data>
+  <data name="TelephoneNumberSelectionBrowse" xml:space="preserve">
+    <value>电话分机列表</value>
+    <comment>Telephone Extension List</comment>
+  </data>
+  <data name="ScreenTelephoneNumberAudit" xml:space="preserve">
+    <value>电话号码分机审计</value>
+    <comment>Telephone Number Extension Audit</comment>
+  </data>
+  <data name="ScreenTelephoneNumberEntry" xml:space="preserve">
+    <value>电话号码分机输入</value>
+    <comment>Telephone Number Extension Entry</comment>
+  </data>
+  <data name="HandoverDetails" xml:space="preserve">
+    <value>处理申请细节</value>
+    <comment>Process Request Details</comment>
+  </data>
+  <data name="ItemRequiredDate" xml:space="preserve">
+    <value>项目要求日期</value>
+    <comment>Item Required Date</comment>
+  </data>
+  <data name="PurchaseFormPrintedDate" xml:space="preserve">
+    <value>采购表单打印日期</value>
+    <comment>Purchase Form Printed Date</comment>
+  </data>
+  <data name="UnlockPurchaseForm" xml:space="preserve">
+    <value>解锁采购表格</value>
+    <comment>Unlock Purchase Form</comment>
+  </data>
+  <data name="PrintPurchaseForm" xml:space="preserve">
+    <value>打印采购表格</value>
+    <comment>Print Purchase Form</comment>
+  </data>
+  <data name="BankToken" xml:space="preserve">
+    <value>银行网银盾</value>
+    <comment>Bank Token</comment>
+  </data>
+  <data name="BankTokenGroupSelectionBrowse" xml:space="preserve">
+    <value>银行令牌集团信息</value>
+    <comment>Bank Token Group Information</comment>
+  </data>
+  <data name="CompanyGroup" xml:space="preserve">
+    <value>集团公司</value>
+    <comment>Company Group</comment>
+  </data>
+  <data name="ScreenRequestFulfillmentBrowse" xml:space="preserve">
+    <value>执行项目申请列表</value>
+    <comment>Item Request Fulfillment List</comment>
+  </data>
+  <data name="BankName" xml:space="preserve">
+    <value>银行名称</value>
+    <comment>Bank Name</comment>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>角色</value>
+    <comment>Role</comment>
+  </data>
+  <data name="Assign" xml:space="preserve">
+    <value>分配</value>
+    <comment>Assign</comment>
+  </data>
+  <data name="RequestAction" xml:space="preserve">
+    <value>申请行动</value>
+    <comment>Request Action</comment>
+  </data>
+  <data name="ButtonGrantUAMAccess" xml:space="preserve">
+    <value>准许UAM 访问</value>
+    <comment>Grant UAM Access</comment>
+  </data>
+  <data name="RevokeUAMAccess" xml:space="preserve">
+    <value>撤消UAM访问</value>
+    <comment>Revoke UAM Access</comment>
+  </data>
+  <data name="NewAccess" xml:space="preserve">
+    <value>新访问</value>
+    <comment>New Access</comment>
+  </data>
+  <data name="PreviousAccess" xml:space="preserve">
+    <value>先前的访问</value>
+    <comment>Previous Access</comment>
+  </data>
+  <data name="PasswordType" xml:space="preserve">
+    <value>Password Type</value>
+    <comment>Password Type</comment>
+  </data>
+  <data name="AppOwnerApprove" xml:space="preserve">
+    <value>账户启动</value>
+    <comment>Account Activation </comment>
+  </data>
+  <data name="AppOwnerReject" xml:space="preserve">
+    <value>账户启动拒批</value>
+    <comment>Account Activation Rejected</comment>
+  </data>
+  <data name="HODAppOwnerApprove" xml:space="preserve">
+    <value>部门负责人批准账户启动</value>
+    <comment>HOD Approve &amp; Account Activation</comment>
+  </data>
+  <data name="HODApprove" xml:space="preserve">
+    <value>部门负责人批准</value>
+    <comment>HOD Approve</comment>
+  </data>
+  <data name="HODReject" xml:space="preserve">
+    <value>部门负责人拒批</value>
+    <comment>HOD Reject</comment>
+  </data>
+  <data name="HODTopMgtApprove" xml:space="preserve">
+    <value>部门负责人及高层管理批准</value>
+    <comment>HOD &amp; Top Management Approve</comment>
+  </data>
+  <data name="ItemProviderCSApprove" xml:space="preserve">
+    <value>项目提供（公司秘书）批准</value>
+    <comment>Item Provider (Corp Sec) Approve</comment>
+  </data>
+  <data name="ItemProviderCSReject" xml:space="preserve">
+    <value>项目提供（公司秘书）拒批</value>
+    <comment>Item Provider (Corp Sec) Reject</comment>
+  </data>
+  <data name="ItemProviderHRApprove" xml:space="preserve">
+    <value>项目提供（HR）批准</value>
+    <comment>Item Provider (HR) Approve</comment>
+  </data>
+  <data name="ItemProviderHRReject" xml:space="preserve">
+    <value>项目提供（HR）拒批</value>
+    <comment>Item Provider (HR) Reject</comment>
+  </data>
+  <data name="ItemProviderITApprove" xml:space="preserve">
+    <value>项目提供（IT）批准</value>
+    <comment>Item Provider (IT) Approve</comment>
+  </data>
+  <data name="ItemProviderITReject" xml:space="preserve">
+    <value>项目提供 (IT) 拒批</value>
+    <comment>Item Provider (IT) Reject</comment>
+  </data>
+  <data name="RequestorCancel" xml:space="preserve">
+    <value>申请人取消</value>
+    <comment>Requestor Cancel</comment>
+  </data>
+  <data name="RequestorSave" xml:space="preserve">
+    <value>申请人保存</value>
+    <comment>Requestor Save</comment>
+  </data>
+  <data name="RequestorSubmit" xml:space="preserve">
+    <value>申请人提交</value>
+    <comment>Requestor Submit</comment>
+  </data>
+  <data name="TopMgtApprove" xml:space="preserve">
+    <value>高层管理批准</value>
+    <comment>Top Management Approve</comment>
+  </data>
+  <data name="TopMgtReject" xml:space="preserve">
+    <value>高层管理拒绝</value>
+    <comment>Top Management Reject</comment>
+  </data>
+  <data name="ActionBy" xml:space="preserve">
+    <value>执行人</value>
+    <comment>Action By</comment>
+  </data>
+  <data name="ScreenApprovalHistoryBrowse" xml:space="preserve">
+    <value>批准历史记录列表</value>
+    <comment>Approval History List</comment>
+  </data>
+  <data name="ScreenApprovalHistoryReport" xml:space="preserve">
+    <value>申请流程报告</value>
+    <comment>Request Flow Report</comment>
+  </data>
+  <data name="ApproverHODInfo" xml:space="preserve">
+    <value>部门负责人审批信息</value>
+    <comment>HOD Approval Information</comment>
+  </data>
+  <data name="ScreenProcessRequestBrowse" xml:space="preserve">
+    <value>处理申请列表</value>
+    <comment>Process Request List</comment>
+  </data>
+  <data name="ScreenProcessRequestEntry" xml:space="preserve">
+    <value>流程申请输入</value>
+    <comment>Process Request Entry</comment>
+  </data>
+  <data name="ScreenRequestSystemEntry" xml:space="preserve">
+    <value>申请系统输入</value>
+    <comment>Create System Request</comment>
+  </data>
+  <data name="Application" xml:space="preserve">
+    <value>系统</value>
+    <comment>Application</comment>
+  </data>
+  <data name="ButtonCreateRequest" xml:space="preserve">
+    <value>创建申请</value>
+    <comment>Create Request</comment>
+  </data>
+  <data name="RequestStatus" xml:space="preserve">
+    <value>申请状态</value>
+    <comment>Request Status</comment>
+  </data>
+  <data name="CreateItemRequest" xml:space="preserve">
+    <value>创建项目申请</value>
+    <comment>Create Item Request</comment>
+  </data>
+  <data name="CreateSystemRequest" xml:space="preserve">
+    <value>申请系统输入</value>
+    <comment>Create System Request</comment>
+  </data>
+  <data name="ViewFulfilledRequest" xml:space="preserve">
+    <value>查看完成/取消申请</value>
+    <comment>View Completed/Cancelled Request</comment>
+  </data>
+  <data name="ViewModifyPendingRequest" xml:space="preserve">
+    <value>查看/修改待批准申请</value>
+    <comment>View/Modify Pending Request</comment>
+  </data>
+  <data name="ApprovedDate" xml:space="preserve">
+    <value>批准日期</value>
+    <comment>Approved Date</comment>
+  </data>
+  <data name="ItemProviderAppName" xml:space="preserve">
+    <value>项目供应/系统名称</value>
+    <comment>Item Type / Application Name</comment>
+  </data>
+  <data name="RequestCategory" xml:space="preserve">
+    <value>申请类别</value>
+    <comment>Request Category</comment>
+  </data>
+  <data name="RequestDate" xml:space="preserve">
+    <value>申请日期</value>
+    <comment>Request Date</comment>
+  </data>
+  <data name="AppOwner" xml:space="preserve">
+    <value>系统负责人</value>
+    <comment>Application Owner</comment>
+  </data>
+  <data name="ItemProviderApprove" xml:space="preserve">
+    <value>项目提供审查完成</value>
+    <comment>Item Provider Review Done</comment>
+  </data>
+  <data name="ButtonSetupAccessRights" xml:space="preserve">
+    <value>继续设置访问权限</value>
+    <comment>Continue Setup Access Rights</comment>
+  </data>
+  <data name="ItemCorporateCardIssuanceDate" xml:space="preserve">
+    <value>发行日期</value>
+    <comment>Issue Date</comment>
+  </data>
+  <data name="ApproveReject" xml:space="preserve">
+    <value>批准/拒批</value>
+    <comment>Approve/Reject</comment>
+  </data>
+  <data name="HandoverInformation" xml:space="preserve">
+    <value>交接资料</value>
+    <comment>Handover Information</comment>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>已取消</value>
+    <comment>Cancelled</comment>
+  </data>
+  <data name="RequestCompleted" xml:space="preserve">
+    <value>申请已完成</value>
+    <comment>Request Completed</comment>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>行动</value>
+    <comment>Action</comment>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>系统名称</value>
+    <comment>Application Name</comment>
+  </data>
+  <data name="HandoverDone" xml:space="preserve">
+    <value>交接已完成</value>
+    <comment>Handover Completed</comment>
+  </data>
+  <data name="RequestRefNo" xml:space="preserve">
+    <value>申请编号</value>
+    <comment>Request Ref No</comment>
+  </data>
+  <data name="HandoverCS" xml:space="preserve">
+    <value>移交公司秘书项目</value>
+    <comment>Handover Corporate Secretary Item</comment>
+  </data>
+  <data name="HandoverDeleted" xml:space="preserve">
+    <value>交接被取消</value>
+    <comment>Handover is cancelled</comment>
+  </data>
+  <data name="HandoverHR" xml:space="preserve">
+    <value>交接行政项目</value>
+    <comment>Handover Admin Item</comment>
+  </data>
+  <data name="HandoverIT" xml:space="preserve">
+    <value>交接IT项目</value>
+    <comment>Handover IT Item</comment>
+  </data>
+  <data name="ApprovedRejectedList" xml:space="preserve">
+    <value>已批准/拒批列表</value>
+    <comment>Approved/Rejected List</comment>
+  </data>
+  <data name="PendingApproval" xml:space="preserve">
+    <value>待批准</value>
+    <comment>Pending Approval</comment>
+  </data>
+  <data name="ButtonSaveAsDraft" xml:space="preserve">
+    <value>储存为草稿</value>
+    <comment>Save as Draft</comment>
+  </data>
+  <data name="ButtonSubmit" xml:space="preserve">
+    <value>提交</value>
+    <comment>Submit</comment>
+  </data>
+  <data name="ApprovedRejectedDate" xml:space="preserve">
+    <value>批准/拒绝日期</value>
+    <comment>Approved/Rejected Date</comment>
+  </data>
+  <data name="AliasName" xml:space="preserve">
+    <value>别名</value>
+    <comment>Alias Name</comment>
+  </data>
+  <data name="BankAccountName" xml:space="preserve">
+    <value>银行帐户姓名</value>
+    <comment>Bank Account Name</comment>
+  </data>
+  <data name="ExitClearanceProcess" xml:space="preserve">
+    <value>离职流程状态</value>
+    <comment>Clearance Process</comment>
+  </data>
+  <data name="ScreenItemReport" xml:space="preserve">
+    <value>项目报告</value>
+    <comment>Item Report</comment>
+  </data>
+  <data name="ViewRejectedRequest" xml:space="preserve">
+    <value>查看拒批申请</value>
+    <comment>View Rejected Request</comment>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>已批准</value>
+    <comment>Approved</comment>
+  </data>
+  <data name="ButtonViewRequestFlow" xml:space="preserve">
+    <value>查看申请流程</value>
+    <comment>View Request Flow</comment>
+  </data>
+  <data name="RequestFlow" xml:space="preserve">
+    <value>申请流程</value>
+    <comment>Request Flow</comment>
+  </data>
+  <data name="ScreenEmployeeItemReport" xml:space="preserve">
+    <value>员工项目报告</value>
+    <comment>Employee Item Report</comment>
+  </data>
+  <data name="RequestCancelled" xml:space="preserve">
+    <value>申请取消</value>
+    <comment>Request Cancelled</comment>
+  </data>
+  <data name="AutoCreatedRequest" xml:space="preserve">
+    <value>自动创建</value>
+    <comment>Auto Created</comment>
+  </data>
+  <data name="HowToCreateItemRequest" xml:space="preserve">
+    <value>如何申请项目</value>
+    <comment>How to Create Item Request</comment>
+  </data>
+  <data name="HowToCreateSystemRequest" xml:space="preserve">
+    <value>如何申请系统</value>
+    <comment>How to Create System Request</comment>
+  </data>
+  <data name="HowToViewCompleted" xml:space="preserve">
+    <value>如何查看已完成或取消的申请</value>
+    <comment>How to View Completed Request</comment>
+  </data>
+  <data name="HowToViewPendingRequest" xml:space="preserve">
+    <value>如何查看待批申请</value>
+    <comment>How to View Pending Request</comment>
+  </data>
+  <data name="EmailPassord" xml:space="preserve">
+    <value>邮箱密码</value>
+    <comment>Email Password</comment>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>语言</value>
+    <comment>Language</comment>
+  </data>
+  <data name="UserAccessManagement" xml:space="preserve">
+    <value>用户访问管理</value>
+    <comment>User Access Management</comment>
+  </data>
+  <data name="_Select" xml:space="preserve">
+    <value>选择</value>
+    <comment>Select</comment>
+  </data>
+  <data name="EmailAccount" xml:space="preserve">
+    <value>电子邮箱</value>
+    <comment>Email Account</comment>
+  </data>
+  <data name="ButtonAddNewRequest" xml:space="preserve">
+    <value>添加新申请</value>
+    <comment>Add New Request</comment>
+  </data>
+  <data name="ButtonShowIssuedItem" xml:space="preserve">
+    <value>显示已签发项目</value>
+    <comment>Show Issued Item</comment>
+  </data>
+  <data name="ButtonPrintPreview" xml:space="preserve">
+    <value>打印预览</value>
+    <comment>Print Preview</comment>
+  </data>
+  <data name="ButtonSummarySystemRequest" xml:space="preserve">
+    <value>总结系统申请</value>
+    <comment>Summary System Request</comment>
+  </data>
+  <data name="EmployeeStatus" xml:space="preserve">
+    <value>雇员状态</value>
+    <comment>Employee Status</comment>
+  </data>
+  <data name="ExistingAccessGranted" xml:space="preserve">
+    <value>现有的准许访问</value>
+    <comment>Existing Access Granted:</comment>
+  </data>
+  <data name="OutstandingAccessRequested" xml:space="preserve">
+    <value>未完成的访问申请</value>
+    <comment>Outstanding Access Requested</comment>
+  </data>
+  <data name="AdminItem" xml:space="preserve">
+    <value>Admin 项目</value>
+    <comment>Admin Item</comment>
+  </data>
+  <data name="CorporateSecretaryItem" xml:space="preserve">
+    <value>公司秘书项目</value>
+    <comment>Corporate Secretary Item</comment>
+  </data>
+  <data name="ITItem" xml:space="preserve">
+    <value>IT项目</value>
+    <comment>IT Item</comment>
+  </data>
+  <data name="SystemName" xml:space="preserve">
+    <value>系统名称</value>
+    <comment>System Name</comment>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>系统</value>
+    <comment>System</comment>
+  </data>
+  <data name="SystemCode" xml:space="preserve">
+    <value>系统代码</value>
+    <comment>System Code</comment>
+  </data>
+  <data name="RequestSysNo" xml:space="preserve">
+    <value>申请系统编号</value>
+    <comment>Request Sys No</comment>
+  </data>
+  <data name="IssuedDate" xml:space="preserve">
+    <value>签发日期</value>
+    <comment>Issued Date</comment>
+  </data>
+  <data name="ReturnDate" xml:space="preserve">
+    <value>归还日期</value>
+    <comment>Return Date</comment>
+  </data>
+  <data name="UpdateDate" xml:space="preserve">
+    <value>更新日期</value>
+    <comment>Update Date</comment>
+  </data>
+  <data name="ButtonAddNewEmployee" xml:space="preserve">
+    <value>添新员工</value>
+    <comment>Add New Employee</comment>
+  </data>
+  <data name="ButtonCancelTransferDepartment" xml:space="preserve">
+    <value>取消部门转换</value>
+    <comment>Cancel Transfer Department</comment>
+  </data>
+  <data name="ButtonDeleteTransferDepartment" xml:space="preserve">
+    <value>删除部门转换</value>
+    <comment>Delete Transfer Department</comment>
+  </data>
+  <data name="ButtonEditTransferDepartment" xml:space="preserve">
+    <value>编辑部门转换</value>
+    <comment>Edit Transfer Department</comment>
+  </data>
+  <data name="ButtonSaveTransferDepartment" xml:space="preserve">
+    <value>储存部门转换</value>
+    <comment>Save Transfer Department</comment>
+  </data>
+  <data name="ButtonTransferDepartment" xml:space="preserve">
+    <value>转换部门</value>
+    <comment>Transfer Department</comment>
+  </data>
+  <data name="ButtonItemRequest" xml:space="preserve">
+    <value>申请项目</value>
+    <comment>Item Request</comment>
+  </data>
+  <data name="ButtonPrintItemList" xml:space="preserve">
+    <value>打印项目列表</value>
+    <comment>Print Item List</comment>
+  </data>
+  <data name="ButtonPrintSystemList" xml:space="preserve">
+    <value>打印系统列表</value>
+    <comment>Print System List</comment>
+  </data>
+  <data name="ButtonSystemRequest" xml:space="preserve">
+    <value>申请系统</value>
+    <comment>System Request</comment>
+  </data>
+  <data name="ButtonApprove" xml:space="preserve">
+    <value>批准</value>
+    <comment>Approve</comment>
+  </data>
+  <data name="ButtonReject" xml:space="preserve">
+    <value>拒批</value>
+    <comment>Reject</comment>
+  </data>
+  <data name="HowToDoExitClearance" xml:space="preserve">
+    <value>申请离职流程</value>
+    <comment>How to do Exit Clearance</comment>
+  </data>
+  <data name="HowToViewApprovedRejectedList" xml:space="preserve">
+    <value>如何查看已批准/拒绝列表</value>
+    <comment>How to View Approved / Rejected List</comment>
+  </data>
+  <data name="ButtonHelp" xml:space="preserve">
+    <value>帮助</value>
+    <comment>Help</comment>
+  </data>
+  <data name="GroupBy" xml:space="preserve">
+    <value>按…分组</value>
+    <comment>Group By</comment>
+  </data>
+  <data name="ButtonExportToExcel" xml:space="preserve">
+    <value>导出至Excel</value>
+    <comment>Export to Excel</comment>
+  </data>
+  <data name="ButtonNo" xml:space="preserve">
+    <value>没有</value>
+    <comment>No</comment>
+  </data>
+  <data name="ButtonYes" xml:space="preserve">
+    <value>是</value>
+    <comment>Yes</comment>
+  </data>
+  <data name="DraftRejectedRequest" xml:space="preserve">
+    <value>草稿/被拒申请</value>
+    <comment>Draft/Rejected Request</comment>
+  </data>
+  <data name="ItemsToRevoke" xml:space="preserve">
+    <value>项目撤销</value>
+    <comment>Items to Revoke</comment>
+  </data>
+  <data name="ListofIssuedItems" xml:space="preserve">
+    <value>已签发项目清单</value>
+    <comment>List of Issued Items</comment>
+  </data>
+  <data name="NewItemsToRequest" xml:space="preserve">
+    <value>新项目的请求</value>
+    <comment>New Items to Request</comment>
+  </data>
+  <data name="ButtonReviewWithComment" xml:space="preserve">
+    <value>审核及评论</value>
+    <comment>Review With Comment</comment>
+  </data>
+  <data name="ButtonReviewWithoutComment" xml:space="preserve">
+    <value>审核无评论</value>
+    <comment>Review Without Comment</comment>
+  </data>
+  <data name="ReviewedBy" xml:space="preserve">
+    <value>由…审核</value>
+    <comment>Reviewed By</comment>
+  </data>
+  <data name="ReviewedDate" xml:space="preserve">
+    <value>审查日期</value>
+    <comment>Reviewed Date</comment>
+  </data>
+  <data name="ReviewStatus" xml:space="preserve">
+    <value>审查状态</value>
+    <comment>Review Status</comment>
+  </data>
+  <data name="ItemType" xml:space="preserve">
+    <value>项目类型</value>
+    <comment>Item Type</comment>
+  </data>
+  <data name="EmailNotification" xml:space="preserve">
+    <value>电子邮件通知</value>
+    <comment>Email Notification</comment>
+  </data>
+  <data name="MultipleRole" xml:space="preserve">
+    <value>多角色</value>
+    <comment>Multiple Role</comment>
+  </data>
+  <data name="RequestEffectiveDate" xml:space="preserve">
+    <value>申请生效日期</value>
+    <comment>Request Effective Date</comment>
+  </data>
+  <data name="FlowStatus" xml:space="preserve">
+    <value>流程状态</value>
+    <comment>Flow Status</comment>
+  </data>
+  <data name="DeactivateUser" xml:space="preserve">
+    <value>使无效</value>
+    <comment>Deactivate</comment>
+  </data>
+  <data name="HeadofDepartmentReplacement" xml:space="preserve">
+    <value>部门负责人（替代）</value>
+    <comment>Head of Department (Replacement)</comment>
+  </data>
+  <data name="IssueDate" xml:space="preserve">
+    <value>签发日期</value>
+    <comment>Issue Date</comment>
+  </data>
+  <data name="Qty" xml:space="preserve">
+    <value>数量</value>
+    <comment>Qty</comment>
+  </data>
+  <data name="ItemListReport" xml:space="preserve">
+    <value>项目列表报告</value>
+    <comment>Item List Report</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No.</value>
+    <comment>No.</comment>
+  </data>
+  <data name="TelephoneExtensionList" xml:space="preserve">
+    <value>电话分机列表</value>
+    <comment>Telephone Extension List</comment>
+  </data>
+  <data name="AccountNo" xml:space="preserve">
+    <value>账户编号</value>
+    <comment>Account No</comment>
+  </data>
+  <data name="ActionDate" xml:space="preserve">
+    <value>行动日期</value>
+    <comment>Action Date</comment>
+  </data>
+  <data name="HandoverBy" xml:space="preserve">
+    <value>通过切换</value>
+    <comment>Handover By</comment>
+  </data>
+  <data name="HandoverFormNo" xml:space="preserve">
+    <value>切换形态无</value>
+    <comment>Handover Form No</comment>
+  </data>
+  <data name="ItemHandoverForm" xml:space="preserve">
+    <value>项目交接表格</value>
+    <comment>Item Handover Form</comment>
+  </data>
+  <data name="ItemRemarks" xml:space="preserve">
+    <value>项目备注</value>
+    <comment>Item Remarks</comment>
+  </data>
+  <data name="IUCode" xml:space="preserve">
+    <value>IU代码</value>
+    <comment>*IU Code</comment>
+  </data>
+  <data name="Provider" xml:space="preserve">
+    <value>供应</value>
+    <comment>Provider</comment>
+  </data>
+  <data name="Remark" xml:space="preserve">
+    <value>备注</value>
+    <comment>Remark</comment>
+  </data>
+  <data name="Services" xml:space="preserve">
+    <value>服务</value>
+    <comment>Services</comment>
+  </data>
+  <data name="StatusRemarks" xml:space="preserve">
+    <value>状态备注</value>
+    <comment>Status Remarks</comment>
+  </data>
+  <data name="AccessInformation" xml:space="preserve">
+    <value>访问信息</value>
+    <comment>Access Information</comment>
+  </data>
+  <data name="ApplicationName" xml:space="preserve">
+    <value>系统名称</value>
+    <comment>Application Name</comment>
+  </data>
+  <data name="ApplicationOwner" xml:space="preserve">
+    <value>系统负责人</value>
+    <comment>Application Owner</comment>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>电子邮件地址</value>
+    <comment>Email Address</comment>
+  </data>
+  <data name="RequestBy" xml:space="preserve">
+    <value>申请人</value>
+    <comment>Request By</comment>
+  </data>
+  <data name="RequestNumber" xml:space="preserve">
+    <value>请求编号</value>
+    <comment>Request Number</comment>
+  </data>
+  <data name="CheckItem" xml:space="preserve">
+    <value>代码</value>
+    <comment>Check Item</comment>
+  </data>
+  <data name="Director" xml:space="preserve">
+    <value>导向器</value>
+    <comment>Director</comment>
+  </data>
+  <data name="ExistingUserAccessRights" xml:space="preserve">
+    <value>现有的用户访问权限</value>
+    <comment>Existing User Access Rights</comment>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>名字</value>
+    <comment>Name</comment>
+  </data>
+  <data name="NewUserAccessRights" xml:space="preserve">
+    <value>新用户访问权限</value>
+    <comment>New User Access Rights</comment>
+  </data>
+  <data name="ClickApprove" xml:space="preserve">
+    <value>点击这里批准请求</value>
+    <comment>Click here to Approve request</comment>
+  </data>
+  <data name="ClickReject" xml:space="preserve">
+    <value>点击这里拒绝请求</value>
+    <comment>Click here to Reject request</comment>
+  </data>
+  <data name="RequestInformation" xml:space="preserve">
+    <value>索取信息</value>
+    <comment>Request Information</comment>
+  </data>
+  <data name="SystemDescription" xml:space="preserve">
+    <value>系统描述</value>
+    <comment>System Description</comment>
+  </data>
+  <data name="CorpSecApprove" xml:space="preserve">
+    <value>公司秘书批准</value>
+    <comment>Corp. Sec. Approve</comment>
+  </data>
+  <data name="HODCorpSecApprove" xml:space="preserve">
+    <value>部门负责人及公司秘书批准</value>
+    <comment>HOD &amp; Corp. Sec. Approve</comment>
+  </data>
+  <data name="CorpSecReject" xml:space="preserve">
+    <value>公司秘书拒批</value>
+    <comment>Corp. Sec. Reject</comment>
+  </data>
+  <data name="Designation" xml:space="preserve">
+    <value>职位</value>
+    <comment>Designation</comment>
+  </data>
+  <data name="IT" xml:space="preserve">
+    <value>IT</value>
+    <comment>IT</comment>
+  </data>
+  <data name="_Optional" xml:space="preserve">
+    <value>非强制的</value>
+  </data>
+  <data name="BankAccessCode" xml:space="preserve">
+    <value>银行接入码</value>
+    <comment>Bank Access Code</comment>
+  </data>
+  <data name="BankLocation" xml:space="preserve">
+    <value>银行地点</value>
+    <comment>Bank Location</comment>
+  </data>
+  <data name="ButtonAddNewBankToken" xml:space="preserve">
+    <value>添加银行网银盾</value>
+  </data>
+  <data name="HowToDoItemReview" xml:space="preserve">
+    <value>如何进行项目审查</value>
+  </data>
+  <data name="HowToDoModifyHandoverItem" xml:space="preserve">
+    <value>如何修改移交项目</value>
+  </data>
+  <data name="HowToDoProcessRequest" xml:space="preserve">
+    <value>如何进行申请流程</value>
+  </data>
+  <data name="HowToIssueRecontractMobilePhone" xml:space="preserve">
+    <value>如何发布续签合约移动电话</value>
+  </data>
+  <data name="HowToTransferDepartment" xml:space="preserve">
+    <value>如何转换部门</value>
+    <comment>How to transfer department</comment>
+  </data>
+  <data name="HowToUpdateEmailAndADAccount" xml:space="preserve">
+    <value>如何更新 Email 及 AD户口</value>
+    <comment>How to update Email and AD Account</comment>
+  </data>
+  <data name="HowToUpdateExtensionNumber" xml:space="preserve">
+    <value>如何更新分机号码</value>
+    <comment>How to update extension number</comment>
+  </data>
+  <data name="ReportStatus" xml:space="preserve">
+    <value>报告状态</value>
+    <comment>Report Status</comment>
+  </data>
+  <data name="ScreenRequestLostEntry" xml:space="preserve">
+    <value>丢失/损害项目输入</value>
+    <comment>Lost/ Damaged Item Entry</comment>
+  </data>
+  <data name="TokenNumber" xml:space="preserve">
+    <value>网银盾编号</value>
+  </data>
+  <data name="ScreenMasterBankTokenBankLocationAudit" xml:space="preserve">
+    <value>银行(国家) 审计</value>
+    <comment>Bank Token (Location) Information Audit</comment>
+  </data>
+  <data name="ScreenMasterBankTokenBankLocationBrowse" xml:space="preserve">
+    <value>银行网银盾(地点)列表</value>
+    <comment>Bank Token (Location) Information List</comment>
+  </data>
+  <data name="ScreenMasterBankTokenBankLocationEntry" xml:space="preserve">
+    <value>银行(国家) 输入</value>
+    <comment>Bank Token (Location) Information Entry</comment>
+  </data>
+  <data name="ScreenRequestLostAcknowledgement" xml:space="preserve">
+    <value>确认丢失/损坏项目</value>
+    <comment>Lost/ Damaged Acknowledgement</comment>
+  </data>
+  <data name="ScreenRequestLostView" xml:space="preserve">
+    <value>查看丢失/损坏项目</value>
+    <comment>View Lost/ Damaged Item</comment>
+  </data>
+  <data name="BankTokenCompanyList" xml:space="preserve">
+    <value>显示在银行网银盾</value>
+    <comment>Bank Token Company List</comment>
+  </data>
+  <data name="EmployeeCompanyList" xml:space="preserve">
+    <value>显示在雇员资料处</value>
+    <comment>Employee Company List</comment>
+  </data>
+  <data name="B" xml:space="preserve">
+    <value>银行网银盾</value>
+    <comment>Bank Token</comment>
+  </data>
+  <data name="C" xml:space="preserve">
+    <value>IT/Admin/公司秘书项目</value>
+    <comment>IT/Admin/Corp. Sec. Item</comment>
+  </data>
+  <data name="ButtonSetAsClear" xml:space="preserve">
+    <value>设为清除</value>
+    <comment>Set As Clear</comment>
+  </data>
+  <data name="CheckList" xml:space="preserve">
+    <value>清单</value>
+    <comment>Check List</comment>
+  </data>
+  <data name="DeleteItemTitle" xml:space="preserve">
+    <value>此操作将取消您的项目请求 IT/管理/公司秘书项目.是否要删除此记录？</value>
+    <comment>This action will cancel your item(s) request in IT/Admin/Corporate Secretary. Do you want to delete this record?</comment>
+  </data>
+  <data name="RequestedItem" xml:space="preserve">
+    <value>请求的项目</value>
+    <comment>Requested Item</comment>
+  </data>
+  <data name="RequestedItemRevoke" xml:space="preserve">
+    <value>要求的项目（撤销）</value>
+    <comment>Requested Item (to revoke)</comment>
+  </data>
+  <data name="HandoverItems" xml:space="preserve">
+    <value>交接项目</value>
+    <comment>Handover Items</comment>
+  </data>
+  <data name="NewEmployeeNoRequest" xml:space="preserve">
+    <value>没有任何申请的新员工</value>
+    <comment>New Employee with no request raised yet</comment>
+  </data>
+  <data name="EffectiveDateDisableUser" xml:space="preserve">
+    <value>禁用帐户的生效日期</value>
+    <comment>Effective Date For Disable Account(s)</comment>
+  </data>
+  <data name="HandoverItemStatus" xml:space="preserve">
+    <value>交接项目状态</value>
+    <comment>Handover Item Status</comment>
+  </data>
+  <data name="_To" xml:space="preserve">
+    <value>至</value>
+    <comment>To</comment>
+  </data>
+  <data name="BankTokenGroupSelection" xml:space="preserve">
+    <value>选择银行网银盾组合</value>
+    <comment>Bank Token Group Selection</comment>
+  </data>
+  <data name="BankTokenRequestDetails" xml:space="preserve">
+    <value>银行网银盾申请资料</value>
+    <comment>Bank Token Request Details</comment>
+  </data>
+  <data name="BankTokenSerialNo" xml:space="preserve">
+    <value>网银盾编号</value>
+    <comment>Bank Token Serial No</comment>
+  </data>
+  <data name="ButtonContinue" xml:space="preserve">
+    <value>继续</value>
+    <comment>Continue</comment>
+  </data>
+  <data name="ButtonSelectBankToken" xml:space="preserve">
+    <value>选择银行网银盾</value>
+    <comment>Add Bank Token</comment>
+  </data>
+  <data name="CurrentAccess" xml:space="preserve">
+    <value>现有脚色</value>
+    <comment>Current Access</comment>
+  </data>
+  <data name="Damaged" xml:space="preserve">
+    <value>损坏</value>
+    <comment>Damaged</comment>
+  </data>
+  <data name="ExistingBankToken" xml:space="preserve">
+    <value>现有的银行网银盾</value>
+    <comment>Existing Bank Token</comment>
+  </data>
+  <data name="FilterbyDepartment" xml:space="preserve">
+    <value>按部门筛选</value>
+    <comment>Filter by Department</comment>
+  </data>
+  <data name="Lost" xml:space="preserve">
+    <value>遗失</value>
+    <comment>Lost</comment>
+  </data>
+  <data name="Preparer" xml:space="preserve">
+    <value>操作员</value>
+    <comment>Preparer</comment>
+  </data>
+  <data name="RelatedCompanySetting" xml:space="preserve">
+    <value>相关的公司设置</value>
+    <comment>Related Company Setting</comment>
+  </data>
+  <data name="Viewer" xml:space="preserve">
+    <value>查询员</value>
+    <comment>Viewer</comment>
+  </data>
+  <data name="AdminItemRequest" xml:space="preserve">
+    <value>Admin 项目</value>
+    <comment>Admin Item Request</comment>
+  </data>
+  <data name="ButtonModify" xml:space="preserve">
+    <value>修改</value>
+    <comment>Modify</comment>
+  </data>
+  <data name="ButtonModifyAccess" xml:space="preserve">
+    <value>修改访问</value>
+    <comment>Modify Access</comment>
+  </data>
+  <data name="ButtonModifyAdmin" xml:space="preserve">
+    <value>修改管理员</value>
+    <comment>Modify Admin</comment>
+  </data>
+  <data name="ButtonNewAccess" xml:space="preserve">
+    <value>新访问</value>
+    <comment>New Access</comment>
+  </data>
+  <data name="ButtonNewAdmin" xml:space="preserve">
+    <value>新管理员</value>
+    <comment>New Admin</comment>
+  </data>
+  <data name="ButtonView" xml:space="preserve">
+    <value>查看</value>
+    <comment>View</comment>
+  </data>
+  <data name="CorpSecItemRequest" xml:space="preserve">
+    <value>公司秘书项目申请</value>
+    <comment>Corp Secretary Item Request</comment>
+  </data>
+  <data name="EmployeeDetails" xml:space="preserve">
+    <value>雇员资料</value>
+    <comment>Employee Details</comment>
+  </data>
+  <data name="ExistingAccess" xml:space="preserve">
+    <value>现有访问</value>
+    <comment>Existing Access</comment>
+  </data>
+  <data name="ITItemRequest" xml:space="preserve">
+    <value>IT 项目</value>
+    <comment>IT Item Request</comment>
+  </data>
+  <data name="ModfiyAccess" xml:space="preserve">
+    <value>修改访问</value>
+    <comment>Modify Access</comment>
+  </data>
+  <data name="ModifyAdmin" xml:space="preserve">
+    <value>修改管理员</value>
+    <comment>Modify Admin</comment>
+  </data>
+  <data name="NewAdmin" xml:space="preserve">
+    <value>新管理员</value>
+    <comment>New Admin</comment>
+  </data>
+  <data name="SystemAccess" xml:space="preserve">
+    <value>系统访问</value>
+    <comment>System Access</comment>
+  </data>
+  <data name="TransferDate" xml:space="preserve">
+    <value>转换部门日期</value>
+    <comment>Transfer Date</comment>
+  </data>
+  <data name="HowtoCreateBankTokenRequest" xml:space="preserve">
+    <value>如何创建银行网银盾申请</value>
+    <comment>How to Create Bank Token Request</comment>
+  </data>
+  <data name="ButtonPrintClearanceReport" xml:space="preserve">
+    <value>打印离职清单报告</value>
+    <comment>Print Clearance Report</comment>
+  </data>
+  <data name="EnableResignationEmail" xml:space="preserve">
+    <value>发送离职电邮</value>
+    <comment>Enable Resignation Email</comment>
+  </data>
+  <data name="Administrator" xml:space="preserve">
+    <value>管理员</value>
+    <comment>Administrator</comment>
+  </data>
+  <data name="GroupID" xml:space="preserve">
+    <value>组合 ID</value>
+    <comment>Group ID</comment>
+  </data>
+  <data name="ButtonAddNewPlanDetail" xml:space="preserve">
+    <value>添新计划说明</value>
+    <comment>Add New Plan Detail</comment>
+  </data>
+  <data name="ButtonAddNewValueAddedService" xml:space="preserve">
+    <value>添新附加服务</value>
+    <comment>Add New Mobile Value Added Service</comment>
+  </data>
+  <data name="ItemApprovalManager" xml:space="preserve">
+    <value>项目审批经理</value>
+    <comment>Item Approval Manager</comment>
+  </data>
+  <data name="RequestFilter" xml:space="preserve">
+    <value>筛选申请</value>
+    <comment>Request Filter</comment>
+  </data>
+  <data name="ButtonAddNewGroupDetails" xml:space="preserve">
+    <value>添新组合</value>
+    <comment>Add New Group Details</comment>
+  </data>
+  <data name="ButtonDeactivate" xml:space="preserve">
+    <value>使无效</value>
+    <comment>Deactivate</comment>
+  </data>
+  <data name="ButtonReactivate" xml:space="preserve">
+    <value>恢复有效</value>
+    <comment>Reactivate</comment>
+  </data>
+  <data name="ButtonRemove" xml:space="preserve">
+    <value>删除</value>
+    <comment>Remove</comment>
+  </data>
+  <data name="IssuedTo" xml:space="preserve">
+    <value>发给</value>
+    <comment>Issued To</comment>
+  </data>
+  <data name="ScreenBankTokenDept" xml:space="preserve">
+    <value>银行网银盾部门设置</value>
+    <comment>Bank Token Department Setup</comment>
+  </data>
+  <data name="ButtonPrintHandoverForm" xml:space="preserve">
+    <value>打印交接表格</value>
+    <comment>Print Handover Form</comment>
+  </data>
+  <data name="ButtonUserGroup" xml:space="preserve">
+    <value>用户组</value>
+    <comment>User Group</comment>
+  </data>
+  <data name="ButtonViewRequest" xml:space="preserve">
+    <value>查看申请</value>
+    <comment>View Request</comment>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>清除</value>
+    <comment>Clear</comment>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>完成</value>
+    <comment>Done</comment>
+  </data>
+  <data name="Employee" xml:space="preserve">
+    <value>雇员</value>
+    <comment>Employee</comment>
+  </data>
+  <data name="ItemDetails" xml:space="preserve">
+    <value>项目说明</value>
+    <comment>Item Details</comment>
+  </data>
+  <data name="TransferDept" xml:space="preserve">
+    <value>部门转换</value>
+    <comment>Transfer Department</comment>
+  </data>
+  <data name="RoleDetails" xml:space="preserve">
+    <value>角色说明</value>
+    <comment>Role Details</comment>
+  </data>
+  <data name="Acknowledged" xml:space="preserve">
+    <value>已确认</value>
+    <comment>Acknowledged</comment>
+  </data>
+  <data name="Creation" xml:space="preserve">
+    <value>创建</value>
+    <comment>Creation</comment>
+  </data>
+  <data name="Deletion" xml:space="preserve">
+    <value>删除</value>
+    <comment>Deletion</comment>
+  </data>
+  <data name="Grant" xml:space="preserve">
+    <value>准许</value>
+    <comment>grant</comment>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>撤消</value>
+    <comment>revoke</comment>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>更新</value>
+    <comment>Update</comment>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>更新</value>
+    <comment>Updated</comment>
+  </data>
+  <data name="By" xml:space="preserve">
+    <value>由</value>
+    <comment>By</comment>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>审核</value>
+    <comment>Review</comment>
+  </data>
+  <data name="ButtonAccessRights" xml:space="preserve">
+    <value>访问权限</value>
+    <comment>Access Rights</comment>
+  </data>
+  <data name="ButtonForm" xml:space="preserve">
+    <value>表格</value>
+    <comment>Form</comment>
+  </data>
+  <data name="CreateUAMAccount" xml:space="preserve">
+    <value>Create UAM Account</value>
+    <comment>Create UAM Account</comment>
+  </data>
+  <data name="ButtonStop" xml:space="preserve">
+    <value>终止</value>
+    <comment>Stop</comment>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>创建</value>
+    <comment>Created</comment>
+  </data>
+  <data name="CurrentDepartment" xml:space="preserve">
+    <value>原部门</value>
+    <comment>Current Department</comment>
+  </data>
+  <data name="NewDepartment" xml:space="preserve">
+    <value>新部门</value>
+    <comment>New Department</comment>
+  </data>
+  <data name="UAMInstance" xml:space="preserve">
+    <value>UAM Instance</value>
+    <comment>UAM Instance</comment>
+  </data>
+  <data name="UAMAccess" xml:space="preserve">
+    <value>UAM Access</value>
+    <comment>UAM Access</comment>
+  </data>
+  <data name="BeneficiaryName" xml:space="preserve">
+    <value>Beneficiary Name</value>
+    <comment>Beneficiary Name</comment>
+  </data>
+  <data name="DepartmentDesc" xml:space="preserve">
+    <value>Department Desc</value>
+    <comment>Department Desc</comment>
+  </data>
+  <data name="HireDate" xml:space="preserve">
+    <value>Hire Date</value>
+    <comment>Hire Date</comment>
+  </data>
+  <data name="HODName" xml:space="preserve">
+    <value>HOD Name</value>
+    <comment>HOD Name</comment>
+  </data>
+  <data name="LastDate" xml:space="preserve">
+    <value>Last Date</value>
+    <comment>Last Date</comment>
+  </data>
+  <data name="PositionDesc" xml:space="preserve">
+    <value>Position Desc</value>
+    <comment>Position Desc</comment>
+  </data>
+  <data name="ReportingToName" xml:space="preserve">
+    <value>Reporting To Name</value>
+    <comment>Reporting To Name</comment>
+  </data>
+  <data name="PositionTypeDesc" xml:space="preserve">
+    <value>UAM Access</value>
+    <comment>UAM Access</comment>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>After</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Before</value>
+  </data>
+  <data name="Field" xml:space="preserve">
+    <value>Field</value>
+  </data>
+</root>

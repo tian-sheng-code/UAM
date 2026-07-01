@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GetEmailLink">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:ArrayOfString" />
+            <s:element minOccurs="0" maxOccurs="1" name="values" type="tns:ArrayOfString" />
+            <s:element minOccurs="0" maxOccurs="1" name="applicationID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cutoffdate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="header" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="footer" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="transtype" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="subject" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="labelPrefix" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfString">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="string" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetEmailLinkResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetEmailLinkResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEmailLinkWithEmailKey">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:ArrayOfString" />
+            <s:element minOccurs="0" maxOccurs="1" name="values" type="tns:ArrayOfString" />
+            <s:element minOccurs="0" maxOccurs="1" name="applicationID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cutoffdate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="header" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="footer" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="transtype" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="subject" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="labelPrefix" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEmailLinkWithEmailKeyResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetEmailLinkWithEmailKeyResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEmailLinkNew">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Parameters" type="tns:ArrayOfString" />
+            <s:element minOccurs="0" maxOccurs="1" name="values" type="tns:ArrayOfString" />
+            <s:element minOccurs="0" maxOccurs="1" name="applicationID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cutoffdate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="header" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="footer" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="transtype" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="subject" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="labelPrefix" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="emailKey" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEmailLinkNewResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetEmailLinkNewResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CancelEmailNotification">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="applicationID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="emailKey" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CancelEmailNotificationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CancelEmailNotificationResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetEmailLinkSoapIn">
+    <wsdl:part name="parameters" element="tns:GetEmailLink" />
+  </wsdl:message>
+  <wsdl:message name="GetEmailLinkSoapOut">
+    <wsdl:part name="parameters" element="tns:GetEmailLinkResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetEmailLinkWithEmailKeySoapIn">
+    <wsdl:part name="parameters" element="tns:GetEmailLinkWithEmailKey" />
+  </wsdl:message>
+  <wsdl:message name="GetEmailLinkWithEmailKeySoapOut">
+    <wsdl:part name="parameters" element="tns:GetEmailLinkWithEmailKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetEmailLinkNewSoapIn">
+    <wsdl:part name="parameters" element="tns:GetEmailLinkNew" />
+  </wsdl:message>
+  <wsdl:message name="GetEmailLinkNewSoapOut">
+    <wsdl:part name="parameters" element="tns:GetEmailLinkNewResponse" />
+  </wsdl:message>
+  <wsdl:message name="CancelEmailNotificationSoapIn">
+    <wsdl:part name="parameters" element="tns:CancelEmailNotification" />
+  </wsdl:message>
+  <wsdl:message name="CancelEmailNotificationSoapOut">
+    <wsdl:part name="parameters" element="tns:CancelEmailNotificationResponse" />
+  </wsdl:message>
+  <wsdl:portType name="EPSServiceSoap">
+    <wsdl:operation name="GetEmailLink">
+      <wsdl:input message="tns:GetEmailLinkSoapIn" />
+      <wsdl:output message="tns:GetEmailLinkSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEmailLinkWithEmailKey">
+      <wsdl:input message="tns:GetEmailLinkWithEmailKeySoapIn" />
+      <wsdl:output message="tns:GetEmailLinkWithEmailKeySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEmailLink">
+      <wsdl:input name="GetEmailLinkNew" message="tns:GetEmailLinkNewSoapIn" />
+      <wsdl:output name="GetEmailLinkNew" message="tns:GetEmailLinkNewSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CancelEmailNotification">
+      <wsdl:input message="tns:CancelEmailNotificationSoapIn" />
+      <wsdl:output message="tns:CancelEmailNotificationSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="EPSServiceSoap" type="tns:EPSServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetEmailLink">
+      <soap:operation soapAction="http://tempuri.org/GetEmailLink" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEmailLinkWithEmailKey">
+      <soap:operation soapAction="http://tempuri.org/GetEmailLinkWithEmailKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEmailLink">
+      <soap:operation soapAction="http://tempuri.org/GetEmailLinkNew" style="document" />
+      <wsdl:input name="GetEmailLinkNew">
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output name="GetEmailLinkNew">
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancelEmailNotification">
+      <soap:operation soapAction="http://tempuri.org/CancelEmailNotification" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="EPSServiceSoap12" type="tns:EPSServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetEmailLink">
+      <soap12:operation soapAction="http://tempuri.org/GetEmailLink" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEmailLinkWithEmailKey">
+      <soap12:operation soapAction="http://tempuri.org/GetEmailLinkWithEmailKey" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEmailLink">
+      <soap12:operation soapAction="http://tempuri.org/GetEmailLinkNew" style="document" />
+      <wsdl:input name="GetEmailLinkNew">
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output name="GetEmailLinkNew">
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancelEmailNotification">
+      <soap12:operation soapAction="http://tempuri.org/CancelEmailNotification" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="EPSService">
+    <wsdl:port name="EPSServiceSoap" binding="tns:EPSServiceSoap">
+      <soap:address location="http://192.168.71.18/eps/webservice/epsservice.asmx" />
+    </wsdl:port>
+    <wsdl:port name="EPSServiceSoap12" binding="tns:EPSServiceSoap12">
+      <soap12:address location="http://192.168.71.18/eps/webservice/epsservice.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

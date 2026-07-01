@@ -1,0 +1,265 @@
+<%@ Master Language="VB" CodeBehind="CommonMasterPage.master.vb" Inherits="CommonMasterPage" %>
+
+<%@ Register Src="~/controls/MasterMenuTop.ascx" TagName="MasterMenuTop" TagPrefix="UserDefined" %>
+<%@ Register Src="~/controls/ShowPopup.ascx" TagName="ShowPopup" TagPrefix="UserDefined" %>
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head runat="server">
+
+
+
+    <title>System Name</title>
+
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="~/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+
+    <link href="~/css/basic.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/color-theme-1.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/style4.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/textbox.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/button.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/grid.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/panel.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/menu.css?v=2" rel="stylesheet" type="text/css" />
+    <link href="~/css/calendar.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/autocomplete.css" rel="stylesheet" type="text/css" />
+    <link href="~/css/jquery-ui-1.13.2.custom.min.css" rel="stylesheet" type="text/css" />
+
+    <script type="text/javascript" src="js/jquery-3.6.3.min.js"></script>
+    <script type="text/javascript" src="js/popper.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+
+
+    <script type="text/javascript" src="scripts/jquery-ui-1.13.2.custom.min.js"></script>
+
+    <script type="text/javascript" src="scripts/jquery.noty.packaged.min.js"></script>
+    <script type="text/javascript" src="scripts/jquery.validate.js"></script>
+    <script type="text/javascript" src="scripts/common.js"></script>
+    <%-- <script type = "text/javascript" src="/Scripts/getlocaldate.js"></script>--%>
+
+        <script type="text/javascript">
+            function scrollToErr() {
+
+                window.addEventListener('load', function () {
+                    if ($('.custom-cssTextBoxError:visible').length) {
+                        $('html, body').animate({
+                            scrollTop: $('.custom-cssTextBoxError:visible').offset().top
+                        }, 2000);
+                    }
+                })    
+            }
+        </script>
+</head>
+
+<body style="margin: 0px; padding: 0; left: 0; top: 0;">
+
+    <div class="master-overlay">
+        <div class="overlay__inner">
+            <div class="overlay__content"><span class="spinner"></span></div>
+        </div>
+    </div>
+
+    <center>
+        <form id="frmMaster" runat="server" defaultbutton="btnDummyDefault" style="width: 100%;">
+
+
+
+            <%-- Header / Logo --%>
+            <%--        <div style="position:fixed;width:100%;background-color:white; margin-top :0px;margin-left :0px;border :none ; z-index:2 ;">  
+      
+     
+       </div> --%>
+            <asp:HiddenField ID="csrfToken" runat="server" />
+            <UserDefined:MasterMenuTop ID="mnuMasterMenuTop" runat="server" />
+            <asp:Button ID="btnDummyDefault" runat="server" Style="display: none" />
+
+
+
+            <div id="cssPageWrapper">
+
+
+
+                <asp:Panel runat="server" ID="pnlContent" class="cssContent">
+                    <asp:ContentPlaceHolder ID="cphBody" runat="server" />
+                </asp:Panel>
+            </div>
+
+            <%-- Footer --%>
+            <div id="cssFooter">
+
+                <asp:ContentPlaceHolder ID="cphFooter" runat="server">
+                    <asp:Literal runat="server" ID="litFooterCopyright" Text="Copyright 2015" /><br />
+                    <br />
+                </asp:ContentPlaceHolder>
+
+            </div>
+
+            <%-- Others --%>
+            <UserDefined:ShowPopup ID="popShowPopup" runat="server" />
+
+            <div id="divLockPanel" class="LockOff"></div>
+
+        </form>
+    </center>
+
+
+
+    <script type="text/javascript">
+
+        function overlay(p) {
+
+            if (p == "show") {
+                $(".master-overlay").show();
+            } else {
+                $(".master-overlay").hide();
+            }
+                     
+        }
+
+        function datepicker_config() {
+            $('input.datetimepicker').datepicker({
+                beforeShow: function (i) {
+                    if ($(this).prop('readonly')) {
+                        e.preventDefault();
+                        e.stopImmediatePropagation();
+                        return false;
+                    }
+
+                    setTimeout(function () {
+                        var buttonPane = $('.ui-datepicker-buttonpane');
+                        var todayBtn = buttonPane.find('.ui-datepicker-current');
+                        var clearBtn = $('<button type="button" class="ui-datepicker-clear ui-state-default ui-priority-primary ui-corner-all">Clear</button>');
+                        clearBtn.insertBefore(todayBtn);
+                    }, 1);
+                },
+                changeMonth: true,
+                changeYear: true,
+                //format: "MM-dd-yyyy",
+                dateFormat: 'dd-M-yy',
+                showButtonPanel: true,
+                autoHide: true,
+                onClose: function (dateText, inst) {
+                    if (!$(inst.input).hasClass('clearDate')) {
+                        var selectedYear = $("#ui-datepicker-div .ui-datepicker-year :selected").val();
+                        var selectedMonth = $("#ui-datepicker-div .ui-datepicker-month :selected").val();
+
+                        var currentDate = $(this).datepicker('getDate') || new Date();
+
+                        currentDate.setFullYear(selectedYear);
+                        currentDate.setMonth(selectedMonth);
+
+                        $(this).datepicker('setDate', currentDate);
+
+                    } else {
+                        $(this).datepicker('setDate', null);
+                    }
+
+                    $(inst.input).removeClass('clearDate');
+
+                }
+            });
+
+            $('input.datetimepicker_mmyy').datepicker({
+                beforeShow: function (i) {
+                    if ($(this).prop('readonly')) {
+                        e.preventDefault();
+                        e.stopImmediatePropagation();
+                        return false;
+                    }
+
+                    setTimeout(function () {
+                        var buttonPane = $('.ui-datepicker-buttonpane');
+                        var todayBtn = buttonPane.find('.ui-datepicker-current');
+                        var clearBtn = $('<button type="button" class="ui-datepicker-clear ui-state-default ui-priority-primary ui-corner-all">Clear</button>');
+                        clearBtn.insertBefore(todayBtn);
+                    }, 1);
+                },
+                changeMonth: true,
+                changeYear: true,
+                //format: "MM-dd-yyyy",
+                dateFormat: 'M-yy',
+                todayBtn: "linked",
+                showButtonPanel: true,
+                autoHide: true,
+                onClose: function (dateText, inst) {
+                    if (!$(inst.input).hasClass('clearDate')) {
+                        var selectedYear = $("#ui-datepicker-div .ui-datepicker-year :selected").val();
+                        var selectedMonth = $("#ui-datepicker-div .ui-datepicker-month :selected").val();
+
+                        var currentDate = $(this).datepicker('getDate') || new Date();
+
+                        currentDate.setFullYear(selectedYear);
+                        currentDate.setMonth(selectedMonth);
+
+                        $(this).datepicker('setDate', currentDate);
+
+                    } else {
+                        $(this).datepicker('setDate', null);
+                    }
+
+                    $(inst.input).removeClass('clearDate');
+
+                }
+            });
+
+       
+        }
+
+        // overcome jquery conflcit with ajax update panel
+        function pageLoad() {
+ 
+            $(function () {
+                datepicker_config();
+            });
+        }
+
+        $(function () {
+
+            window.onbeforeunload = confirmExit;
+            function confirmExit() {
+                overlay("show");
+            }
+
+            datepicker_config();
+
+            $("a.level2.dropdown.dynamic").each(function (index) {
+                $(this).click(function () {
+                    overlay("show");
+                });
+            });
+
+            $(document).on('click', "button.ui-datepicker-current", function () {
+                $.datepicker._curInst.input.datepicker('setDate', new Date());
+                $.datepicker._curInst.input.datepicker('hide'); 
+            });
+
+          
+            $(document).on('click', "button.ui-datepicker-clear", function () {
+                $.datepicker._curInst.input.addClass('clearDate'); 
+                $.datepicker._curInst.input.datepicker('hide'); 
+            });
+
+  
+        });
+        
+        function LockUnlockScreen() {
+            var str = '<%= Resources.Message.WaitMoment%>';
+            var div = document.getElementById("divLockPanel");
+            if (div) {
+                div.className = "LockOn";
+                div.innerHTML = str;
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>

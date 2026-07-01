@@ -1,0 +1,999 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessInformation" xml:space="preserve">
+    <value>ACCESS INFORMATION/系统访问资料</value>
+  </data>
+  <data name="AccessInformationAdmin" xml:space="preserve">
+    <value>ACCESS INFORMATION (ADMIN)/系统访问资料 (Admin)</value>
+  </data>
+  <data name="AccessInformationRequester" xml:space="preserve">
+    <value>ACCESS INFORMATION (REQUESTER)/系统访问资料 (申请人)</value>
+  </data>
+  <data name="AccessRight" xml:space="preserve">
+    <value>Access Right/访问权</value>
+  </data>
+  <data name="AccountNo" xml:space="preserve">
+    <value>Account No/账户编号</value>
+  </data>
+  <data name="AccountStatus" xml:space="preserve">
+    <value>Account Status/帐户状态</value>
+  </data>
+  <data name="AcknowledgementOfMobileDeviceSecurityPolicy" xml:space="preserve">
+    <value>ACKNOWLEDGEMENT OF MOBILE DEVICE SECURITY POLICY/移动设备安全政策确认书</value>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>Action/行动</value>
+  </data>
+  <data name="ActionBy" xml:space="preserve">
+    <value>Action By/执行人</value>
+  </data>
+  <data name="ActionDate" xml:space="preserve">
+    <value>Action Date/执行日期</value>
+  </data>
+  <data name="ActivatedByApplicationOwner" xml:space="preserve">
+    <value>Activated By Application Owner/激活通过应用程序所有者</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active/有效</value>
+  </data>
+  <data name="ADAccount" xml:space="preserve">
+    <value>AD Account/AD帐户</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Admin/管理员</value>
+  </data>
+  <data name="AdminItem" xml:space="preserve">
+    <value>Admin Item/Admin 项目:</value>
+  </data>
+  <data name="AliasName" xml:space="preserve">
+    <value>Alias Name/别名</value>
+  </data>
+  <data name="Application" xml:space="preserve">
+    <value>Application/系统</value>
+  </data>
+  <data name="ApplicationName" xml:space="preserve">
+    <value>ApplicationName/系统名称</value>
+  </data>
+  <data name="ApplicationOwner" xml:space="preserve">
+    <value>Application Owner/系统负责人</value>
+  </data>
+  <data name="ApprovalInformation" xml:space="preserve">
+    <value>APPROVAL INFORMATION/审批资料</value>
+  </data>
+  <data name="ApprovalOfficer" xml:space="preserve">
+    <value>Approval Officer</value>
+    <comment>User Role (keep 审批人员)</comment>
+  </data>
+  <data name="ApprovedByHOD" xml:space="preserve">
+    <value>Approved By HOD/部门负责人批准:</value>
+  </data>
+  <data name="ApprovedbyTopManagement" xml:space="preserve">
+    <value>Approved by Top Management/高层管理批准</value>
+  </data>
+  <data name="ApprovedviaUAMunderRequestNo" xml:space="preserve">
+    <value>Approved via UAM under Request No/经UAM批准(申请号码)</value>
+  </data>
+  <data name="ApproverOne" xml:space="preserve">
+    <value>Approver/审批者 1</value>
+  </data>
+  <data name="AuthorizedSignatureDate" xml:space="preserve">
+    <value>Authorized Signature &amp; Date/授权人签字及日期</value>
+  </data>
+  <data name="BankAccountName" xml:space="preserve">
+    <value>Bank Account Name/银行帐户姓名</value>
+  </data>
+  <data name="BankTokenReport" xml:space="preserve">
+    <value>Bank Token Report/银行网银盾报告</value>
+  </data>
+  <data name="BatchPrinting" xml:space="preserve">
+    <value>Batch Printing/批量打印</value>
+  </data>
+  <data name="Brokers" xml:space="preserve">
+    <value>Brokers/经纪人</value>
+  </data>
+  <data name="ByProcurementDept" xml:space="preserve">
+    <value>(by procurement dept/采购部门)</value>
+  </data>
+  <data name="CarParkList" xml:space="preserve">
+    <value>Car Park List/停车位列表</value>
+  </data>
+  <data name="CarPlateNo" xml:space="preserve">
+    <value>Car Plate No/车牌号码</value>
+  </data>
+  <data name="ClaimSurveyBy" xml:space="preserve">
+    <value>Claim Survey By/索赔调查人</value>
+  </data>
+  <data name="ClassofInsurance" xml:space="preserve">
+    <value>Class of Insurance/保险类别</value>
+  </data>
+  <data name="Company" xml:space="preserve">
+    <value>Company/公司</value>
+  </data>
+  <data name="COMPANYASSETITEMSRETURNED" xml:space="preserve">
+    <value>COMPANY ASSET/ITEMS RETURNED/归还项目</value>
+  </data>
+  <data name="CompanyGroup" xml:space="preserve">
+    <value>Company Group/集团公司</value>
+  </data>
+  <data name="CorporateSecretaryItem" xml:space="preserve">
+    <value>Corporate Secretary Item/公司秘书项目:</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date/日期</value>
+  </data>
+  <data name="DeactivateDate" xml:space="preserve">
+    <value>Deactivate Date/停用日期</value>
+  </data>
+  <data name="DeactivatedBy" xml:space="preserve">
+    <value>Deactivated By/执行人</value>
+  </data>
+  <data name="Declaration" xml:space="preserve">
+    <value>Declaration/声明</value>
+  </data>
+  <data name="DeclarationNote" xml:space="preserve">
+    <value>I undertake to keep the Mobile Phone in good and working condition and will indemnify the Company against all losses suffered by it in connection with or arising from my usage of the Mobile Phone or any damage caused thereto as a result of my negligence. I further undertake that upon the Company’s request or the termination of my employment with the Company whether voluntarily or involuntarily, I shall return the Mobile Phone in good working condition. &lt;br&gt;我会确保手机保持良好状态,并将承担所有因个人疏忽所造成的的遗失或损坏。如我离职或是被公司解除合约时,我会将保存良好的手机归还公司。</value>
+  </data>
+  <data name="Department" xml:space="preserve">
+    <value>Department/部门</value>
+  </data>
+  <data name="DepartmentGroup" xml:space="preserve">
+    <value>Department Group/部门组合</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description/说明</value>
+  </data>
+  <data name="DescriptionSpecificationHeader" xml:space="preserve">
+    <value>Description/Specification&lt;br&gt;说明 / 规格</value>
+  </data>
+  <data name="Designation" xml:space="preserve">
+    <value>Designation/职位</value>
+  </data>
+  <data name="DID" xml:space="preserve">
+    <value>DID/电话直拨号码</value>
+  </data>
+  <data name="DIDNo" xml:space="preserve">
+    <value>DID No/电话直拨号码</value>
+  </data>
+  <data name="EffectiveDate" xml:space="preserve">
+    <value>Effective Date/生效日期</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email/电子邮箱</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>Email Address/电子邮箱</value>
+  </data>
+  <data name="Employee" xml:space="preserve">
+    <value>Employee/雇员</value>
+  </data>
+  <data name="EmployeeAccessRightsClearanceReport" xml:space="preserve">
+    <value>Employee Access Rights Clearance Report&lt;br&gt;雇员访问权清单报告</value>
+  </data>
+  <data name="EmployeeExitClearanceForm" xml:space="preserve">
+    <value>Employee Exit Clearance Form/雇员离职清单表格</value>
+  </data>
+  <data name="EmployeeID" xml:space="preserve">
+    <value>Employee ID/雇员工号</value>
+  </data>
+  <data name="EmployeeIDNo" xml:space="preserve">
+    <value>Employee ID No/员工身份证号</value>
+  </data>
+  <data name="EmployeeInformation" xml:space="preserve">
+    <value>Employee Information/雇员资料</value>
+  </data>
+  <data name="EmployeeItemReport" xml:space="preserve">
+    <value>Employee Item Report/雇员项目报告</value>
+  </data>
+  <data name="EmployeeName" xml:space="preserve">
+    <value>Employee Name/雇员姓名</value>
+  </data>
+  <data name="EndDate" xml:space="preserve">
+    <value>End Date/结束日期</value>
+  </data>
+  <data name="ExistingAccessGranted" xml:space="preserve">
+    <value>Existing Access Granted/现有的已批准访问</value>
+  </data>
+  <data name="ExistingUserAccessRights" xml:space="preserve">
+    <value>Existing User Access Rights/现有用户访问权限</value>
+  </data>
+  <data name="ExitDeclarationNote" xml:space="preserve">
+    <value>I confirm that all items issued to me during the course of my employment have been returned and i authorise the Company to deduct from my pay whatever losses/damages that may have risen out of any omission or false statement made by me. I also confirm that I did not take any assets (source codes, software programs, hardware, documents, emails) of the company. Any clarification needed, I can be contacted at / 我确认我已归还服务期间公司发给我的所有物品. 如归还的物品因我个人的疏忽而遗失或有所损坏，或因我的声明不属实, 我授权公司从我的工资中扣除任何相关损失. 我也确认我没拿走公司任何资产 ( 源代码 , 软件, 硬件, 公司文件, 电子邮件等 ). 如需要澄清，我的联系电话是.
+
+mobile no/手机号码. _______________________ and/or email address/和/或电子邮件地址: ______________________________.</value>
+  </data>
+  <data name="Ext" xml:space="preserve">
+    <value>Ext/电话分机号码</value>
+  </data>
+  <data name="Floor" xml:space="preserve">
+    <value>Floor/楼层</value>
+  </data>
+  <data name="GroupDepartment" xml:space="preserve">
+    <value>Group Department/组合部门</value>
+  </data>
+  <data name="HandoverBy" xml:space="preserve">
+    <value>Handover By/交接人</value>
+  </data>
+  <data name="HandoverFormNo" xml:space="preserve">
+    <value>Handover Form No/交接表格号码</value>
+  </data>
+  <data name="HandoverItems" xml:space="preserve">
+    <value>Handover Items/交接项目</value>
+  </data>
+  <data name="HandoverRefNo" xml:space="preserve">
+    <value>Handover Ref No/交接编号</value>
+  </data>
+  <data name="HOD" xml:space="preserve">
+    <value>HOD/部门负责人</value>
+  </data>
+  <data name="HODApproval" xml:space="preserve">
+    <value>HOD Approval/部门负责人审批</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>Inactive/无效</value>
+  </data>
+  <data name="Insurance" xml:space="preserve">
+    <value>Insurance/保险</value>
+  </data>
+  <data name="InvoiceApprovalOfficer" xml:space="preserve">
+    <value>Invoice Approval Officer</value>
+    <comment>User Role (keep 发票审批官)</comment>
+  </data>
+  <data name="InvolveinContract" xml:space="preserve">
+    <value>Involve in Contract/参与合同</value>
+  </data>
+  <data name="InvolveinFDLoan" xml:space="preserve">
+    <value>Involve in FD/Loan/涉及到FD/贷款</value>
+    <comment>*</comment>
+  </data>
+  <data name="IssueDate" xml:space="preserve">
+    <value>Issue Date/签发日期</value>
+  </data>
+  <data name="IssuedDate" xml:space="preserve">
+    <value>Issued Date/签发日期</value>
+  </data>
+  <data name="IssuedItemReport" xml:space="preserve">
+    <value>Issued Item Report (Physical Item)/签发项目报告 (实际的项目)</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Item/项目</value>
+  </data>
+  <data name="ItemCategory" xml:space="preserve">
+    <value>Item Category/项目类别</value>
+    <comment>Show as Item 项目</comment>
+  </data>
+  <data name="ItemDescription" xml:space="preserve">
+    <value>Item Description/项目说明</value>
+  </data>
+  <data name="ItemHandoverForm" xml:space="preserve">
+    <value>Item Handover Form/项目交接表格</value>
+  </data>
+  <data name="ItemInfo" xml:space="preserve">
+    <value>Item Info&lt;br&gt;项目说明</value>
+  </data>
+  <data name="ItemListReport" xml:space="preserve">
+    <value>Item List Report/项目列表报告</value>
+  </data>
+  <data name="ItemRequestForm" xml:space="preserve">
+    <value>Item Request Form/项目申请表格</value>
+  </data>
+  <data name="ITItem" xml:space="preserve">
+    <value>IT Item/IT项目:</value>
+  </data>
+  <data name="IUCode" xml:space="preserve">
+    <value>IU Code/IU#</value>
+  </data>
+  <data name="JoinedDate" xml:space="preserve">
+    <value>Joined Date/入职日期</value>
+  </data>
+  <data name="LastUpdatedBy" xml:space="preserve">
+    <value>Last Updated By/最后更新人</value>
+  </data>
+  <data name="LastUpdatedDate" xml:space="preserve">
+    <value>Last Updated Date/最后更新日期</value>
+  </data>
+  <data name="LimitedAccess" xml:space="preserve">
+    <value>Limited Access/有限的访问权限</value>
+  </data>
+  <data name="LimitedAdmin" xml:space="preserve">
+    <value>Limited Admin/有限公司管理</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Location/地点</value>
+  </data>
+  <data name="ManagementApproval" xml:space="preserve">
+    <value>Management Approval/管理层批准</value>
+  </data>
+  <data name="MobilePlanList" xml:space="preserve">
+    <value>Mobile Plan List/移动计划列表</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name/姓名</value>
+  </data>
+  <data name="NewUserAccessRights" xml:space="preserve">
+    <value>New User Access Rights/新用户访问权</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No.</value>
+  </data>
+  <data name="NormalUser" xml:space="preserve">
+    <value>Normal User</value>
+    <comment>User Role (Keep 普通用户)</comment>
+  </data>
+  <data name="OfficialLastDate" xml:space="preserve">
+    <value>Official Last Date/官方最后工作日</value>
+  </data>
+  <data name="OtherComments" xml:space="preserve">
+    <value>Other comments (for example Detail Tech spec, budgeted amount, packing and delivery modes, etc)&lt;br&gt;其它注解 (例如技术规格资料, 预算金额,包装及发放形式) </value>
+  </data>
+  <data name="OutstandingAccessRequested" xml:space="preserve">
+    <value>Outstanding Access Requested/未完成的访问申请:</value>
+  </data>
+  <data name="PhysicalLastDate" xml:space="preserve">
+    <value>Physical Last Date/实际最后工作日</value>
+  </data>
+  <data name="PolicyACK" xml:space="preserve">
+    <value>I acknowledge receipt of the Mobile Device Security Policy ("MDSP") and understand that I am required to return the Mobile Device Policy upon termination of my Employment Contract whether voluntary or not.&lt;br&gt;我确认收到移动设备安全政策 ("MDSP") 并了解当我离职或是被公司解除合约时,我必须归还所有发放给我的移动设备政策。</value>
+  </data>
+  <data name="PolicyFive" xml:space="preserve">
+    <value>5. Employees should exercise due care and diligence in handling their company mobile device at all times. If any Company's mobile device is reported damaged or lost, a Mobile Device Damage/Lost Report is submitted by the employee concerned to HR Department, so that the phone service provider is notified immediately to bar usage of the phone number and account. The decision to replace damaged or lost company mobile phones is at the discretion of the Management on merits of each individual case.&lt;br&gt;雇员应该谨慎和认真处理公司的移动设备。 如果雇员遗失或损坏公司所发放的移动设备, 他/她必须向HR呈报移动设备损坏/遗失报告以便让HR立即通知电话服务提供商以关闭该电话号码帐号。 管理层将按个别案列决定是否更换遗失或损坏的移动设备。</value>
+  </data>
+  <data name="PolicyFour" xml:space="preserve">
+    <value>4. The Company mobile device is strictly to be used for Company related matters and not for personal use. Users will be expected to reimburse the Company for private/personal calls. &lt;br&gt; 公司的移动设备是严格限于用在与公作有相关的事项，并禁止用于私人用途。任何用于私人用途所导致的费用将会被公司向雇员索偿。</value>
+  </data>
+  <data name="PolicyOne" xml:space="preserve">
+    <value>1. The Company mobile device is provided primarily to enable the user to do their job, i.e. to keep the Company informed at the earliest opportunity of matters which it needs to know about and to be similarly contactable by the Company, or to contact customer/client when working away from base. Therefore, it is the user's responsibility to ensure that the mobile device is kept charged and switched on whilst on duty. &lt;br&gt; 公司移动设备主要是用于执行任务, 比如在最短的时间内通知公司任何重要事项以及让公司能够在需要时联系到你, 或者是让客户在工作地点以外的地方可以联系到你。 因此,雇员有责任在出勤时确保移动设备及时充电并保持开机状态。</value>
+  </data>
+  <data name="PolicyThree" xml:space="preserve">
+    <value>3. The SIM card from Company mobile device should not be placed into any other mobile device, unless to another Company issued mobile device. Neither should the camera facility be used for anything other than an emergency, e.g. company car accident where evidence may be required or any other work related matters.&lt;br&gt; 公司禁止雇员把发放的S IM卡用在其他移动设备, 其它公司移动设备除外。公司移动设备的照相机只允许在紧急情况下才能使用, 比如公司车发生交通事故，或其他与工作有相关事项.因需要提供证据或资料才可使用。</value>
+  </data>
+  <data name="PolicyTwo" xml:space="preserve">
+    <value>2. The use of the internet on Company mobule phones is strictly prohibited except to access Company emails and for other essential Company use. &lt;br&gt;除了访问公司电子邮件以及浏览其他与工作相关的网页, 雇员禁止用公司移动设备浏览无相关网页。</value>
+  </data>
+  <data name="PositionType" xml:space="preserve">
+    <value>Position Type/职位类型</value>
+  </data>
+  <data name="ProcurementDepartmentAcknowledgment" xml:space="preserve">
+    <value>PROCUREMENT DEPARTMENT ACKNOWLEDGMENT/采购部门确认</value>
+  </data>
+  <data name="Provider" xml:space="preserve">
+    <value>Provider/供应商</value>
+  </data>
+  <data name="PurchaseNote" xml:space="preserve">
+    <value>Note: for purchase more than S$100,000, two approval needed. &lt;br&gt;备注 :  申购金额如超过S $ 100,000 需要2层审批</value>
+  </data>
+  <data name="PurchaseRequestForm" xml:space="preserve">
+    <value>Purchase Request Form/采购申请表格</value>
+  </data>
+  <data name="Qty" xml:space="preserve">
+    <value>Qty/数量</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Quantity/数量</value>
+  </data>
+  <data name="ReceivedBy" xml:space="preserve">
+    <value>Received By/接收人</value>
+  </data>
+  <data name="ReceivedByDate" xml:space="preserve">
+    <value>Received By &amp; Date/接收人姓名及日期</value>
+  </data>
+  <data name="RecontractDate" xml:space="preserve">
+    <value>Recontract Date/续约日期</value>
+  </data>
+  <data name="RegulationList" xml:space="preserve">
+    <value>Further to the terms and conditions spelt out in the MDSP, I understand and will abide by the following regulations/除了MDSP所列明的条款和条件, 我理解并会遵守以下规定 :</value>
+  </data>
+  <data name="RelatedCompanySetting" xml:space="preserve">
+    <value>Related Company Setting/相关的公司设置</value>
+  </data>
+  <data name="Remark" xml:space="preserve">
+    <value>Remark/备注</value>
+  </data>
+  <data name="Remarks" xml:space="preserve">
+    <value>Remarks/备注</value>
+  </data>
+  <data name="ReportingTo" xml:space="preserve">
+    <value>Reporting To/直属上司</value>
+  </data>
+  <data name="RequestBy" xml:space="preserve">
+    <value>Request By/申请人</value>
+  </data>
+  <data name="RequestDate" xml:space="preserve">
+    <value>Request Date/申请日期</value>
+  </data>
+  <data name="RequestDetails" xml:space="preserve">
+    <value>Request Details/申请资料</value>
+  </data>
+  <data name="RequestedEffectiveDate" xml:space="preserve">
+    <value>Requested Effective Date/申请有效日期</value>
+  </data>
+  <data name="RequesterEffectiveDateHeader" xml:space="preserve">
+    <value>Requester Effective Date&lt;br&gt;申请有效日期</value>
+  </data>
+  <data name="RequestFlowReport" xml:space="preserve">
+    <value>Request Flow Report/申请流程报告</value>
+  </data>
+  <data name="RequestFormNo" xml:space="preserve">
+    <value>Request Form No/申请表格号码</value>
+  </data>
+  <data name="RequestFulfillment" xml:space="preserve">
+    <value>Request Fulfillment/执行项目申请</value>
+  </data>
+  <data name="RequestID" xml:space="preserve">
+    <value>Request ID/申请ID</value>
+  </data>
+  <data name="RequestNumber" xml:space="preserve">
+    <value>Request Number/申请编号</value>
+  </data>
+  <data name="RequestRefNo" xml:space="preserve">
+    <value>Request Ref No/申请编号</value>
+  </data>
+  <data name="RequestStatus" xml:space="preserve">
+    <value>Request Status/申请状态</value>
+  </data>
+  <data name="RequestType" xml:space="preserve">
+    <value>Request Type/申请类型</value>
+  </data>
+  <data name="ReturnDate" xml:space="preserve">
+    <value>Return Date/归还日期</value>
+  </data>
+  <data name="ReturnedByDate" xml:space="preserve">
+    <value>Returned By &amp; Date/归还人姓名及日期</value>
+  </data>
+  <data name="ReturnLostDamageDate" xml:space="preserve">
+    <value>Return/Lost/Damage Date/归还/遗失/损坏日期</value>
+  </data>
+  <data name="ReversePrinting" xml:space="preserve">
+    <value>Reverse Printing/反向打印</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Role/角色</value>
+  </data>
+  <data name="Sellers" xml:space="preserve">
+    <value>Sellers/销售者</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Serial Number/序列号</value>
+  </data>
+  <data name="Services" xml:space="preserve">
+    <value>Services/服务</value>
+  </data>
+  <data name="SignatureofResignee" xml:space="preserve">
+    <value>Signature of Resignee/离职人签名</value>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Start Date/开始日期</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status/状态</value>
+  </data>
+  <data name="StatusDate" xml:space="preserve">
+    <value>Status Date/状态日期</value>
+  </data>
+  <data name="StatusRemarks" xml:space="preserve">
+    <value>Status Remarks/状态备注</value>
+  </data>
+  <data name="Supervisor" xml:space="preserve">
+    <value>Supervisor/直属上司</value>
+  </data>
+  <data name="SWClaimBillEdit" xml:space="preserve">
+    <value>Short Weight Claim - Claim Bill Edit/短重索赔-索赔条例草案编辑</value>
+  </data>
+  <data name="SWClaimBillVerify" xml:space="preserve">
+    <value>Short Weight Claim - Claim Bill Verify/短重索赔――索赔条例草案验证</value>
+  </data>
+  <data name="SysDesc" xml:space="preserve">
+    <value>Sys Desc/系统描述</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System/系统</value>
+  </data>
+  <data name="SystemDescription" xml:space="preserve">
+    <value>System Description/系统说明</value>
+  </data>
+  <data name="SystemListReport" xml:space="preserve">
+    <value>System List Report/系统列表报告</value>
+  </data>
+  <data name="SystemSetup" xml:space="preserve">
+    <value>System Setup/系统设置</value>
+  </data>
+  <data name="TelephoneExtensionList" xml:space="preserve">
+    <value>Telephone Extension List/电话分机列表</value>
+  </data>
+  <data name="TotalAvailableSlotCarPark" xml:space="preserve">
+    <value>Total Available Slot Car Park/停车位总数</value>
+  </data>
+  <data name="TotalDeductAmount" xml:space="preserve">
+    <value>Total Amount to be deducted for items not returned /未退还的物品扣除总金额为= S$_____________</value>
+  </data>
+  <data name="TotalIssuedSlotCarPark" xml:space="preserve">
+    <value>Total Issued Slot Car Park/已发放停车位</value>
+  </data>
+  <data name="TotalSlotCarPark" xml:space="preserve">
+    <value>Total Slot Car Park/可发放停车位</value>
+  </data>
+  <data name="TrackingInformation" xml:space="preserve">
+    <value>Tracking Information/追踪信息</value>
+  </data>
+  <data name="uamapproval" xml:space="preserve">
+    <value>UAM APPROVAL/UAM批准</value>
+  </data>
+  <data name="UpdateDate" xml:space="preserve">
+    <value>Update Date&lt;br&gt;更新日期</value>
+  </data>
+  <data name="UserAccessManagementApprovalForm" xml:space="preserve">
+    <value>USER ACCESS MANAGEMENT APPROVAL FORM/UAM 批准表格</value>
+  </data>
+  <data name="UserAccount" xml:space="preserve">
+    <value>User Account/用户帐户</value>
+  </data>
+  <data name="UserGroup" xml:space="preserve">
+    <value>User Group/用户组合</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>User ID/用户ID</value>
+  </data>
+  <data name="UserRole" xml:space="preserve">
+    <value>User Role/用户角色:</value>
+  </data>
+  <data name="UserSystemAccessReport" xml:space="preserve">
+    <value>User System Access Report/用户系统帐户报告</value>
+  </data>
+  <data name="VerificationSupervisor" xml:space="preserve">
+    <value>Verification Supervisor</value>
+    <comment>User Role (Keep 核查主管)</comment>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category/类别</value>
+  </data>
+  <data name="CreationDate" xml:space="preserve">
+    <value>Creation Date/创建日期</value>
+  </data>
+  <data name="DateofRequest" xml:space="preserve">
+    <value>Date of Request/申请日期</value>
+  </data>
+  <data name="DeactivatedDate" xml:space="preserve">
+    <value>Deactivated Date/无效日期</value>
+  </data>
+  <data name="Division" xml:space="preserve">
+    <value>Division/分区</value>
+  </data>
+  <data name="ExtensionNo" xml:space="preserve">
+    <value>Extension No/电话分机号码</value>
+  </data>
+  <data name="ItemProvider" xml:space="preserve">
+    <value>Item Provider/项目供应</value>
+  </data>
+  <data name="ItemRequiredDate" xml:space="preserve">
+    <value>Item Required Date/项目要求日期</value>
+  </data>
+  <data name="LastDayOfService" xml:space="preserve">
+    <value>Last Day Of Service/最后工作日</value>
+  </data>
+  <data name="PreparedBy" xml:space="preserve">
+    <value>Prepared By/制表人</value>
+  </data>
+  <data name="PRNo" xml:space="preserve">
+    <value>PR No/采购申请编号</value>
+  </data>
+  <data name="PurchaseItem" xml:space="preserve">
+    <value>Purchase Item/采购项目</value>
+  </data>
+  <data name="Requestor" xml:space="preserve">
+    <value>Requestor/申请人</value>
+  </data>
+  <data name="VerifiedBy" xml:space="preserve">
+    <value>Verified By/核对人</value>
+  </data>
+  <data name="EmployeeDetails" xml:space="preserve">
+    <value>Employee Details/雇员资料</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>After/之后</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Before/之前</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Company Name/公司名称</value>
+  </data>
+  <data name="Field" xml:space="preserve">
+    <value>Field/字段</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Position/职位</value>
+  </data>
+  <data name="Bank" xml:space="preserve">
+    <value>Bank/银行</value>
+  </data>
+  <data name="GroupID" xml:space="preserve">
+    <value>Group ID/组合 ID</value>
+  </data>
+  <data name="AccountNoHeader" xml:space="preserve">
+    <value>Account No&lt;br&gt;账户编号</value>
+  </data>
+  <data name="ApplicationHeader" xml:space="preserve">
+    <value>Application&lt;br&gt;系统</value>
+  </data>
+  <data name="ApplicationOwnerHeader" xml:space="preserve">
+    <value>Application Owner&lt;br&gt;系统负责人</value>
+  </data>
+  <data name="ApproverOneHeader" xml:space="preserve">
+    <value>Approver 1 &lt;br&gt;审批者 1</value>
+  </data>
+  <data name="CarPlateNoHeader" xml:space="preserve">
+    <value>Car Plate No&lt;br&gt;车牌号码</value>
+  </data>
+  <data name="CheckItem" xml:space="preserve">
+    <value>Check Item/检查项目</value>
+  </data>
+  <data name="CheckItemHeader" xml:space="preserve">
+    <value>Check Item&lt;br&gt;检查项目</value>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>Code/代码</value>
+  </data>
+  <data name="CodeHeader" xml:space="preserve">
+    <value>Code&lt;br&gt;代码</value>
+  </data>
+  <data name="CompanyHeader" xml:space="preserve">
+    <value>Company&lt;br&gt;公司</value>
+  </data>
+  <data name="DepartmentHeader" xml:space="preserve">
+    <value>Department&lt;br&gt;部门</value>
+  </data>
+  <data name="DescriptionHeader" xml:space="preserve">
+    <value>Description&lt;br&gt;说明</value>
+  </data>
+  <data name="DesignationHeader" xml:space="preserve">
+    <value>Designation&lt;br&gt;职位</value>
+  </data>
+  <data name="DIDNoHeader" xml:space="preserve">
+    <value>DID No&lt;br&gt;电话直拨号码</value>
+  </data>
+  <data name="EmployeeHeader" xml:space="preserve">
+    <value>Employee&lt;br&gt;雇员</value>
+  </data>
+  <data name="EmployeeIDHeader" xml:space="preserve">
+    <value>Employee ID&lt;br&gt;雇员工号</value>
+  </data>
+  <data name="EmployeeNameHeader" xml:space="preserve">
+    <value>Employee Name&lt;br&gt;雇员姓名</value>
+  </data>
+  <data name="EndDateHeader" xml:space="preserve">
+    <value>End Date&lt;br&gt;结束日期</value>
+  </data>
+  <data name="ExtensionNoHeader" xml:space="preserve">
+    <value>Extension No&lt;br&gt;电话分机号码</value>
+  </data>
+  <data name="FloorHeader" xml:space="preserve">
+    <value>Floor&lt;br&gt;楼层</value>
+  </data>
+  <data name="HandoverRefNoHeader" xml:space="preserve">
+    <value>Handover Ref No&lt;br&gt;交接编号</value>
+  </data>
+  <data name="IssueDateHeader" xml:space="preserve">
+    <value>Issue Date&lt;br&gt;签发日期</value>
+  </data>
+  <data name="IssuedDateHeader" xml:space="preserve">
+    <value>Issued Date&lt;br&gt;签发日期</value>
+  </data>
+  <data name="ItemCategoryHeader" xml:space="preserve">
+    <value>Item Category&lt;br&gt;项目类别</value>
+  </data>
+  <data name="ItemDescriptionHeader" xml:space="preserve">
+    <value>Item Description&lt;br&gt;项目说明</value>
+  </data>
+  <data name="ItemHeader" xml:space="preserve">
+    <value>Item&lt;br&gt;项目</value>
+  </data>
+  <data name="ItemInfoHeader" xml:space="preserve">
+    <value>Item Info&lt;br&gt;项目说明</value>
+  </data>
+  <data name="ItemRemarks" xml:space="preserve">
+    <value>Item Remarks/项目备注</value>
+  </data>
+  <data name="ItemRemarksHeader" xml:space="preserve">
+    <value>Item Remarks&lt;br&gt;项目备注</value>
+  </data>
+  <data name="IUCodeHeader" xml:space="preserve">
+    <value>IU Code&lt;br&gt;IU#</value>
+  </data>
+  <data name="LastUpdatedByHeader" xml:space="preserve">
+    <value>Last Updated By&lt;br&gt;最后更新人</value>
+  </data>
+  <data name="LastUpdatedDateHeader" xml:space="preserve">
+    <value>Last Updated Date&lt;br&gt;最后更新日期</value>
+  </data>
+  <data name="NoHeader" xml:space="preserve">
+    <value>No.</value>
+  </data>
+  <data name="PhoneNo" xml:space="preserve">
+    <value>Phone No/电话号码</value>
+  </data>
+  <data name="PhoneNoHeader" xml:space="preserve">
+    <value>Phone No&lt;br&gt;电话号码</value>
+  </data>
+  <data name="ProviderHeader" xml:space="preserve">
+    <value>Provider&lt;br&gt;供应</value>
+  </data>
+  <data name="QtyHeader" xml:space="preserve">
+    <value>Qty&lt;br&gt;数量</value>
+  </data>
+  <data name="RecontractDateHeader" xml:space="preserve">
+    <value>Recontract Date&lt;br&gt;续约日期</value>
+  </data>
+  <data name="RemarksHeader" xml:space="preserve">
+    <value>Remarks&lt;br&gt;备注</value>
+  </data>
+  <data name="ReportingToHeader" xml:space="preserve">
+    <value>Reporting To&lt;br&gt;直属上司</value>
+  </data>
+  <data name="RequestIDHeader" xml:space="preserve">
+    <value>Request ID&lt;br&gt;申请ID</value>
+  </data>
+  <data name="RequestRefNoHeader" xml:space="preserve">
+    <value>Request Ref No&lt;br&gt;申请编号</value>
+  </data>
+  <data name="RequestTypeHeader" xml:space="preserve">
+    <value>Request Type&lt;br&gt;申请类型</value>
+  </data>
+  <data name="ReturnLostDamageDateHeader" xml:space="preserve">
+    <value>Return/Lost/Damage Date&lt;br&gt;归还/遗失/损坏日期</value>
+  </data>
+  <data name="RoleHeader" xml:space="preserve">
+    <value>Role&lt;br&gt;角色</value>
+  </data>
+  <data name="StartDateHeader" xml:space="preserve">
+    <value>Start Date&lt;br&gt;开始日期</value>
+  </data>
+  <data name="StatusHeader" xml:space="preserve">
+    <value>Status&lt;br&gt;状态</value>
+  </data>
+  <data name="StatusRemarksHeader" xml:space="preserve">
+    <value>Status Remarks&lt;br&gt;状态备注</value>
+  </data>
+  <data name="SysDescHeader" xml:space="preserve">
+    <value>Sys Desc&lt;br&gt;系统描述</value>
+  </data>
+  <data name="SystemAccessHistoryReport" xml:space="preserve">
+    <value>System Access History Report/系统访问历史记录报告</value>
+  </data>
+  <data name="UserIDHeader" xml:space="preserve">
+    <value>User ID&lt;br&gt;用户ID</value>
+  </data>
+  <data name="ActionByHeader" xml:space="preserve">
+    <value>Action By&lt;br&gt;执行人</value>
+  </data>
+  <data name="ActionDateHeader" xml:space="preserve">
+    <value>Action Date&lt;br&gt;执行日期</value>
+  </data>
+  <data name="ActionHeader" xml:space="preserve">
+    <value>Action&lt;br&gt;行动</value>
+  </data>
+  <data name="Approval" xml:space="preserve">
+    <value>Approval/批准</value>
+    <comment>Approval</comment>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Approved/已批准</value>
+    <comment>Approved</comment>
+  </data>
+  <data name="By" xml:space="preserve">
+    <value>By/由</value>
+  </data>
+  <data name="ClearBy" xml:space="preserve">
+    <value>Clear By/清除者</value>
+  </data>
+  <data name="ClearByHeader" xml:space="preserve">
+    <value>Clear By&lt;br&gt;清除者</value>
+  </data>
+  <data name="DateHeader" xml:space="preserve">
+    <value>Date&lt;br&gt;日期</value>
+  </data>
+  <data name="FulfilledBy" xml:space="preserve">
+    <value>Fulfilled By/执行人</value>
+  </data>
+  <data name="FulfilledDate" xml:space="preserve">
+    <value>Fulfilled Date/执行日期</value>
+  </data>
+  <data name="FulfilledRemarks" xml:space="preserve">
+    <value>Fulfilled Remarks/执行备注</value>
+  </data>
+  <data name="RequestAction" xml:space="preserve">
+    <value>Request Action/申请行动</value>
+    <comment>Request Action</comment>
+  </data>
+  <data name="ServicesHeader" xml:space="preserve">
+    <value>Services&lt;br&gt;服务</value>
+  </data>
+  <data name="AccessRights" xml:space="preserve">
+    <value>Access Rights/访问权</value>
+  </data>
+  <data name="BankAccessCode" xml:space="preserve">
+    <value>Bank Access Code/银行接入码</value>
+  </data>
+  <data name="BankLocation" xml:space="preserve">
+    <value>Bank Location/银行地点</value>
+  </data>
+  <data name="BankTokenSerialNo" xml:space="preserve">
+    <value>Bank Token Serial No/网银盾编号</value>
+  </data>
+  <data name="RequestRefNoHandoverRefNo" xml:space="preserve">
+    <value>Request Ref. No/Handover Ref. No/申请编号 / 交接编号</value>
+  </data>
+  <data name="ReturnDisposeDate" xml:space="preserve">
+    <value>Return/Dispose Date/归还/ 处理日期</value>
+  </data>
+  <data name="BankTokenSerialNoBankAccessCode" xml:space="preserve">
+    <value>Bank Token Serial No/Bank Access Code/网银盾编号/银行接入码</value>
+  </data>
+  <data name="TransferDept" xml:space="preserve">
+    <value>Transfer Department/部门转换</value>
+  </data>
+  <data name="AcknowledgeByDate" xml:space="preserve">
+    <value>Acknowledge By &amp; Date</value>
+  </data>
+  <data name="BankHeader" xml:space="preserve">
+    <value>Bank&lt;br&gt;银行</value>
+  </data>
+  <data name="BankLocationHeader" xml:space="preserve">
+    <value>Bank Location&lt;br&gt;银行地点</value>
+  </data>
+  <data name="RequestDateHeader" xml:space="preserve">
+    <value>Request Date&lt;br&gt;申请日期</value>
+  </data>
+  <data name="RequestStatusHeader" xml:space="preserve">
+    <value>Request Status&lt;br&gt;申请状态</value>
+  </data>
+  <data name="SerialNumberBankAccessCode" xml:space="preserve">
+    <value>Serial Number / Bank Access Code &lt;br&gt;序列号/银行接入码 </value>
+  </data>
+  <data name="SystemHeader" xml:space="preserve">
+    <value>System&lt;br&gt;系统</value>
+  </data>
+  <data name="DeclarationPhoneOne" xml:space="preserve">
+    <value>This is to confirm that I is fully responsible. In respect of the following items issued to me by the Company:&lt;br&gt;這是為了確認，我是全責。關於由本公司發給我的下列項目：</value>
+  </data>
+  <data name="MobileNo" xml:space="preserve">
+    <value>Mobile No/手機號</value>
+  </data>
+  <data name="Signature" xml:space="preserve">
+    <value>Signature/簽名</value>
+  </data>
+  <data name="DeactivatedByHeader" xml:space="preserve">
+    <value>Deactivated By&lt;br&gt;执行人</value>
+  </data>
+  <data name="DeactivatedDateHeader" xml:space="preserve">
+    <value>Deactivated Date&lt;br&gt;无效日期</value>
+  </data>
+  <data name="SystemDescriptionHeader" xml:space="preserve">
+    <value>System Description&lt;br&gt;系统说明</value>
+  </data>
+  <data name="Approver" xml:space="preserve">
+    <value>Approver/审批人</value>
+  </data>
+  <data name="ItemRequest" xml:space="preserve">
+    <value>申请项目</value>
+    <comment>Item Request</comment>
+  </data>
+  <data name="TransferDate" xml:space="preserve">
+    <value>Transfer Date/转换部门日期</value>
+  </data>
+</root>

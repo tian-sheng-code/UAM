@@ -1,0 +1,160 @@
+﻿Imports Microsoft.VisualBasic
+
+<Serializable()> Public Class ItemCarParkDetail
+
+#Region "Constructors"
+
+  Public Sub New()
+  End Sub
+
+#End Region
+
+#Region "Private Variables (ItemCarParkDetail)"
+
+  Private _company_code As String = String.Empty
+
+  Private _carPark_sysNo As String = String.Empty
+  Private _carPlate_no As String = String.Empty
+  Private _iu_code As String = String.Empty
+  Private _periodStart_date As String = String.Empty
+  Private _periodEnd_date As String = String.Empty
+  Private _remark As String = String.Empty
+
+  Private _created_by As String = String.Empty
+  Private _creation_date As String = String.Empty
+  Private _lastupdated_by As String = String.Empty
+  Private _lastupdated_date As String = String.Empty
+
+  Private _created_by_name As String = String.Empty
+  Private _lastupdated_by_name As String = String.Empty
+
+#End Region
+
+#Region "Private Variables (supporting)"
+
+  Private _section_id As String = String.Empty
+  Private _action As String = String.Empty
+
+#End Region
+
+#Region "Public Properties (ItemCarParkDetail)"
+
+  Public Property CarPark_SysNo() As String
+    Get
+      Return _carPark_sysNo
+    End Get
+    Set(ByVal rStrValue As String)
+      _carPark_sysNo = rStrValue
+    End Set
+  End Property
+
+  Public Property Company_Code() As String
+    Get
+      Return _company_code
+    End Get
+    Set(ByVal rStrValue As String)
+      _company_code = rStrValue
+    End Set
+  End Property
+
+  Public Property CarPlate_No() As String
+    Get
+      Return _carPlate_no
+    End Get
+    Set(ByVal rStrValue As String)
+      _carPlate_no = rStrValue
+    End Set
+  End Property
+
+  Public Property IU_Code() As String
+    Get
+      Return _iu_code
+    End Get
+    Set(ByVal rStrValue As String)
+      _iu_code = rStrValue
+    End Set
+  End Property
+
+  Public Property Remark() As String
+    Get
+      Return _remark
+    End Get
+    Set(ByVal rStrValue As String)
+      _remark = rStrValue
+    End Set
+  End Property
+
+  Public Property PeriodStart_Date() As String
+    Get
+      Return _periodStart_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _periodStart_date = rStrValue
+    End Set
+  End Property
+
+  Public Property PeriodEnd_Date() As String
+    Get
+      Return _periodEnd_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _periodEnd_date = rStrValue
+    End Set
+  End Property
+
+  Public Property Created_By() As String
+    Get
+      Return _created_by
+    End Get
+    Set(ByVal rStrValue As String)
+      _created_by = rStrValue
+    End Set
+  End Property
+
+  Public Property Creation_Date() As String
+    Get
+      Return _creation_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _creation_date = rStrValue
+    End Set
+  End Property
+
+  Public Property LastUpdated_By() As String
+    Get
+      Return _lastupdated_by
+    End Get
+    Set(ByVal rStrValue As String)
+      _lastupdated_by = rStrValue
+    End Set
+  End Property
+
+  Public Property LastUpdated_Date() As String
+    Get
+      Return _lastupdated_date
+    End Get
+    Set(ByVal rStrValue As String)
+      _lastupdated_date = rStrValue
+    End Set
+  End Property
+
+  Public Property Created_By_Name() As String
+    Get
+      Return _created_by_name
+    End Get
+    Set(ByVal rStrValue As String)
+      _created_by_name = rStrValue
+    End Set
+  End Property
+
+  Public Property LastUpdated_By_Name() As String
+    Get
+      Return _lastupdated_by_name
+    End Get
+    Set(ByVal rStrValue As String)
+      _lastupdated_by_name = rStrValue
+    End Set
+  End Property
+#End Region
+
+End Class

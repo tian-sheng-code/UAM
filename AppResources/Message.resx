@@ -1,0 +1,1727 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveFromFormat" xml:space="preserve">
+    <value>Please enter Active From in dd/mmm/yyyy format</value>
+  </data>
+  <data name="ActiveUntilFormat" xml:space="preserve">
+    <value>Please enter Active Until in dd/mmm/yyyy format</value>
+  </data>
+  <data name="ADAccountRequired" xml:space="preserve">
+    <value>Please enter AD Account information</value>
+  </data>
+  <data name="CodeRequired" xml:space="preserve">
+    <value>Please enter Code information</value>
+  </data>
+  <data name="CompanyCodeRequired" xml:space="preserve">
+    <value>Please enter Company Code information</value>
+  </data>
+  <data name="CompanyNameRequired" xml:space="preserve">
+    <value>Please enter Company Name information</value>
+  </data>
+  <data name="CompanyRequired" xml:space="preserve">
+    <value>Please select Company information</value>
+  </data>
+  <data name="CompareValidatorPassword" xml:space="preserve">
+    <value>Confirmed Password must match the New Password</value>
+  </data>
+  <data name="ConfirmPasswordRequired" xml:space="preserve">
+    <value>Please confirm New Password</value>
+  </data>
+  <data name="CopyProfileAdminError" xml:space="preserve">
+    <value>Admin / Limited Admin user profile cannot be used for Copy Profile function</value>
+  </data>
+  <data name="CopyProfileConfirmation" xml:space="preserve">
+    <value>Do you want to make a copy for this profile?</value>
+  </data>
+  <data name="CountryRequired" xml:space="preserve">
+    <value>Please enter Country Information</value>
+  </data>
+  <data name="DateFormat" xml:space="preserve">
+    <value>Please enter Date in dd/mmm/yyyy format</value>
+  </data>
+  <data name="DeleteAccountConfirmation" xml:space="preserve">
+    <value>Selected account(s) will be permanently deleted from the application. You won't be able to undo the changes.</value>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>Do you want to delete this record?</value>
+  </data>
+  <data name="DeleteMode" xml:space="preserve">
+    <value>Please choose delete mode.</value>
+  </data>
+  <data name="DepartmentRequired" xml:space="preserve">
+    <value>Please select Department information</value>
+  </data>
+  <data name="DescriptionRequired" xml:space="preserve">
+    <value>Please enter Description information</value>
+  </data>
+  <data name="DisableAccountConfirmation" xml:space="preserve">
+    <value>Do you want to disable selected account(s)?</value>
+  </data>
+  <data name="DuplicationRecordApproval" xml:space="preserve">
+    <value>Duplication of Record - Approval with the same ID exists in the system</value>
+  </data>
+  <data name="DuplicationRecordCompany" xml:space="preserve">
+    <value>Duplication of Record - Company Code, Short Name or Company Name exists in the system</value>
+  </data>
+  <data name="DuplicationRecordDelegation" xml:space="preserve">
+    <value>Duplication of Record - Delegation exists in the system</value>
+  </data>
+  <data name="DuplicationRecordEmployee" xml:space="preserve">
+    <value>Duplication of Record - Employee ID exists in the system</value>
+  </data>
+  <data name="DuplicationRecordEmployeeEmail" xml:space="preserve">
+    <value>Duplication of Record - Employee Email exists in the system</value>
+  </data>
+  <data name="DuplicationRecordHistory" xml:space="preserve">
+    <value>Duplication of Record - History exists in the system</value>
+  </data>
+  <data name="DuplicationRecordMaster" xml:space="preserve">
+    <value>Duplication of Record - Code or Description exists in the system</value>
+  </data>
+  <data name="DuplicationRecordMenu" xml:space="preserve">
+    <value>Duplication of Record - Menu ID exists in the system</value>
+  </data>
+  <data name="DuplicationRecordOrgStruct" xml:space="preserve">
+    <value>Duplication of Record - Organization Structure exists in the system</value>
+  </data>
+  <data name="DuplicationRecordOrgStructDept" xml:space="preserve">
+    <value>Duplication of Record - Organization Structure Department exists in the system</value>
+  </data>
+  <data name="DuplicationRecordPseudoID" xml:space="preserve">
+    <value>Duplication of Record - Pseudo ID exists in the system</value>
+  </data>
+  <data name="DuplicationRecordRole" xml:space="preserve">
+    <value>Duplication of Record - Role exists in the system</value>
+  </data>
+  <data name="DuplicationRecordServer" xml:space="preserve">
+    <value>Duplication of Record - Code or Description exists in the system</value>
+  </data>
+  <data name="DuplicationRecordTechnician" xml:space="preserve">
+    <value>Duplication of Record - Technician ID exists in the system</value>
+  </data>
+  <data name="DuplicationRecordTechnicianRole" xml:space="preserve">
+    <value>Duplication of Record - Technician Role exists in the system</value>
+  </data>
+  <data name="DuplicationRecordTemp" xml:space="preserve">
+    <value>This User Account is waiting for approval or effective date on Temporary List</value>
+  </data>
+  <data name="DuplicationRecordUser" xml:space="preserve">
+    <value>Duplication of Record - User ID exists in the system</value>
+  </data>
+  <data name="DuplicationRecordUserGroup" xml:space="preserve">
+    <value>Duplication of Record - Group Code exists in the system</value>
+  </data>
+  <data name="DuplicationRecordUserSectionOwner" xml:space="preserve">
+    <value>Duplication of Record - Section ID exists in the system</value>
+  </data>
+  <data name="EmailEmployeeUpdateMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; &lt;LastDate&gt; has just been &lt;TransactionType&gt;. &lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up is required.&lt;br&gt;&lt;UAMList&gt;&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEmployeeUpdateSubject" xml:space="preserve">
+    <value>&lt;TransactionType&gt; of Employee Information &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="EmailFirstLevelApproverInfo" xml:space="preserve">
+    <value>&lt;B&gt;Application Owner Approval Information&lt;/B&gt;&lt;br&gt;Application Owner Approval : &lt;Approver1ID&gt;&lt;br&gt;Application Owner Remarks: &lt;Approver1Remark&gt;&lt;br&gt;Date (by Application Owner) : &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EmailNewAccountMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account in &lt;App&gt; has been created.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;AppSummary&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailNewAccountMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account in &lt;App&gt; has been created.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;AppSummary&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailNewAccountSubject" xml:space="preserve">
+    <value>Your Login information to User Access Management Portal</value>
+  </data>
+  <data name="EmailNewAccountSubjectApp" xml:space="preserve">
+    <value>Your Login information to &lt;App&gt;</value>
+  </data>
+  <data name="EmailRequesterApprovedMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been approved.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailRequesterApprovedSubject" xml:space="preserve">
+    <value>Request is Approved for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</value>
+  </data>
+  <data name="EmailRequesterRejectedMessage" xml:space="preserve">
+    <value>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been rejected by &lt;Approver&gt;.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to delete/resubmit the request.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Reason : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailRequesterRejectedSubject" xml:space="preserve">
+    <value>Request is Rejected for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</value>
+  </data>
+  <data name="EmailRequired" xml:space="preserve">
+    <value>Please enter Email information</value>
+  </data>
+  <data name="EmailResetPasswordMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your password has been reset.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailResetPasswordMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your password has been reset.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailResetPasswordSubject" xml:space="preserve">
+    <value>Reset Password for User Access Management Portal</value>
+  </data>
+  <data name="EmailResetPasswordSubjectApp" xml:space="preserve">
+    <value>Reset Password for &lt;App&gt;</value>
+  </data>
+  <data name="EmailSecondLevelApproverInfo" xml:space="preserve">
+    <value>&lt;b&gt;Account Approval Information&lt;/b&gt;&lt;br&gt;Account Approver: &lt;Approver2ID&gt;&lt;br&gt;Account Approver Remark:&lt;Approver2Remark&gt;&lt;br&gt;Date (By Account Approver):&lt;Approver2Date&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EmailUserApprovalTwoMessage_EPS" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.  Details of this request is in the attached PDF document for your review.&lt;br&gt;&lt;br&gt;You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request.&lt;br&gt;&lt;br&gt;&lt;EPS&gt;&lt;br&gt;Kindly respond to this email before &lt;CutoffDate&gt;.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailUserApprovalTwoSubject" xml:space="preserve">
+    <value>Approval  to &lt;App&gt; for User &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="EmailUserApprovalMessage_EPS" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System. Details of this request is in the attached PDF document for your review.&lt;br&gt;&lt;br&gt;You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request.&lt;br&gt;&lt;br&gt;&lt;EPS&gt;&lt;br&gt;Kindly respond to this email before &lt;CutoffDate&gt;.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailUserApprovalSubject" xml:space="preserve">
+    <value>Approval  to &lt;App&gt; for User &lt;UserID&gt; - &lt;UserName&gt; </value>
+  </data>
+  <data name="EmailUserApprovedMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;
+Your request to create or update user's access rights in 
+&lt;App&gt; has been approved&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Reason : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailUserApprovedSubject" xml:space="preserve">
+    <value>Request is Approved for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</value>
+  </data>
+  <data name="EmailUserUpdateMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;,&lt;br&gt;&lt;br&gt;Please be informed that your user account settings for &lt;App&gt; has been updated.&lt;AppSummary&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailUserUpdateSubjectApp" xml:space="preserve">
+    <value>&lt;App&gt; Update for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="EmailWaitSecondApprover" xml:space="preserve">
+    <value>Request has been sent for the next level approval.&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EmployeeIDRequired" xml:space="preserve">
+    <value>Please enter Employee ID information</value>
+  </data>
+  <data name="EmployeeNameRequired" xml:space="preserve">
+    <value>Please enter Employee Name information</value>
+  </data>
+  <data name="ErrorLine01" xml:space="preserve">
+    <value>Sorry, you may have difficulty to access the system due to one of these possibilities:</value>
+  </data>
+  <data name="ErrorLine02" xml:space="preserve">
+    <value>There may be a timeout due to high traffic</value>
+  </data>
+  <data name="ErrorLine03" xml:space="preserve">
+    <value>Resolution: Please try again later</value>
+  </data>
+  <data name="ErrorLine04" xml:space="preserve">
+    <value>Your session has been expired</value>
+  </data>
+  <data name="ErrorLine05" xml:space="preserve">
+    <value>Resolution: Please re-login to the system</value>
+  </data>
+  <data name="ErrorLine06" xml:space="preserve">
+    <value>Improper page navigation</value>
+  </data>
+  <data name="ErrorLine07" xml:space="preserve">
+    <value>Resolution: Please navigate between pages in a proper way</value>
+  </data>
+  <data name="ErrorLine08" xml:space="preserve">
+    <value>An unexpected error occured</value>
+  </data>
+  <data name="ErrorLine09" xml:space="preserve">
+    <value>Resolution: Please report to us</value>
+  </data>
+  <data name="ErrorLine10" xml:space="preserve">
+    <value>Should the problem still exists after a few rounds of trying, we would appreciate if you could report this issue to us.</value>
+  </data>
+  <data name="ExistingUserSetupConfirmation" xml:space="preserve">
+    <value>Do you want to check the existing user setup?</value>
+  </data>
+  <data name="ExpiredEditSession" xml:space="preserve">
+    <value>Your session to edit this page has been expired</value>
+  </data>
+  <data name="FailedServer" xml:space="preserve">
+    <value>Warning! Failed to established connection for one or more servers. Please ask Administrator to check the Server List.</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>Please kindly contact the administrator to reset your password</value>
+  </data>
+  <data name="GridNoRecord" xml:space="preserve">
+    <value>There is no record found</value>
+  </data>
+  <data name="GroupRequired" xml:space="preserve">
+    <value>Please select User Role</value>
+  </data>
+  <data name="HODRequired" xml:space="preserve">
+    <value>Please select HOD information</value>
+  </data>
+  <data name="InactiveConfirmation" xml:space="preserve">
+    <value>Do you want to deactivate this record?</value>
+  </data>
+  <data name="InvalidDate" xml:space="preserve">
+    <value>Invalid Date</value>
+  </data>
+  <data name="JoinedDateFormat" xml:space="preserve">
+    <value>Please enter Joined Date in dd/mmm/yyyy format</value>
+  </data>
+  <data name="LevelRangeRequired" xml:space="preserve">
+    <value>Please enter Level between 1 and 999 and no decimal point is allowed</value>
+  </data>
+  <data name="LevelRequired" xml:space="preserve">
+    <value>Please enter Level information</value>
+  </data>
+  <data name="LockLine01" xml:space="preserve">
+    <value>This record is being locked for editing by</value>
+  </data>
+  <data name="LockLine02" xml:space="preserve">
+    <value>Since</value>
+  </data>
+  <data name="LoginInvalid" xml:space="preserve">
+    <value>Login information provided is invalid</value>
+  </data>
+  <data name="NewPasswordRequired" xml:space="preserve">
+    <value>Please enter New Password information</value>
+  </data>
+  <data name="OrgStructRequired" xml:space="preserve">
+    <value>Please select Company information</value>
+  </data>
+  <data name="ParentRequired" xml:space="preserve">
+    <value>Please select a parent.</value>
+  </data>
+  <data name="ParentValidate" xml:space="preserve">
+    <value>New Parent cannot be an existing sub-menu.</value>
+  </data>
+  <data name="PasswordChanged" xml:space="preserve">
+    <value>Password changed successfully</value>
+  </data>
+  <data name="PasswordIncorrect" xml:space="preserve">
+    <value>Password is incorrect</value>
+  </data>
+  <data name="PasswordRequired" xml:space="preserve">
+    <value>Please enter Password information</value>
+  </data>
+  <data name="PhoneNoRequired" xml:space="preserve">
+    <value>Please enter Phone No</value>
+  </data>
+  <data name="PositionRequired" xml:space="preserve">
+    <value>Please select Position information</value>
+  </data>
+  <data name="PositionTypeRequired" xml:space="preserve">
+    <value>Please select Position Type information</value>
+  </data>
+  <data name="ReactivateUserConfirmation" xml:space="preserve">
+    <value>Do you want to reactivate this record?</value>
+  </data>
+  <data name="RegularExpressionValidatorEmail" xml:space="preserve">
+    <value>Please enter a valid email</value>
+  </data>
+  <data name="RegularExpressionValidatorNumbers" xml:space="preserve">
+    <value>Please enter only numbers</value>
+  </data>
+  <data name="RegularExpressionValidatorPassword" xml:space="preserve">
+    <value>Password must be between 6 and 12 characters and consists the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</value>
+  </data>
+  <data name="RegularExpressionValidatorURL" xml:space="preserve">
+    <value>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</value>
+  </data>
+  <data name="RemarkRejectionRequired" xml:space="preserve">
+    <value>Please enter remark. &lt;br&gt;Remark is mandatory on Rejection.</value>
+  </data>
+  <data name="ReportingToRequired" xml:space="preserve">
+    <value>Please select Reporting To information</value>
+  </data>
+  <data name="ResetPasswordCompletion" xml:space="preserve">
+    <value>Password has been reset and emailed to the user</value>
+  </data>
+  <data name="ResetPasswordConfirmation" xml:space="preserve">
+    <value>Do you want to reset password for this user?</value>
+  </data>
+  <data name="RevokeConfirmation" xml:space="preserve">
+    <value>Do you want to revoke the selected object(s)?</value>
+  </data>
+  <data name="SelectObject" xml:space="preserve">
+    <value>Please select Object(s)</value>
+  </data>
+  <data name="SelectObjectAndUserOrGroup" xml:space="preserve">
+    <value>Please select Object(s) and User(s) / Group(s)</value>
+  </data>
+  <data name="SequenceNoRequired" xml:space="preserve">
+    <value>Please enter Sequence No. between 1 and 999 and no decimal point is allowed</value>
+  </data>
+  <data name="SessionExpiration" xml:space="preserve">
+    <value>Your session to edit this record has been expired</value>
+  </data>
+  <data name="SessionExtension" xml:space="preserve">
+    <value>Do you want to extend your session?</value>
+  </data>
+  <data name="ShortNameRequired" xml:space="preserve">
+    <value>Please enter Short Name information</value>
+  </data>
+  <data name="SpecialCodeRequired" xml:space="preserve">
+    <value>Please enter Special Code information</value>
+  </data>
+  <data name="UnlockConfirmation" xml:space="preserve">
+    <value>Do you want to unlock the record(s)?</value>
+  </data>
+  <data name="UserIDRequired" xml:space="preserve">
+    <value>Please enter User ID information</value>
+  </data>
+  <data name="UserNameRequired" xml:space="preserve">
+    <value>Please enter User Name information</value>
+  </data>
+  <data name="UserPassword" xml:space="preserve">
+    <value>User Password is &lt;Password&gt;</value>
+  </data>
+  <data name="ValidateApproverDelegatee" xml:space="preserve">
+    <value>Selected Delegatee cannot be the same user as Approver</value>
+  </data>
+  <data name="EmployeeInformationRequired" xml:space="preserve">
+    <value>Please request HR to fill in all the employee details before applying request.</value>
+  </data>
+  <data name="HelpRequired" xml:space="preserve">
+    <value>Please check with IT for the Help details</value>
+  </data>
+  <data name="EmailNewDelegationMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;You have been assigned to handle the &lt;DelegationType&gt; task for &lt;RequesterName&gt; within below period: &lt;br&gt;&lt;br&gt;Period: &lt;FromDate&gt; to  &lt;ToDate&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailNewDelegationSubject" xml:space="preserve">
+    <value>Delegation &lt;DelegationType&gt; on User Access Management</value>
+  </data>
+  <data name="EmailStopDelegationMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;Your assignment to handle the &lt;DelegationType&gt; task for &lt;RequesterName&gt; within below period: &lt;br&gt;&lt;br&gt;Period: &lt;FromDate&gt; to  &lt;ToDate&gt;&lt;br&gt;&lt;br&gt;has been cancelled.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailStopDelegationSubject" xml:space="preserve">
+    <value>Cancellation of Delegation &lt;DelegationType&gt; on User Access Management</value>
+  </data>
+  <data name="FullNameRequired" xml:space="preserve">
+    <value>Please enter Employee Name information</value>
+  </data>
+  <data name="DatabaseAssignment" xml:space="preserve">
+    <value>The database is currently assigned to user(s). Set to Inactive status only can be done if the database is not in used.</value>
+  </data>
+  <data name="UserRoleAssignment" xml:space="preserve">
+    <value>The user role is currently assigned to user(s). Set to Inactive status only can be done if the user role is not in used.</value>
+  </data>
+  <data name="InvalidDatePeriod" xml:space="preserve">
+    <value>The date is out of system acceptance</value>
+  </data>
+  <data name="DuplicationRecordRequest" xml:space="preserve">
+    <value>Duplication of Record - Request exists in the system</value>
+  </data>
+  <data name="DuplicationRecordRequestItem" xml:space="preserve">
+    <value>Duplication of Record - Request Item exists in the system</value>
+  </data>
+  <data name="DuplicationRecordRequestItemDetail" xml:space="preserve">
+    <value>Duplication of Record - Request Item Detail exists in the system</value>
+  </data>
+  <data name="DuplicationRecordRequestItemRemark" xml:space="preserve">
+    <value>Duplication of Record - Request Item Remark exists in the system</value>
+  </data>
+  <data name="DuplicationRecordItemCategory" xml:space="preserve">
+    <value>Duplication of Record - Item Category exists in the system</value>
+  </data>
+  <data name="DuplicationRecordItemCustomDropDown" xml:space="preserve">
+    <value>Duplication of Record - Item Custom Drop Down exists in the system</value>
+  </data>
+  <data name="BTBankRequired" xml:space="preserve">
+    <value>Please enter Bank information</value>
+  </data>
+  <data name="BTCompanyRequired" xml:space="preserve">
+    <value>Please enter Company information</value>
+  </data>
+  <data name="BTRightsRequired" xml:space="preserve">
+    <value>Please enter Rights information</value>
+  </data>
+  <data name="ItemCategoryRequired" xml:space="preserve">
+    <value>Please select Item Category</value>
+  </data>
+  <data name="TotalQuantityRequired" xml:space="preserve">
+    <value>Please enter Total Quantity</value>
+  </data>
+  <data name="EmailHODApproverInfo" xml:space="preserve">
+    <value>&lt;B&gt;HOD Approval Information&lt;/B&gt;&lt;br&gt;HOD Approval : &lt;HODApproverID&gt;&lt;br&gt;HOD Remarks : &lt;HODApproverRemark&gt;&lt;br&gt;Date (By HOD) :&lt;HODApproverDate&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="QuantityRequired" xml:space="preserve">
+    <value>Please enter valid Quantity for selected item</value>
+  </data>
+  <data name="OfficialLastDateFormat" xml:space="preserve">
+    <value>Please enter Official Last Date in dd/mmm/yyyy format</value>
+  </data>
+  <data name="PhysicalLastDateFormat" xml:space="preserve">
+    <value>Please enter Physical Last Date in dd/mmm/yyyy format</value>
+  </data>
+  <data name="PhysicalOfficialLastDate" xml:space="preserve">
+    <value>Physical Last Date must be earlier or the same with Official Last Date</value>
+  </data>
+  <data name="OfficialLastDateRequired" xml:space="preserve">
+    <value>Please enter Official Last Date</value>
+  </data>
+  <data name="DuplicationRecordExitClearance" xml:space="preserve">
+    <value>Duplication of Record - Exit Clearance exists in the system</value>
+  </data>
+  <data name="EmailEmployeeUpdateFromGroupMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;The required information from &lt;group&gt; has been updated.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up is required.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address</value>
+  </data>
+  <data name="ItemRequired" xml:space="preserve">
+    <value>Please select at least 1 (one) item to submit the request</value>
+  </data>
+  <data name="ChangeItemProviderConfirmation" xml:space="preserve">
+    <value>Changing Item Provider will replace the existing Item Details. &lt;/br&gt;Do you want to continue?</value>
+  </data>
+  <data name="DuplicationRecordHandoverItem" xml:space="preserve">
+    <value>Duplication of Record - Handover Item exists in the system</value>
+  </data>
+  <data name="DuplicationRecordHandoverItemDetail" xml:space="preserve">
+    <value>Duplication of Record - Handover Item Detail exists in the system</value>
+  </data>
+  <data name="MultipleDeleteConfirmation" xml:space="preserve">
+    <value>Do you want to delete selected record?</value>
+  </data>
+  <data name="SelectOneRecord" xml:space="preserve">
+    <value>Please select at least one record to (action)</value>
+  </data>
+  <data name="HandoverItemRequired" xml:space="preserve">
+    <value>Please enter at least one item to save the handover</value>
+  </data>
+  <data name="AssetRequired" xml:space="preserve">
+    <value>Please select asset for Bank Token, Mobile Phone, Mobile Plan, Corporate Card or Card Park</value>
+  </data>
+  <data name="EmailEmployeeResignationSubject" xml:space="preserve">
+    <value>Notification of Resignation &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="DuplicationRecordUserItemProvider" xml:space="preserve">
+    <value>Duplication of Record - Item Provider Code exists in the system</value>
+  </data>
+  <data name="EmailEmployeeTransferDeptMessage" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;&lt;TransactionType&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; will be transferred from &lt;EmployeeOldDepartment&gt; to &lt;EmployeeNewDepartment&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Commencement Date : &lt;EmployeeCommencementDate&gt;&lt;/b&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up is required. &lt;br&gt;&lt;br&gt;&lt;u&gt;Detail Information&lt;/u&gt;&lt;br&gt;&lt;br&gt;&lt;EmployeeTransferDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEmployeeTransferDeptSubject" xml:space="preserve">
+    <value>Notification Transfer of Department &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="EmailEmployeeTransferonStaffReminder" xml:space="preserve">
+    <value>Dear &lt;EmployeeName&gt;,&lt;br&gt;&lt;br&gt;Please prepare not-in-use loan items to be returned to the following deparments: Immediate Supervisor, IT Department, Corp Sec Department and HR&amp;amp;Admin Department by &lt;EmployeeCommencementDate&gt;. Meanwhile all your current system(s) access will be diabled by system and need to re-apply through UAM system if any necessary.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="DuplicationRecordEmployeeTransferHistory" xml:space="preserve">
+    <value>Duplication of Record Employee Transfer History</value>
+  </data>
+  <data name="EmailItemRequestApprovedMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your item request has been approved.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;&lt;br&gt;&lt;br&gt;Request has been sent for the next level approval.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemRequestApprovedSubject" xml:space="preserve">
+    <value>Item Request is Approved for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="EmailItemRequestRejectedMessage" xml:space="preserve">
+    <value>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;Your &lt;ItemRequestType&gt; item request has been rejected by &lt;Approver&gt;.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to amend or delete your  whole request.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Reason : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemRequestRejectedSubject" xml:space="preserve">
+    <value>Item Request is Rejected for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="DuplicationRecordItem" xml:space="preserve">
+    <value>Duplication of Record - Item exists in the system</value>
+  </data>
+  <data name="EmailItemApprovalMessage_EPS" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your approval in UAM System. Details of this request is in the attached PDF document for your review.&lt;br&gt;&lt;br&gt; You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request. &lt;br&gt;&lt;br&gt;&lt;EPS&gt;&lt;br&gt;Kindly respond to this email before &lt;CutoffDate&gt;.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemApprovalSubject" xml:space="preserve">
+    <value>Approval  to Item Request for &lt;UserID&gt; - &lt;UserName&gt; </value>
+  </data>
+  <data name="EmailItemReviewMessage" xml:space="preserve">
+    <value>Dear &lt;Reviewer&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your review in UAM System.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemReviewSubject" xml:space="preserve">
+    <value>Review to Item Request for &lt;UserID&gt; - &lt;UserName&gt; </value>
+  </data>
+  <data name="EmailItemReviewRejectedMessage" xml:space="preserve">
+    <value>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;This is to notify you the status of your item request.&lt;br&gt;&lt;ReviewedList&gt;&lt;RejectedList&gt;&lt;WholeRejectedMessage&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to amend or delete your rejected &lt;ItemRequestType&gt; Item Request for the request to proceed.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemReviewRejectedSubject" xml:space="preserve">
+    <value>Item Review is Rejected for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="EmailItemRequestItemProviderMessage" xml:space="preserve">
+    <value>Dear &lt;ItemProviderType&gt;, &lt;br&gt;&lt;br&gt;Below item request is already approved. Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to view the item request.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Joined Date: &lt;JoinedDate&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemRequestItemProviderSubject" xml:space="preserve">
+    <value>Item Request is Approved for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="EmailItemRequestDeleteItemProviderMessage" xml:space="preserve">
+    <value>Dear &lt;ItemProviderType&gt;, &lt;br&gt;&lt;br&gt;Below item request is &lt;Status&gt;&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemRequestDeleteItemProviderSubject" xml:space="preserve">
+    <value>Item Request is &lt;Status&gt; for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="NoSystemRequestRequired" xml:space="preserve">
+    <value>There's no System Request required for this Item Request</value>
+  </data>
+  <data name="EmailEmployeeNewMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; &lt;LastDate&gt; has just been &lt;TransactionType&gt;. &lt;br&gt;&lt;br&gt;Admin&lt;br&gt;Please fill in the extension and DID number for the employee through UAM.&lt;br&gt;&lt;br&gt;IT&lt;br&gt;Please fill in the AD Account and Email for the employee through UAM.&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up is required.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="DuplicationRecordMasterItem" xml:space="preserve">
+    <value>Duplication of Record - Item Code exists in the system</value>
+  </data>
+  <data name="EmailItemRequestFirstLevelApproverInfo" xml:space="preserve">
+    <value>&lt;B&gt;Top Management Approval Information&lt;/B&gt;&lt;br&gt;Management Approval: &lt;Approver1ID&gt;&lt;br&gt;Management Remarks: &lt;Approver1Remark&gt;&lt;br&gt;Date (by Management): &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="TransferDateFormat" xml:space="preserve">
+    <value>Please enter Transfer Date in dd/mmm/yyyy format</value>
+  </data>
+  <data name="EmailHandoverItemNotificationMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;This is an acknowledgement of the  &lt;Transaction_Type&gt; of Handover Item for the following item(s):&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Handover By            : &lt;LastUpdated_By_Name&gt;&lt;BR&gt;Creation Date        : &lt;LastUpdated_Date&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemNotificationSubject" xml:space="preserve">
+    <value>Acknowledgement of the &lt;Transaction_Type&gt; of Handover Item for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailHandoverItemNotificationToHRMessage" xml:space="preserve">
+    <value>Dear HR,&lt;BR&gt;&lt;BR&gt;There is an update of Handover Item Information to &lt;B&gt;Damaged&lt;/B&gt; or &lt;B&gt;Lost&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemNotificationPendingCollectionMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;Item(s) are  &lt;B&gt;Pending for your Collection&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemNotificationToHRSubject" xml:space="preserve">
+    <value>Item is Damaged or Lost, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailHandoverItemNotificationPendingCollectionSubject" xml:space="preserve">
+    <value>Item is Pending Collection, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="DuplicationRecordMasterItemCategory" xml:space="preserve">
+    <value>Duplication of Record - Item Category exists in the system</value>
+  </data>
+  <data name="ItemMobilePhoneBrandRequired" xml:space="preserve">
+    <value>Please select Brand information</value>
+  </data>
+  <data name="ItemMobilePhoneCodeInvalid" xml:space="preserve">
+    <value>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</value>
+  </data>
+  <data name="ItemMobilePhoneCodeRequired" xml:space="preserve">
+    <value>Please enter Code information</value>
+  </data>
+  <data name="ItemMobilePhoneModelRequired" xml:space="preserve">
+    <value>Please enter Model No information</value>
+  </data>
+  <data name="ItemMobilePhoneProviderRequired" xml:space="preserve">
+    <value>Please select Provider information</value>
+  </data>
+  <data name="ItemMobilePhoneStatusRequired" xml:space="preserve">
+    <value>Please select Status information</value>
+  </data>
+  <data name="ItemMobilePhoneCompanyRequired" xml:space="preserve">
+    <value>Please select Company information</value>
+  </data>
+  <data name="ItemMobilePhoneIMEIRequired" xml:space="preserve">
+    <value>Please enter IMEI# information</value>
+  </data>
+  <data name="ItemMobilePlanAccountNoRequired" xml:space="preserve">
+    <value>Please enter Account No information</value>
+  </data>
+  <data name="ItemMobilePlanCodeInvalid" xml:space="preserve">
+    <value>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</value>
+  </data>
+  <data name="ItemMobilePlanCodeRequired" xml:space="preserve">
+    <value>Please enter Code information</value>
+  </data>
+  <data name="ItemMobilePlanCompanyRequired" xml:space="preserve">
+    <value>Please select Company information</value>
+  </data>
+  <data name="ItemMobilePlanPhoneNoRequired" xml:space="preserve">
+    <value>Please enter Phone No information</value>
+  </data>
+  <data name="ItemMobilePlanProviderRequired" xml:space="preserve">
+    <value>Please select Provider information</value>
+  </data>
+  <data name="ItemMobilePlanStatusRequired" xml:space="preserve">
+    <value>Please select Status information</value>
+  </data>
+  <data name="ItemMobilePlanDetailContractStatusRequired" xml:space="preserve">
+    <value>Please select Contract information</value>
+  </data>
+  <data name="ItemMobilePlanDetailInvalidDate" xml:space="preserve">
+    <value>Invalid date</value>
+  </data>
+  <data name="ItemMobilePlanDetailInvalidPeriodEndDate" xml:space="preserve">
+    <value>End date must be greater than Start date</value>
+  </data>
+  <data name="ItemMobilePlanDetailInvalidRecontractEligibilityDate" xml:space="preserve">
+    <value>Recontract date must be greater than Start date</value>
+  </data>
+  <data name="ItemMobilePlanDetailPeriodStartDateRequired" xml:space="preserve">
+    <value>Please enter Start information</value>
+  </data>
+  <data name="ItemMobilePlanDetailPlanDescriptionRequired" xml:space="preserve">
+    <value>Please enter Services information</value>
+  </data>
+  <data name="ItemMobilePlanDetailStatusRequired" xml:space="preserve">
+    <value>Please select Status information</value>
+  </data>
+  <data name="ItemMobilePlanValueAddedCodeRequired" xml:space="preserve">
+    <value>Please select Code information</value>
+  </data>
+  <data name="ItemMobilePlanValueAddedInvalidDate" xml:space="preserve">
+    <value>Invalid date</value>
+  </data>
+  <data name="ItemMobilePlanValueAddedInvalidPeriodEndDate" xml:space="preserve">
+    <value>End date must be greater than Start date</value>
+  </data>
+  <data name="ItemMobilePlanValueAddedPeriodStartDateRequired" xml:space="preserve">
+    <value>Please enter Start information</value>
+  </data>
+  <data name="ItemMobilePhoneRemarkMaxChars" xml:space="preserve">
+    <value>Please enter text not more than 2000 characters.</value>
+  </data>
+  <data name="ItemMobilePlanDetailPlanDescriptionMaxChars" xml:space="preserve">
+    <value>Please enter text not more than 2000 characters.</value>
+  </data>
+  <data name="ItemMobilePlanDetailRemarkMaxChars" xml:space="preserve">
+    <value>Please enter text not more than 2000 characters.</value>
+  </data>
+  <data name="ItemCarParkCarPlateNoRequired" xml:space="preserve">
+    <value>Please enter Car Plate# information</value>
+  </data>
+  <data name="ItemCarParkCodeInvalid" xml:space="preserve">
+    <value>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</value>
+  </data>
+  <data name="ItemCarParkCodeRequired" xml:space="preserve">
+    <value>Please enter Code information</value>
+  </data>
+  <data name="ItemCarParkCompanyRequired" xml:space="preserve">
+    <value>Please select Company information</value>
+  </data>
+  <data name="ItemCarParkDetailCarPlateNoRequired" xml:space="preserve">
+    <value>Please enter Car Plate# information</value>
+  </data>
+  <data name="ItemCarParkDetailInvalidDate" xml:space="preserve">
+    <value>Invalid date</value>
+  </data>
+  <data name="ItemCarParkDetailInvalidPeriodEndDate" xml:space="preserve">
+    <value>End date must be greater than Start date</value>
+  </data>
+  <data name="ItemCarParkDetailIUCodeRequired" xml:space="preserve">
+    <value>Please enter IU# information</value>
+  </data>
+  <data name="ItemCarParkDetailPeriodStartDateRequired" xml:space="preserve">
+    <value>Please enter Start Date information</value>
+  </data>
+  <data name="ItemCarParkDetailRemarkMaxChars" xml:space="preserve">
+    <value>Please enter text not more than 2000 characters.</value>
+  </data>
+  <data name="ItemCarParkInvalidDate" xml:space="preserve">
+    <value>Invalid date</value>
+  </data>
+  <data name="ItemCarParkInvalidPeriodEndDate" xml:space="preserve">
+    <value>End date must be greater than Start date</value>
+  </data>
+  <data name="ItemCarParkIUCodeRequired" xml:space="preserve">
+    <value>Please enter IU# information</value>
+  </data>
+  <data name="ItemCarParkPeriodStartDateRequired" xml:space="preserve">
+    <value>Please enter Start Date information</value>
+  </data>
+  <data name="ItemCarParkRemarkMaxChars" xml:space="preserve">
+    <value>Please enter text not more than 2000 characters.</value>
+  </data>
+  <data name="ItemCarParkStatusRequired" xml:space="preserve">
+    <value>Please select Status information</value>
+  </data>
+  <data name="DuplicationRecordItemCarPark" xml:space="preserve">
+    <value>Duplication of record, code or detail already exist.</value>
+  </data>
+  <data name="DuplicationRecordItemMobilePhone" xml:space="preserve">
+    <value>Duplication of record, code already exist.</value>
+  </data>
+  <data name="DuplicationRecordItemMobilePlan" xml:space="preserve">
+    <value>Duplication of record, code or detail or value added already exist.</value>
+  </data>
+  <data name="ItemMobilePlanInvalidPhoneNo" xml:space="preserve">
+    <value>Please enter a valid number</value>
+  </data>
+  <data name="DuplicationRecordItemCorporateCard" xml:space="preserve">
+    <value>Duplication of record, code already exist.</value>
+  </data>
+  <data name="ItemCorporateCardBankRequired" xml:space="preserve">
+    <value>Please enter Bank information</value>
+  </data>
+  <data name="ItemCorporateCardCardHolderNameRequired" xml:space="preserve">
+    <value>Please enter Card Holder Name information</value>
+  </data>
+  <data name="ItemCorporateCardCardNoRequired" xml:space="preserve">
+    <value>Please enter Card No information</value>
+  </data>
+  <data name="ItemCorporateCardCardTypeRequired" xml:space="preserve">
+    <value>Please select Card Type information</value>
+  </data>
+  <data name="ItemCorporateCardCodeInvalid" xml:space="preserve">
+    <value>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</value>
+  </data>
+  <data name="ItemCorporateCardCodeRequired" xml:space="preserve">
+    <value>Please enter Code information</value>
+  </data>
+  <data name="ItemCorporateCardCompanyRequired" xml:space="preserve">
+    <value>Please select Company information</value>
+  </data>
+  <data name="ItemCorporateCardCreditLimitInvalid" xml:space="preserve">
+    <value>Please enter currency value of Credit Limit information</value>
+  </data>
+  <data name="ItemCorporateCardCreditLimitInvalidRange" xml:space="preserve">
+    <value>Please enter valid amount of Credit Limit information</value>
+  </data>
+  <data name="ItemCorporateCardCreditLimitRequired" xml:space="preserve">
+    <value>Please enter Credit Limit information</value>
+  </data>
+  <data name="ItemCorporateCardCurrencyRequired" xml:space="preserve">
+    <value>Please enter Currency information</value>
+  </data>
+  <data name="ItemCorporateCardDisplayedNameRequired" xml:space="preserve">
+    <value>Please enter Name Displayed in Card information</value>
+  </data>
+  <data name="ItemCorporateCardExpiryDateRequired" xml:space="preserve">
+    <value>Please enter Expiry Date information</value>
+  </data>
+  <data name="ItemCorporateCardRemarkMaxChars" xml:space="preserve">
+    <value>Please enter text not more than 2000 characters.</value>
+  </data>
+  <data name="ItemCorporateCardStatusRequired" xml:space="preserve">
+    <value>Please select Status information</value>
+  </data>
+  <data name="ItemCorporateCardCardNoInvalid" xml:space="preserve">
+    <value>Please enter valid Card No information</value>
+  </data>
+  <data name="ItemMobilePlanDetailDuplicateActive" xml:space="preserve">
+    <value>Only one active plan is allowed. Please verify your entry.</value>
+  </data>
+  <data name="CommentRequired" xml:space="preserve">
+    <value>Please fill your comment</value>
+  </data>
+  <data name="InvalidEndDate" xml:space="preserve">
+    <value>End date must be greater than start date</value>
+  </data>
+  <data name="DefaultValueAddedRequired" xml:space="preserve">
+    <value>Please select Default Value Added status</value>
+  </data>
+  <data name="DuplicationRecordItemBankToken" xml:space="preserve">
+    <value>Duplication of record, bank token already exist</value>
+  </data>
+  <data name="DuplicationRecordMasterBankTokenEntityDetail" xml:space="preserve">
+    <value>Duplication of record, Bank Token Entity Detail already exist</value>
+  </data>
+  <data name="DuplicationRecordMasterBankTokenEntityGroup" xml:space="preserve">
+    <value>Duplication of record, Bank Token Entity Group already exist</value>
+  </data>
+  <data name="MasterBankTokenEntityDetailEntityRequired" xml:space="preserve">
+    <value>Please select Company information</value>
+  </data>
+  <data name="MasterBankTokenEntityGroupBankRequired" xml:space="preserve">
+    <value>Please select Bank information</value>
+  </data>
+  <data name="MasterBankTokenEntityGroupDescriptionRequired" xml:space="preserve">
+    <value>Please enter Company Group information</value>
+  </data>
+  <data name="MasterBankTokenEntityGroupStatusRequired" xml:space="preserve">
+    <value>Please select Status information</value>
+  </data>
+  <data name="MasterBankTokenEntityDetailEntityDuplicate" xml:space="preserve">
+    <value>Please check if Company is selected multiple times</value>
+  </data>
+  <data name="ItemBankTokenBankRequired" xml:space="preserve">
+    <value>Please select Bank information</value>
+  </data>
+  <data name="ItemBankTokenEntityGroupRequired" xml:space="preserve">
+    <value>Please select Company Group information</value>
+  </data>
+  <data name="ItemBankTokenSerialNumberRequired" xml:space="preserve">
+    <value>Please enter Serial Number information</value>
+  </data>
+  <data name="ItemBankTokenStatusRequired" xml:space="preserve">
+    <value>Please select Status information</value>
+  </data>
+  <data name="DuplicationRecordTelephoneNumber" xml:space="preserve">
+    <value>Duplication of Record - Ext No is exists in the system</value>
+  </data>
+  <data name="AccessRightBankTokenRequired" xml:space="preserve">
+    <value>Please select Bank Token Access Right</value>
+  </data>
+  <data name="ExtNoInUsed" xml:space="preserve">
+    <value>Ext Number is in used. Please select another Ext Number</value>
+  </data>
+  <data name="EmailRequestFulfillmentNotificationMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;This is an acknowledgement of the request fulfillment for the following item(s):&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Fulfilled By            : &lt;LastUpdated_By_Name&gt;&lt;BR&gt;Fulfilled Date        : &lt;LastUpdated_Date&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt; Item Description: &lt;Item_Description&gt;&lt;BR&gt; Remark: &lt;Remark&gt;&lt;BR&gt;&lt;BR&gt;&lt;RequestItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailRequestFulfillmentNotificationSubject" xml:space="preserve">
+    <value>Acknowledgement of the request fulfillment for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="PurchaseFormItemInvalid" xml:space="preserve">
+    <value>Items in handover form must have Purchasing status.</value>
+  </data>
+  <data name="BankNameRequired" xml:space="preserve">
+    <value>Please enter Bank Name information</value>
+  </data>
+  <data name="RoleRequired" xml:space="preserve">
+    <value>Please enter Role information</value>
+  </data>
+  <data name="EmailSupervisorNotificationMessage" xml:space="preserve">
+    <value>Dear &lt;Supervisor&gt;, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; has been activated.&lt;br&gt;Please submit item or system access request for the respective employee via UAM. &lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEmployeeDeactivatedNotificationMessage" xml:space="preserve">
+    <value>Dear all, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; has been deactivated.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailSupervisorNotificationSubject" xml:space="preserve">
+    <value>Employee has been activated &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="EmailEmployeeDeactivatedNotificationSubject" xml:space="preserve">
+    <value>Employee has been deactivated &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="UpdateBankTokenStatus" xml:space="preserve">
+    <value>Please update status to Available, Lost ,Damaged or Returned to Bank</value>
+  </data>
+  <data name="DuplicationRecordRequestAction" xml:space="preserve">
+    <value>Duplication of Record - Request action already exists</value>
+  </data>
+  <data name="EmailLoginInfoMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;AppSummary&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailLoginInfoSubjectApp" xml:space="preserve">
+    <value>Your Login information to &lt;App&gt;</value>
+  </data>
+  <data name="RecordNotFound" xml:space="preserve">
+    <value>Record is not found.</value>
+  </data>
+  <data name="EmailITApprovedMessage" xml:space="preserve">
+    <value>Dear Limited Admin, &lt;br&gt;&lt;br&gt;Please follow up if installation and enabling of windows AD access are required for the approved request.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailITApprovedSubject" xml:space="preserve">
+    <value>Request is Approved for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</value>
+  </data>
+  <data name="ResignationEmailOffWarning" xml:space="preserve">
+    <value>Resignation notification is turned off. This action will not send notifications to all.</value>
+  </data>
+  <data name="ResignationEmailOnWarning" xml:space="preserve">
+    <value>This action will send a resignation email notification.</value>
+  </data>
+  <data name="GrantUAMApproverAccessConfirmation" xml:space="preserve">
+    <value>Do you want to continue to grant UAM Approval and Requester access?</value>
+  </data>
+  <data name="GrantUAMRequesterAccessConfirmation" xml:space="preserve">
+    <value>Do you want to continue to grant UAM Requester access?</value>
+  </data>
+  <data name="RevokeUAMAccessConfirmation" xml:space="preserve">
+    <value>Do you want to continue to revoke UAM access?</value>
+  </data>
+  <data name="EmailEmployeeAcknowledgementOfUpdateAccessMessage" xml:space="preserve">
+    <value>Dear &lt;Actor&gt;,&lt;br&gt;&lt;br&gt;Employee &lt;Employee_ID&gt; - &lt;Employee_Name&gt; access in &lt;System_Name&gt; has been &lt;Action&gt;.&lt;br&gt;&lt;br&gt;Role : &lt;Roles&gt;&lt;br&gt;Effective Date : &lt;Effective_Date&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEmployeeAcknowledgementOfUpdateAccessSubject" xml:space="preserve">
+    <value>Acknowledgement of &lt;Action&gt; access in &lt;System_Name&gt; for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="BankAccountNameRequired" xml:space="preserve">
+    <value>Please enter Bank Account Name information (for RCS User creation)</value>
+  </data>
+  <data name="EmailEmployeeResignationCancelSubject" xml:space="preserve">
+    <value>Cancellation of Resignation &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="EPSBody" xml:space="preserve">
+    <value>Kindly respond to this email before &lt;CutoffDate&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EPSFooter" xml:space="preserve">
+    <value>Please take note that information filled-in should not contain any open/close square bracket. </value>
+    <comment>&lt;br&gt;Please confirm your response before sending the email and take note that information filled-in should not contain the open/close square bracket. Upon sending this email your response will be processed by UAM and you will not require to login to the system.</comment>
+  </data>
+  <data name="EPSHeader" xml:space="preserve">
+    <value>Respond to UAM Request&lt;br&gt;&lt;br&gt;Please fill in the blanks between the brackets. &lt;br&gt;</value>
+  </data>
+  <data name="EPSGeneralError" xml:space="preserve">
+    <value>UAM is unable to process your approval in &lt;RequestType&gt;  due to the following. &lt;br&gt;&lt;br&gt;
+&lt;Errors&gt;&lt;br&gt;&lt;br&gt;Please resubmit or contact support.&lt;br&gt;&lt;br&gt;&lt;RequestInfo&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemNotificationCancelMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;,&lt;BR&gt;&lt;BR&gt;Item handover is  &lt;B&gt;Cancelled&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemNotificationCancelSubject" xml:space="preserve">
+    <value>Item Handover is Cancelled, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="InvalidApprovalStatus" xml:space="preserve">
+    <value>Approval status is mandatory and must be Approved or Rejected.</value>
+  </data>
+  <data name="InvalidRequestStatus" xml:space="preserve">
+    <value>Request status has been updated by another user.</value>
+  </data>
+  <data name="RemarksRequired" xml:space="preserve">
+    <value>Remark is mandatory when a request is rejected.</value>
+  </data>
+  <data name="InvalidUser" xml:space="preserve">
+    <value>You do not have the necessary access right to perform the transaction.</value>
+  </data>
+  <data name="LoginInfo" xml:space="preserve">
+    <value>Below is the login information for your reference.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="RequestInfo" xml:space="preserve">
+    <value>Below is the request information for your reference.&lt;br&gt;&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="ItemProviderRejectedMessage" xml:space="preserve">
+    <value>&lt;br&gt;Your &lt;ItemProviderType&gt; item request has been rejected by &lt;ActionBy&gt;.</value>
+  </data>
+  <data name="ItemProviderReviewedMessage" xml:space="preserve">
+    <value>&lt;br&gt;Your &lt;ItemProviderType&gt; item request has been reviewed by &lt;ActionBy&gt;.</value>
+  </data>
+  <data name="WholeRejectedMessage" xml:space="preserve">
+    <value>&lt;br&gt;&lt;br&gt;Thus your whole request is rejected.</value>
+  </data>
+  <data name="EmailItemApprovalMessage" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;&lt;b&gt;Request Information&lt;b&gt;&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailUserApprovalTwoMessage" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailUserApprovalMessage" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailPasswordRequired" xml:space="preserve">
+    <value>Please enter Email Password information</value>
+  </data>
+  <data name="ForgotEmailPassword" xml:space="preserve">
+    <value>Please note that the application login password is similar as your Outlook Email password. If you have forgotten your Outlook Email password please contact the Email Administrator or IT Helpdesk to reset.</value>
+  </data>
+  <data name="ConfirmFulfillment" xml:space="preserve">
+    <value>Do you want to proceed with fulfillment of item &lt;ItemDesc&gt; request &lt;RequestRefNo&gt;?</value>
+  </data>
+  <data name="ContinueConfirmation" xml:space="preserve">
+    <value>This employee had tendered the resignation. &lt;br&gt; Do you want to continue?</value>
+  </data>
+  <data name="DuplicationofRecord" xml:space="preserve">
+    <value>Duplication of Record - Item is already selected</value>
+  </data>
+  <data name="ExitClearanceConfirmation" xml:space="preserve">
+    <value>Do you want to set as CLEAR ?</value>
+  </data>
+  <data name="FulfillmentDone" xml:space="preserve">
+    <value>Request's fulfillment is done. Do you want to print?</value>
+  </data>
+  <data name="NotSendEmailToITInfo" xml:space="preserve">
+    <value>Email Notification to IT will not be sent because employee's e-mail still not provided.</value>
+  </data>
+  <data name="PrintConfimation" xml:space="preserve">
+    <value>Do you want to print Employee Access Rights Clearance report for this user?</value>
+  </data>
+  <data name="RoleConfirmation" xml:space="preserve">
+    <value>Please confirm the account type for the user:</value>
+  </data>
+  <data name="ShowSystemRequest" xml:space="preserve">
+    <value>Do you want to continue to setup the access right?</value>
+  </data>
+  <data name="UAMAccessConfirmation" xml:space="preserve">
+    <value>Do you want to continue give UAM access?</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>approved</value>
+  </data>
+  <data name="DeleteTransferDept" xml:space="preserve">
+    <value>The below Transfer of Department Information has been deleted.&lt;br/&gt;</value>
+  </data>
+  <data name="ItemRequest" xml:space="preserve">
+    <value>item request</value>
+  </data>
+  <data name="NewTransferDept" xml:space="preserve">
+    <value>There is a New Transfer of Department Information.&lt;br/&gt;</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>rejected</value>
+  </data>
+  <data name="SystemRequest" xml:space="preserve">
+    <value>system request</value>
+  </data>
+  <data name="UpdateTransferDept" xml:space="preserve">
+    <value>There is an Update Transfer of Department Information.&lt;br/&gt;</value>
+  </data>
+  <data name="EmailEPSACKForItemRequest" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;
+This is an acknowledgement email of your approval submitted via Email. Below item request has been &lt;ApprovalStatus&gt;.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;
+Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailLostItemReportSubmitMessage" xml:space="preserve">
+    <value>Dear &lt;ItemProvider&gt;, &lt;br&gt;&lt;br&gt;There is a &lt;ItemStatus&gt; item report.&lt;br&gt;Please acknowledge this report via UAM.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Employee : &lt;EmployeeID&gt;-&lt;EmployeeName&gt;&lt;br&gt;Item : &lt;Item&gt;&lt;br&gt;Date : &lt;Date&gt;&lt;br&gt;Remarks : &lt;Remarks&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEPSACKForUserRequest" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;
+This is an acknowledgement email of your approval submitted via Email. Below request to create or update user's access rights in &lt;App&gt; has been &lt;ApprovalStatus&gt;.&lt;br&gt;&lt;br&gt;
+Login Information&lt;br&gt;
+User ID : &lt;UserID&gt;&lt;br&gt;
+User Name : &lt;UserName&gt;&lt;br&gt;
+Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;
+Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;
+This is system generated e-mail.&lt;br&gt;
+Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailLostItemReportSubmitSubject" xml:space="preserve">
+    <value>&lt;ItemStatus&gt; Item Report &lt;EmployeeID&gt;-&lt;EmployeeName&gt;</value>
+  </data>
+  <data name="ContinueConfirmationMessage" xml:space="preserve">
+    <value>Do you want to continue?</value>
+  </data>
+  <data name="MessageReportLostApprove" xml:space="preserve">
+    <value>Do you want to proceed with Acknowledgement of &lt;ItemStatus&gt; item - &lt;ItemDesc&gt;?</value>
+  </data>
+  <data name="MessageReportLostReject" xml:space="preserve">
+    <value>Do you want to proceed Cancellation of &lt;ItemStatus&gt; item - &lt;ItemDesc&gt;?</value>
+  </data>
+  <data name="MessageSelectItemDate" xml:space="preserve">
+    <value>Please select item date</value>
+  </data>
+  <data name="MessageSelectItemStatus" xml:space="preserve">
+    <value>Please select item status</value>
+  </data>
+  <data name="EmailLostItemReportAcknowledgeMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your &lt;ItemStatus&gt; item report has been &lt;Status&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Detail&lt;/b&gt;&lt;br&gt;Employee : &lt;EmployeeID&gt;-&lt;EmployeeName&gt;&lt;br&gt;Item : &lt;Item&gt;&lt;br&gt;Date : &lt;Date&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailLostItemReportAcknowledgeSubject" xml:space="preserve">
+    <value>&lt;Status&gt; of &lt;ItemStatus&gt; Item &lt;EmployeeID&gt;-&lt;EmployeeName&gt;</value>
+  </data>
+  <data name="AutoCreateRequestItem" xml:space="preserve">
+    <value>Auto Create Request Item Ref No :</value>
+  </data>
+  <data name="ConfirmationReissueItemMessage" xml:space="preserve">
+    <value>Do you want to reissue new item?</value>
+  </data>
+  <data name="AutoCreateRequestRemarkLostDamage" xml:space="preserve">
+    <value>This request is auto created based on Lost/ Damage Report. Original Request Ref No :</value>
+  </data>
+  <data name="LocationRequired" xml:space="preserve">
+    <value>Please enter Location information</value>
+  </data>
+  <data name="SelectBankTokenDetail" xml:space="preserve">
+    <value>Please select Bank Token detail</value>
+  </data>
+  <data name="SelectTokenNoOrBankAccessCode" xml:space="preserve">
+    <value>Please select token number/ bank access code</value>
+  </data>
+  <data name="MessageEnterRemark" xml:space="preserve">
+    <value>Please enter remark.</value>
+  </data>
+  <data name="EmailHandoverItemNotificationProcessingMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;&lt;ItemProvider_desc&gt; is processing your item&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemNotificationProcessingSubject" xml:space="preserve">
+    <value>&lt;ItemProvider_desc&gt; is processing your item, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="ContinueToHandoverReturn" xml:space="preserve">
+    <value>This token still have remining access. Do you want to proceed with return process?</value>
+  </data>
+  <data name="ContinueToProcessing" xml:space="preserve">
+    <value>Do you want to proceed with processing new item?</value>
+  </data>
+  <data name="AllRequestedAccessIsRemoval" xml:space="preserve">
+    <value>No addtional access is added. Do you want to proceed with processing new item?</value>
+  </data>
+  <data name="TokenHasNoAccess" xml:space="preserve">
+    <value>All access in this token will be removed. Do you want to proceed with return process?</value>
+  </data>
+  <data name="EmailItemRequestCorpSecApproverInfo" xml:space="preserve">
+    <value>&lt;B&gt;Corporate Secretary Information&lt;/B&gt;&lt;br&gt;Corporate Secretary Approval: &lt;Approver1ID&gt;&lt;br&gt;Corporate Secretary Remarks: &lt;Approver1Remark&gt;&lt;br&gt;Date (by Corporate Secretary): &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="ContinueSystemRequestConfirmation" xml:space="preserve">
+    <value>Do you want to continue with System Request?</value>
+  </data>
+  <data name="DeleteBankTokenRequestConfirmation" xml:space="preserve">
+    <value>Do you want to delete this bank token request?</value>
+  </data>
+  <data name="NoItemIssued" xml:space="preserve">
+    <value>No item is issued to this employee yet.</value>
+  </data>
+  <data name="SubmitConfirmation" xml:space="preserve">
+    <value>Do you want to submit this request?</value>
+  </data>
+  <data name="EmailExitReminderSubject" xml:space="preserve">
+    <value>Reminder of the employee's last day (&lt;Employee_ID&gt; - &lt;Employee_Name&gt;)</value>
+  </data>
+  <data name="EmailExitReminderToEmployeeMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;br&gt;&lt;br&gt;Your last day of service is today &lt;PhysicalLast_Day&gt;. Please prepare necessary loan items to be returned to the following departments: Immediate Supervisor, IT Department, Corp Sec Department, HR &amp; Admin Department. &lt;br&gt;&lt;br&gt;List of Issued Item &lt;br&gt; &lt;HandoverItems&gt;&lt;CheckList&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;</value>
+  </data>
+  <data name="EmailExitReminderToOthersMessage" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;Last day of service of &lt;Employee_Name&gt; will be on &lt;PhysicalLast_Day&gt;. Please perform UAM exit clearance and ensure all issued items to be returned.&lt;br&gt;&lt;br&gt;List of Issued Item &lt;br&gt;&lt;HandoverItems&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;</value>
+  </data>
+  <data name="EmployeeIDRequiredSelect" xml:space="preserve">
+    <value>Please select Employee ID information</value>
+    <comment>Please select Employee ID information</comment>
+  </data>
+  <data name="ItemTypeRequiredSelect" xml:space="preserve">
+    <value>Please select Item Type information</value>
+    <comment>Please select Item Type information</comment>
+  </data>
+  <data name="CurrentDepartment" xml:space="preserve">
+    <value>Current Department</value>
+  </data>
+  <data name="NewDepartment" xml:space="preserve">
+    <value>New Department</value>
+  </data>
+  <data name="EmailItemRequestDeleteFailMessage" xml:space="preserve">
+    <value>Dear Limited Admin,&lt;br&gt;&lt;br&gt;Deleting the item request has failed when the employee was transfered to new department. Please see details below.&lt;br&gt;&lt;br&gt;&lt;b&gt;Request Information&lt;/b&gt;&lt;br&gt;&lt;br&gt;Request Form: &lt;ref_no&gt;&lt;br&gt;Employee Name: &lt;emp_name&gt;&lt;br&gt;IT Status: &lt;it_status&gt;&lt;br&gt;Admin Status: &lt;admin_status&gt;&lt;br&gt;Corp.Sec. Status: &lt;corpsec_status&gt;&lt;br&gt;Form Status: &lt;form_status&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Employee Information&lt;/b&gt;&lt;br&gt;&lt;br&gt;Employee ID:&lt;emp_id&gt;&lt;br&gt;Employee Name:&lt;emp_name&gt; &lt;br&gt;Department:&lt;emp_dept_desc&gt;&lt;br&gt;Designation:&lt;emp_designation&gt;&lt;br&gt;&lt;br&gt;Transfer Department:&lt;transfer_dept&gt;&lt;br&gt;Transfer Designation:&lt;transfer_designation&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemRequestDeleteFailSubject" xml:space="preserve">
+    <value>Deleting the item request &lt;ref_no&gt; has failed</value>
+  </data>
+  <data name="EmailSystemRequestUpdateFailMessage" xml:space="preserve">
+    <value>Dear Limited Admin,&lt;br&gt;&lt;br&gt;Updating the system access has failed when the employee was transfered to new department. Please see details below.&lt;br&gt;&lt;br&gt;&lt;b&gt;System Information&lt;/b&gt;&lt;br&gt;System Code: &lt;system_code&gt;&lt;br&gt;System Description: &lt;system_description&gt;&lt;br&gt;Organization Description: &lt;orgstruct_desc&gt;&lt;br&gt;Company Name:&lt;company_name&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Employee Information&lt;/b&gt;&lt;br&gt;Employee ID:&lt;emp_id&gt;&lt;br&gt;Employee Name:&lt;emp_name&gt;&lt;br&gt;Department:&lt;emp_dept_desc&gt;&lt;br&gt;Designation:&lt;emp_designation&gt;&lt;br&gt;&lt;br&gt;Transfer 
+
+Department:&lt;transfer_dept&gt;&lt;br&gt;Transfer Designation:&lt;transfer_designation&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailSystemRequestUpdateFailSubject" xml:space="preserve">
+    <value>Updating the access of &lt;system_description&gt; has failed</value>
+  </data>
+  <data name="ItemRequestAutoApproved" xml:space="preserve">
+    <value>This item request is auto approved - Transfer of Department</value>
+  </data>
+  <data name="JoinedDateRequired" xml:space="preserve">
+    <value>Please enter Joined Date</value>
+  </data>
+  <data name="ApproverCheck" xml:space="preserve">
+    <value>Selected Delegatee cannot be the same user as Approver</value>
+  </data>
+  <data name="ApproverRequired" xml:space="preserve">
+    <value>Please select Approver</value>
+  </data>
+  <data name="ContorlTypeRequired" xml:space="preserve">
+    <value>Please select Control Type</value>
+  </data>
+  <data name="DelegateeRequired" xml:space="preserve">
+    <value>Please select Delegatee</value>
+  </data>
+  <data name="DelegationPeriodFromRequired" xml:space="preserve">
+    <value>Please enter Delegation Period From</value>
+  </data>
+  <data name="DelegationPeriodToRequired" xml:space="preserve">
+    <value>Please enter Delegation Period To</value>
+  </data>
+  <data name="DIDNoRequired" xml:space="preserve">
+    <value>Please enter DID No</value>
+  </data>
+  <data name="ExtNoRequired" xml:space="preserve">
+    <value>Please enter Ext No</value>
+  </data>
+  <data name="HandlerRequired" xml:space="preserve">
+    <value>Please select Handler</value>
+  </data>
+  <data name="IssuedDateRequired" xml:space="preserve">
+    <value>Please enter Issued Date</value>
+  </data>
+  <data name="ItemColumnRequired" xml:space="preserve">
+    <value>Please select Item Column</value>
+  </data>
+  <data name="ItemFormRequired" xml:space="preserve">
+    <value>Please select Item Form</value>
+  </data>
+  <data name="ItemProviderRequired" xml:space="preserve">
+    <value>Please select Item Provider</value>
+  </data>
+  <data name="RequesterCheck" xml:space="preserve">
+    <value>Selected Delegatee cannot be the same user as Requester</value>
+  </data>
+  <data name="RequesterRequired" xml:space="preserve">
+    <value>Please select Requester</value>
+  </data>
+  <data name="RequestFilterRequired" xml:space="preserve">
+    <value>Please select Request Filter</value>
+  </data>
+  <data name="StatusRequired" xml:space="preserve">
+    <value>Please select Status</value>
+  </data>
+  <data name="TotalQuantityRange" xml:space="preserve">
+    <value>Please enter Total Quantity between 1 and 999 and no decimal point is allowed</value>
+  </data>
+  <data name="StopDelegationConfirmation" xml:space="preserve">
+    <value>Do you want to stop this delegation?</value>
+  </data>
+  <data name="DuplicationRecordEmailLog" xml:space="preserve">
+    <value>Duplication of Record - Email Log exists in the system</value>
+  </data>
+  <data name="EmailITUpdateADAccountMessage" xml:space="preserve">
+    <value>Dear IT, &lt;br&gt;&lt;br&gt;AD account or email address for &lt;EmpID&gt; - &lt;EmpName&gt; has been updated. Please follow up with Lync account setup if necessary.&lt;br&gt;&lt;br&gt;&lt;ADAccount&gt;&lt;br&gt;&lt;br&gt;&lt;Email&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailITUpdateADAccountSubject" xml:space="preserve">
+    <value>Lync account for &lt;EmpID&gt; - &lt;EmpName&gt;</value>
+  </data>
+  <data name="EmployeeImport_empty" xml:space="preserve">
+    <value>(empty)</value>
+  </data>
+  <data name="EmployeeImport_IsUpdatedFromTo" xml:space="preserve">
+    <value>- [{0}] value is updated : from '{1}' to '{2}'.</value>
+  </data>
+  <data name="EmployeeImport_notFoundInTheSystem" xml:space="preserve">
+    <value>- [{0}] {1} is not found in the system</value>
+  </data>
+  <data name="EmployeeImport_EmailNotificationMessage" xml:space="preserve">
+    <value>Dear HR,&lt;br&gt;&lt;br&gt;There is a new employee import data.&lt;br&gt;&lt;br&gt;Filename : &lt;FileName&gt;&lt;br&gt;Import Date : &lt;ImportDate&gt;&lt;br&gt;&lt;br&gt;&lt;Detail&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmployeeImport_EmailNotificationSubject" xml:space="preserve">
+    <value>Employee Import Notification (&lt;ImportDate&gt;, &lt;FileName&gt;)</value>
+  </data>
+  <data name="EmployeeImport_EmployeeChangesMessage" xml:space="preserve">
+    <value>Employee info update : &lt;br&gt;&lt;br&gt;&lt;Fields&gt;</value>
+  </data>
+  <data name="EmployeeImport_EmployeeTransferChangesMessage" xml:space="preserve">
+    <value>Pending transfer department update : &lt;br&gt;&lt;br&gt;&lt;Fields&gt;</value>
+  </data>
+  <data name="EmployeeImport_EmployeeTransferNewMessage" xml:space="preserve">
+    <value>Pending transfer department : &lt;br&gt;&lt;br&gt;&lt;Fields&gt;</value>
+  </data>
+  <data name="EmployeeImport_FieldExceeds" xml:space="preserve">
+    <value>- [{0}] value exceeds {1} chars: {2}</value>
+  </data>
+  <data name="EmployeeImport_FieldIsInvalid" xml:space="preserve">
+    <value>- [{0}] value  is invalid.</value>
+  </data>
+  <data name="EmployeeImport_FieldIsRequiredInExcel" xml:space="preserve">
+    <value>- [{0}] value is required in excel file.</value>
+  </data>
+  <data name="EmployeeImport_TransferDepartmentIsCancelled" xml:space="preserve">
+    <value>Cancellation of Transfer Department.</value>
+  </data>
+  <data name="EmployeeImport_EmailCreationNewEmployeeMessage" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;This is to notify you, new employee(s) has been imported to UAM.&lt;br&gt;&lt;br&gt;IT&lt;br&gt;Please fill in the AD Account and Email for the employee through UAM.&lt;br&gt;&lt;br&gt;HR&lt;br&gt;Please fill in Location for the employee through UAM.&lt;br&gt;&lt;br&gt;Admin&lt;br&gt;Please fill in the extension and DID number for the employee through UAM.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;Detail&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmployeeImport_EmailCreationNewEmployeeSubject" xml:space="preserve">
+    <value>Creation Employee Notification (&lt;ImportDate&gt;, &lt;FileName&gt;)</value>
+  </data>
+  <data name="DuplicationRecordDepartment" xml:space="preserve">
+    <value>Duplication of Record -Department exists in the system</value>
+  </data>
+  <data name="EmployeeImport_OfficialLastDayIsUpdatedWithoutPhysicalLastDay" xml:space="preserve">
+    <value>[Official Last Date] is updated. Please update [Physical Last Date] through {0} to initiate Exit Clearance process.</value>
+  </data>
+  <data name="EmployeeImport_CancellationOfResignation" xml:space="preserve">
+    <value>Withdrawal of Resignation.</value>
+  </data>
+  <data name="EmployeeImport_ErrorNotificationSubject" xml:space="preserve">
+    <value>Employee Import Error Notification</value>
+  </data>
+  <data name="EmployeeImport_DeactiveEmployeeInBoth" xml:space="preserve">
+    <value>Please deactivate the employee in UAM and UAM - Others.</value>
+  </data>
+  <data name="EmployeeImport_DeactiveEmployeeInUAM" xml:space="preserve">
+    <value>Please deactivate the employee in UAM.</value>
+  </data>
+  <data name="EmployeeImport_DeactiveEmployeeInUAMOthers" xml:space="preserve">
+    <value>Please deactivate the employee in UAM - Others.</value>
+  </data>
+  <data name="EmployeeImport_InvalidUpdate" xml:space="preserve">
+    <value>Invalid Update.</value>
+  </data>
+  <data name="EmployeeImport_CancellationOfExitClearance" xml:space="preserve">
+    <value>Exit Clearance has been cancelled.</value>
+  </data>
+  <data name="EmployeeImport_UpdateTransferDate" xml:space="preserve">
+    <value>Please update [Transfer Date] through {0} to initiate transfer department process.</value>
+  </data>
+  <data name="ChooseExistingMobile" xml:space="preserve">
+    <value>Choose existing Phone to be returned:</value>
+  </data>
+  <data name="RecontractMobileConfirmation" xml:space="preserve">
+    <value>This plan comes with free phone. Do you want to process the free phone?</value>
+  </data>
+  <data name="KeyLocationRequired" xml:space="preserve">
+    <value>Please enter Key Location information</value>
+  </data>
+  <data name="KeyNameRequired" xml:space="preserve">
+    <value>Please enter Key Name information</value>
+  </data>
+  <data name="KeyTypeRequired" xml:space="preserve">
+    <value>Please enter Key Type information</value>
+  </data>
+  <data name="EmployeeImport_ErrorNotification" xml:space="preserve">
+    <value>Employee Import Error</value>
+  </data>
+  <data name="EmployeeImport_ErrorNotificationMessage" xml:space="preserve">
+    <value>Dear HR,&lt;br&gt;&lt;br&gt;There is an unexpected error occured when importing file to UAM.&lt;br&gt;If the problem still exists after a few rounds of trying, we would appreciate if you could report this issue to us.&lt;br&gt;&lt;br&gt; &lt;Detail&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmployeeImport_notCorrectPositionTypeInTheSystem" xml:space="preserve">
+    <value>[{0}] {1} is not a {0} in the system.</value>
+  </data>
+  <data name="EmployeeImport_AffectedEmployee" xml:space="preserve">
+    <value>Affected Employee :</value>
+  </data>
+  <data name="EmailEmployeeReplacementMessage" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;This is a notification of &lt;EmployeePosition&gt; replacement. &lt;FromEmployeeName&gt; (&lt;FromEmployeeID&gt;) will be replaced by &lt;ToEmployeeName&gt; (&lt;ToEmployeeID&gt;) with immediate effect from today.&lt;br&gt;&lt;br&gt; The following employees will be effected by this replacement.&lt;br&gt; &lt;EmployeeList&gt; &lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEmployeeReplacementSubject" xml:space="preserve">
+    <value>Notification of &lt;EmployeePosition&gt; replacement for &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="EmployeeImport_HeaderFileDoesNotMatch" xml:space="preserve">
+    <value>Header file doesn't match</value>
+  </data>
+  <data name="ItemRequestHasBeenHandover" xml:space="preserve">
+    <value>This item request is already used in another handover by &lt;UserName&gt;</value>
+  </data>
+  <data name="EmployeeImport_notCorrectPositionTypeInExcel" xml:space="preserve">
+    <value>[{0}] {1} is not a {0} in import file.</value>
+  </data>
+  <data name="EmailEmployeeResignationCancelMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;There is a cancellation of resignation.&lt;br&gt;&lt;br&gt;Employee ID : &lt;EmployeeID&gt;&lt;br&gt;Employee Name : &lt;EmployeeName&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmployeeImport_OfficialLastDayIsUpdatedWithPhysicalLastDay" xml:space="preserve">
+    <value>[Official Last Date] is updated. Please check [Physical Last Date] in {0}.</value>
+  </data>
+  <data name="SupervisorOrHODRequired" xml:space="preserve">
+    <value>Please select Supervisor or HOD</value>
+  </data>
+  <data name="AutoclearBySystem" xml:space="preserve">
+    <value>Autoclear by system.</value>
+  </data>
+  <data name="EmailItemRequestCancelHODMessage" xml:space="preserve">
+    <value>Dear &lt;HODName&gt;, &lt;br&gt;&lt;br&gt;Below item request is cancelled&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailItemRequestCancelHODSubject" xml:space="preserve">
+    <value>Item Request is Cancelled for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="EmailSystemRequestCancelHODMessage" xml:space="preserve">
+    <value>Dear &lt;HODName&gt;, &lt;br&gt;&lt;br&gt;Below request to create or update user's access rights in &lt;App&gt; is cancelled&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailSystemRequestCancelHODSubject" xml:space="preserve">
+    <value>Request is Cancelled for &lt;UserID&gt; - &lt;UserName&gt; in &lt;App&gt;</value>
+  </data>
+  <data name="CancelRequestConfirmation" xml:space="preserve">
+    <value>This request is submitted and pending HOD approval. Are you sure you want to cancel the request?</value>
+  </data>
+  <data name="EmailHandoverItemNotificationPurchasingMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;&lt;ItemProvider_desc&gt; is purchasing your item&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemNotificationPurchasingSubject" xml:space="preserve">
+    <value>&lt;ItemProvider_desc&gt; is purchasing your item, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="SystemDescriptionRequired" xml:space="preserve">
+    <value>Please enter System Description information</value>
+  </data>
+  <data name="DuplicationRecordEmployeeAction" xml:space="preserve">
+    <value>Duplication of Record - Employee Action exists in the system</value>
+  </data>
+  <data name="EmailEmployeeRejectedMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; is rejected. &lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to amend or delete the employee.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEmployeeRejectedSubject" xml:space="preserve">
+    <value>Employee Creation of &lt;EmployeeID&gt; - &lt;EmployeeName&gt; is rejected</value>
+  </data>
+  <data name="EmailEmployeeReviewMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; has just been &lt;TransactionType&gt;. &lt;br&gt;&lt;br&gt;Please APPROVE or REJECT the employee information in &lt;UAM&gt;.&lt;br&gt;&lt;br&gt;Link: &lt;a href='&lt;domain&gt;'&gt;&lt;domain&gt;&lt;/a&gt;.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEmployeeReviewSubject" xml:space="preserve">
+    <value>Review of Employee Information &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="MessageSelectReplacementRequired" xml:space="preserve">
+    <value>Please select replacement required</value>
+  </data>
+  <data name="SelectEmployee" xml:space="preserve">
+    <value>Please select employee</value>
+  </data>
+  <data name="InvalidRemarks" xml:space="preserve">
+    <value>Remarks only can contain 2 line, and 90 character for each line</value>
+  </data>
+  <data name="EmailEmployeeResignationForwardEmailMessage" xml:space="preserve">
+    <value>Dear IT Helpdesk, &lt;br&gt;&lt;br&gt;There is a request to forwarding email.&lt;br&gt;&lt;br&gt;From : &lt;EmailFrom&gt;&lt;br&gt;To : &lt;EmailTo&gt;&lt;br&gt;Period : from &lt;DateFrom&gt; until &lt;DateTo&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailEmployeeResignationForwardEmailSubject" xml:space="preserve">
+    <value>Forwarding email for &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+  </data>
+  <data name="DateForwardedMax3Month" xml:space="preserve">
+    <value>Email only can be forwarded until 3 months of last official date</value>
+  </data>
+  <data name="HandoverDateFormat" xml:space="preserve">
+    <value>Please enter Handover Date in dd/mmm/yyyy format</value>
+  </data>
+  <data name="WaitMoment" xml:space="preserve">
+    <value>Please wait a moment while your request is being processed.</value>
+  </data>
+  <data name="EmployeeGroupRequired" xml:space="preserve">
+    <value>Please select Employee Group</value>
+  </data>
+  <data name="EmailWeeklyOutstandingRequestMessage" xml:space="preserve">
+    <value>Hi All, &lt;br&gt;&lt;br&gt;Please find the weekly outstanding request list as attached. &lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailWeeklyOutstandingRequestSubject" xml:space="preserve">
+    <value>Weekly Outstanding Request List</value>
+  </data>
+  <data name="DuplicationRecordLocker" xml:space="preserve">
+    <value>Duplication of record, code or detail already exist.</value>
+  </data>
+  <data name="DuplicationRecordLockerAssignment" xml:space="preserve">
+    <value>Duplication of record, code or detail already exist.</value>
+  </data>
+  <data name="FloorRequired" xml:space="preserve">
+    <value>Please enter Floor information</value>
+  </data>
+  <data name="LockerCodeRequired" xml:space="preserve">
+    <value>Please enter Locker Code information</value>
+  </data>
+  <data name="LockerUnassignmentConfirmation" xml:space="preserve">
+    <value>Do you want to proceed with unassignment of locker &lt;LockerCode&gt; from &lt;EmpID&gt;/&lt;EmpName&gt;?</value>
+  </data>
+  <data name="EmailLockerAssignmentMessage" xml:space="preserve">
+    <value>Dear &lt;EmpName&gt;, &lt;br&gt;&lt;br&gt;Locker &lt;LockerCode&gt; has been assigned to you.&lt;br&gt;&lt;br&gt;Floor:&lt;Floor&gt;&lt;br&gt;Location:&lt;Location&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailLockerAssignmentSubject" xml:space="preserve">
+    <value>Locker &lt;LockerCode&gt; has been assigned</value>
+  </data>
+  <data name="EmailLockerUnassignmentMessage" xml:space="preserve">
+    <value>Dear &lt;EmpName&gt;, &lt;br&gt;&lt;br&gt;Locker &lt;LockerCode&gt; has been released.&lt;br&gt;&lt;br&gt;Locker might be assigned to another employee.  Please make sure you collect all personal items from the locker.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailLockerUnassignmentSubject" xml:space="preserve">
+    <value>Locker &lt;LockerCode&gt; has been released</value>
+  </data>
+  <data name="LockerRequired" xml:space="preserve">
+    <value>Please select Locker information</value>
+  </data>
+  <data name="SystemGroupRequired" xml:space="preserve">
+    <value>Please enter System Group information</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalMessage" xml:space="preserve">
+    <value>Dear IT HOD, &lt;br&gt;&lt;br&gt;Purchase request is pending for your approval in UAM System. Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to view the purchase request.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;&lt;Approval_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalRejectedMessage" xml:space="preserve">
+    <value>Dear IT Provider,&lt;BR&gt;&lt;BR&gt;Purchase Request Approval is  &lt;B&gt;Rejected&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;&lt;Approval_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalRejectedSubject" xml:space="preserve">
+    <value>PR Approval is rejected for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalSubject" xml:space="preserve">
+    <value>Approval to PR for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailHandoverItemPRReviewMessage" xml:space="preserve">
+    <value>Dear IT Reviewer, &lt;br&gt;&lt;br&gt;Purchase request is pending for your review in UAM System. Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to view the purchase request.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;&lt;Approval_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPRReviewRejectedMessage" xml:space="preserve">
+    <value>Dear IT Provider,&lt;BR&gt;&lt;BR&gt;PR Review is  &lt;B&gt;Rejected&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;&lt;Approval_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPRReviewRejectedSubject" xml:space="preserve">
+    <value>PR Review is rejected for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailHandoverItemPRReviewSubject" xml:space="preserve">
+    <value>Review to PR for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailITHODInfo" xml:space="preserve">
+    <value>&lt;B&gt;IT HOD Approval Information&lt;/B&gt;&lt;br&gt;Status :&lt;Status&gt;&lt;br&gt;IT HOD : &lt;ID&gt;&lt;br&gt;IT HOD Remarks: &lt;Remark&gt;&lt;br&gt;Date (by IT HOD) : &lt;Date&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EmailITProviderInfo" xml:space="preserve">
+    <value>&lt;B&gt;IT Provider Information&lt;/B&gt;&lt;br&gt;Status :&lt;Status&gt;&lt;br&gt;IT Provider : &lt;ID&gt;&lt;br&gt;IT Prodiver Remarks: &lt;Remark&gt;&lt;br&gt;Date (by IT Provider) : &lt;Date&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EmailITReviwerInfo" xml:space="preserve">
+    <value>&lt;B&gt;IT Reviewer Information&lt;/B&gt;&lt;br&gt;Status :&lt;Status&gt;&lt;br&gt;IT Reviewer : &lt;ID&gt;&lt;br&gt;IT Reviewer Remarks: &lt;Remark&gt;&lt;br&gt;Date (by IT Reviwer) : &lt;Date&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalApprovedMessage" xml:space="preserve">
+    <value>Dear IT Provider,&lt;BR&gt;&lt;BR&gt;IT HOD has approved your purchase request.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;&lt;Approval_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalApprovedSubject" xml:space="preserve">
+    <value>PR is approved for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailHandoverItemPRReviewApprovedMessage" xml:space="preserve">
+    <value>Dear IT Provider,&lt;BR&gt;&lt;BR&gt;IT Reviewer has been reviewed your purchase request.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;&lt;Approval_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPRReviewApprovedSubject" xml:space="preserve">
+    <value>PR is reviewed for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="CancelDraftItem" xml:space="preserve">
+    <value>Confirm cancel selected item?&lt;br&gt;If Yes, Please provide reason for cancellation</value>
+  </data>
+  <data name="CancelPurchaseItem" xml:space="preserve">
+    <value>Purchase Request has already been processed in IT Local Purchase System!&lt;br&gt;Cancel the item and notify Procurement team anyway?&lt;br&gt;If Yes, Please provide reason for cancellation</value>
+  </data>
+  <data name="ConfirmRepurchase" xml:space="preserve">
+    <value>Confirm re-purchase cancelled item? &lt;br&gt; If so, please raise the purchase request after saved.</value>
+  </data>
+  <data name="SelectProcItem" xml:space="preserve">
+    <value>Please select procurement item</value>
+  </data>
+  <data name="EmailHandoverItemPendingCancelMessage" xml:space="preserve">
+    <value>Dear IT Provider,&lt;BR&gt;&lt;BR&gt;The following item is pending for cancellation. Please update to cancel in UAM system once procurement team cancelled in the local purchase system. &lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPendingCancelSubject" xml:space="preserve">
+    <value>PR is pending for cancellation &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailEPSACKForPurchaseRequest" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;
+This is an acknowledgement email of your approval submitted via Email. Below purchase request has been &lt;ApprovalStatus&gt;.&lt;br&gt;&lt;br&gt;
+&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalMessage_EPS" xml:space="preserve">
+    <value>Dear IT HOD, &lt;br&gt;&lt;br&gt;Purchase request is pending for your approval in UAM System. You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request. &lt;br&gt;&lt;br&gt;&lt;EPS&gt;&lt;br&gt;Kindly respond to this email before &lt;CutoffDate&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;&lt;Approval_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="HandoverInfo" xml:space="preserve">
+    <value>Below is the handover information for your reference.&lt;br&gt;&lt;br&gt;Handover Form : &lt;HandoverRefNo&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Item Provider : &lt;ItemProvider_desc&gt;&lt;br&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EmailPRApprovalSubject" xml:space="preserve">
+    <value>Approval  to Purchase Request for &lt;UserID&gt; - &lt;UserName&gt;</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalDeleteMessage" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;Below purchase request approval is deleted. &lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;&lt;Approval_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailHandoverItemPRApprovalDeleteSubject" xml:space="preserve">
+    <value>PR approval is deleted for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+  </data>
+  <data name="EmailWeeklyOutstandingExitClearanceMessage" xml:space="preserve">
+    <value>Hi All, &lt;br&gt;&lt;br&gt;Please find the weekly outstanding exit clearance list as attached. &lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailWeeklyOutstandingExitClearanceSubject" xml:space="preserve">
+    <value>Weekly Outstanding Exit Clearance List</value>
+  </data>
+  <data name="EmailExitReminderAfterPhysicalLastDateMessage" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;Last day of &lt;Employee_Name&gt; was &lt;PhysicalLast_Day&gt; which is already over however some of exit clearance status is still pending. Please clear the status.&lt;br&gt;&lt;br&gt;List of Issued Item &lt;br&gt;&lt;HandoverItems&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;</value>
+  </data>
+  <data name="EmailExitReminderAfterPhysicalLastDateSubject" xml:space="preserve">
+    <value>Exit Clearance Reminder for (&lt;Employee_ID&gt; - &lt;Employee_Name&gt;)</value>
+  </data>
+  <data name="UpdateMobilePhoneNumberConfirmation" xml:space="preserve">
+    <value>Do you want to update employee mobile phone number to &lt;MobilePhoneNumber&gt; ?</value>
+  </data>
+  <data name="BuildingCardRequired" xml:space="preserve">
+    <value>Please enter valid building access card</value>
+  </data>
+  <data name="EmployeeCardRequired" xml:space="preserve">
+    <value>Please enter valid employee card</value>
+  </data>
+  <data name="BankTokenRequestOnlyAfterJoinedDate" xml:space="preserve">
+    <value>Bank Token Request only can be submitted upon Joined Date</value>
+  </data>
+  <data name="MasterEmployeeBankBranchDuplicate" xml:space="preserve">
+    <value>Duplication of Record - Branch with the same code is already exist</value>
+  </data>
+  <data name="EmailDepartmentUpdateMessage" xml:space="preserve">
+    <value>Hi All, &lt;br&gt;&lt;br&gt;Please be informed that there're some changes in Department list for &lt;CompanyName&gt;. &lt;br&gt;Below is the detail for your reference. &lt;DepartmentUpdateDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailDepartmentUpdateSubject" xml:space="preserve">
+    <value>Department Update for &lt;CompanyName&gt;</value>
+  </data>
+  <data name="DuplicationRecordOrgStructDeptNotification" xml:space="preserve">
+    <value>Duplication Record - Email already exists in the list</value>
+  </data>
+  <data name="EmailBankAccountConfirmationSubject" xml:space="preserve">
+    <value>Confirmation of bank account information for &lt;UserID&gt; - &lt;UserName&gt; </value>
+  </data>
+  <data name="EmailBankAccountConfirmationAckSubject" xml:space="preserve">
+    <value>Acknowledgement for confirmation of bank account information for &lt;UserID&gt; - &lt;UserName&gt; </value>
+  </data>
+  <data name="EmailBankAccountConfirmationMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;Please confirm your Bank Account Information below, which will be used for payment of your claims/reimbursement.&lt;br&gt;&lt;br&gt;&lt;BankAccountDetail&gt;&lt;br&gt;&lt;br&gt; Please respond by using the links given below. &lt;br&gt;&lt;EPS&gt;&lt;br&gt;Kindly respond to this email before &lt;CutoffDate&gt;&lt;br&gt;Contact HR if you have any queries.&lt;br&gt;&lt;br&gt;Thank you.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailBankAccountConfirmationACKMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;This is an acknowledgement email of your confirmation of the details below: &lt;br&gt;&lt;BankAccountDetail&gt;&lt;br&gt;&lt;br&gt;Thank you.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailBankAccountRejectionACKMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;This is an acknowledgement email of your rejection of the details below: &lt;br&gt;&lt;br&gt;Remarks : &lt;Remarks&gt;&lt;br&gt;&lt;br&gt;&lt;BankAccountDetail&gt;&lt;br&gt;&lt;br&gt;Thank you.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailBankAccountDetailMessage" xml:space="preserve">
+    <value>&lt;br&gt;&lt;b&gt;Employee Information&lt;/b&gt;&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Bank Account Details : &lt;/b&gt;&lt;br&gt;Bank Account Name : &lt;Bank_Account_Name&gt;&lt;br&gt;Bank Name (Code) : &lt;Bank_Name&gt;&lt;br&gt;Branch Name (Code) : &lt;Branch_Name&gt;&lt;br&gt;Bank Account No : &lt;Bank_Account_No&gt;&lt;br&gt;</value>
+  </data>
+  <data name="EmailBankAccountRejectionACKMessageHR" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;Bank Account information for employee : &lt;UserID&gt; has been &lt;Status&gt;. &lt;br&gt;Remarks : &lt;Remarks&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up is required. &lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailExpiredPendingRequest" xml:space="preserve">
+    <value>Dear Requestor, &lt;br&gt;&lt;br&gt;This is to inform that the attached Request is pending for approval more than &lt;strDays&gt; days. Kindly follow up with approver with the approval status, or you may ignore this email and let system to cancel this Request by &lt;ExpiredDate&gt;. &lt;br&gt;&lt;br&gt;Thank you.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmailExpiredPendingRequestSubject" xml:space="preserve">
+    <value>Expiration Reminder for Request &lt;RequestId&gt; Employee &lt;EmployeeID&gt;</value>
+  </data>
+</root>

@@ -1,0 +1,61 @@
+﻿.cssTextBox, .cssTextBoxMandatory, .cssTextBoxError, .cssTextBoxReadOnly, .cssTextBoxAutoComplete {
+  /*border-width: thin;
+  border-bottom-width: thin;
+  border-top-width: thin;
+  height: 20px;
+  width: 85%;*/
+}
+.cssTextBoxMandatory, .cssTextBoxAutoCompleteMandatory {
+
+    background-color: var(--b-Mandatory-background) !important;
+    /*box-shadow: 0 4px 5px -2px var(--b-Mandatory-background) !important;*/
+}
+.cssTextBoxError {
+    /*border-width: 2px;*/
+}
+
+
+.cssTextBoxReadOnly, .cssTextBoxAutoCompleteReadOnly, .form-control.input:disabled, .form-control.input[readonly] {
+    background-color: var(--b-disabled-background) !important;
+    opacity: 1;
+}
+.cssTextBoxAutoComplete {
+  align-items:inherit;
+}
+
+.cssDropdown, .cssDropdownMandatory, .cssDropdownError, .cssDropdownReadOnly {
+  /*border-width: thin;
+  border-bottom-width: thin;
+  border-top-width: thin;
+  height: 22px;
+  width: 85%;*/
+}
+.cssDropdownMandatory {
+    background-color: var(--b-Mandatory-background) !important;
+    
+    /*box-shadow: 0 4px 5px -2px var(--b-Mandatory-background) !important;*/
+}
+.cssDropdownError
+{
+  /*border-width: 2px;*/
+}
+.cssDropdownReadOnly
+{
+  background-color: #F3F1F1 !important;
+}
+.cssLabelOK
+{
+  color: #228B22;
+}
+.cssLabelError
+{
+  color: #FF0000;
+}
+.cssLabelPending
+{
+  color: #FBB117;
+}
+.cssCheckBoxHeader
+{
+  font-weight : bold;  
+}

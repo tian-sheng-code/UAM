@@ -1,0 +1,28 @@
+﻿<%@ Master Language="VB" CodeBehind="ReportMasterPage.master.vb" Inherits="ReportMasterPage" %>
+<%@ Register Src="~/controls/MasterMenuTop.ascx"  TagName="MasterMenuTop"  TagPrefix="UserDefined" %>
+<%@ Register Src="~/controls/ShowPopup.ascx" TagName="ShowPopup" TagPrefix="UserDefined" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+
+<head runat="server">
+  <title>System Name</title>
+  <link href="~/css/basic.css"    rel="stylesheet" type="text/css"/>
+  <link href="~/css/textbox.css"  rel="stylesheet" type="text/css"/>
+  <link href="~/css/button.css"   rel="stylesheet" type="text/css"/>
+  <link href="~/css/grid.css"     rel="stylesheet" type="text/css"/>
+  <link href="~/css/panel.css"    rel="stylesheet" type="text/css"/>
+  <link href="~/css/menu.css"     rel="stylesheet" type="text/css"/>
+  <link href="~/css/calendar.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body style="margin-top:15px">
+  <center>
+    <form id="frmMaster" runat="server">              
+      <asp:contentplaceholder id="cphBody" runat="server"/>        
+    </form>
+  </center>
+</body>
+
+</html>

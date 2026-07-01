@@ -1,0 +1,1933 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveFromFormat" xml:space="preserve">
+    <value>请输入激活日期（dd/mmm/yyyy格式）</value>
+    <comment>Please enter Active From in dd/mmm/yyyy format</comment>
+  </data>
+  <data name="ActiveUntilFormat" xml:space="preserve">
+    <value>请输入激活截止日期（dd/mmm/yyyy格式）</value>
+    <comment>Please enter Active Until in dd/mm/yyyy format</comment>
+  </data>
+  <data name="ADAccountRequired" xml:space="preserve">
+    <value>请输入AD帐户信息</value>
+    <comment>Please enter AD Account information</comment>
+  </data>
+  <data name="CodeRequired" xml:space="preserve">
+    <value>请输入代码</value>
+    <comment>Please enter Code information</comment>
+  </data>
+  <data name="CompanyCodeRequired" xml:space="preserve">
+    <value>请输入公司代码</value>
+    <comment>Please enter Company Code information</comment>
+  </data>
+  <data name="CompanyNameRequired" xml:space="preserve">
+    <value>请输入公司名称</value>
+    <comment>Please enter Company Name information</comment>
+  </data>
+  <data name="CompanyRequired" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="CompareValidatorPassword" xml:space="preserve">
+    <value>已确认的密码必须和新密码一致</value>
+    <comment>Confirmed Password must match the New Password</comment>
+  </data>
+  <data name="ConfirmPasswordRequired" xml:space="preserve">
+    <value>请确认新密码</value>
+    <comment>Please confirm New Password</comment>
+  </data>
+  <data name="CopyProfileAdminError" xml:space="preserve">
+    <value>Admin/Limited Admin 用户设置没有复制功能</value>
+    <comment>Admin / Limited Admin user profile cannot be used for Copy Profile function</comment>
+  </data>
+  <data name="CopyProfileConfirmation" xml:space="preserve">
+    <value>是否要复制该用户设置？</value>
+    <comment>Do you want to make a copy for this profile?</comment>
+  </data>
+  <data name="CountryRequired" xml:space="preserve">
+    <value>请输入国家信息</value>
+    <comment>Please enter Country Information</comment>
+  </data>
+  <data name="DateFormat" xml:space="preserve">
+    <value>请用dd/mmm/yyyy格式输入日期</value>
+    <comment>Please enter Date in dd/mmm/yyyy format</comment>
+  </data>
+  <data name="DeleteAccountConfirmation" xml:space="preserve">
+    <value>选定的帐户将从应用程序中永久删除. 您将无法撤消更改.</value>
+    <comment>Selected account(s) will be permanently deleted from the application. You won't be able to undo the changes.</comment>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>是否要删除此记录？</value>
+    <comment>Do you want to delete this record?</comment>
+  </data>
+  <data name="DeleteMode" xml:space="preserve">
+    <value>请选择删除模式</value>
+    <comment>Please choose delete mode.</comment>
+  </data>
+  <data name="DepartmentRequired" xml:space="preserve">
+    <value>请选择部门信息</value>
+    <comment>Please select Department information</comment>
+  </data>
+  <data name="DescriptionRequired" xml:space="preserve">
+    <value>请输入说明信息</value>
+    <comment>Please enter Description information</comment>
+  </data>
+  <data name="DisableAccountConfirmation" xml:space="preserve">
+    <value>是否要禁用所选帐户？</value>
+    <comment>Do you want to disable selected account(s)?</comment>
+  </data>
+  <data name="DuplicationRecordApproval" xml:space="preserve">
+    <value>复制记录 - 系统中相同的帐号的批准</value>
+    <comment>Duplication of Record - Approval with the same ID exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordCompany" xml:space="preserve">
+    <value>复制记录 - 系统中已有的公司代码，简称或公司名称</value>
+    <comment>Duplication of Record - Company Code, Short Name or Company Name exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordDelegation" xml:space="preserve">
+    <value>复制记录 - 系统中已有的授权记录</value>
+    <comment>Duplication of Record - Delegation exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordEmployee" xml:space="preserve">
+    <value>复制记录 - 系统中已有的员工</value>
+    <comment>Duplication of Record - Employee exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordEmployeeEmail" xml:space="preserve">
+    <value>复制记录 - 系统中已有的员工邮箱</value>
+    <comment>Duplication of Record - Employee Email exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordHistory" xml:space="preserve">
+    <value>复制记录 - 系统中已有的历史数据</value>
+    <comment>Duplication of Record - History exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordMaster" xml:space="preserve">
+    <value>复制记录 - 系统中已有的代码或说明</value>
+    <comment>Duplication of Record - Code or Description exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordMenu" xml:space="preserve">
+    <value>复制记录 - 系统中已有的菜单帐号</value>
+    <comment>Duplication of Record - Menu ID exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordOrgStruct" xml:space="preserve">
+    <value>复制记录 - 系统中已有的组织架构</value>
+    <comment>Duplication of Record - Organization Structure exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordOrgStructDept" xml:space="preserve">
+    <value>复制记录 - 系统中已有的组织架构部门</value>
+    <comment>Duplication of Record - Organization Structure Department exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordPseudoID" xml:space="preserve">
+    <value>复制记录 - 系统中已有的Pseudo ID</value>
+    <comment>Duplication of Record - Pseudo ID exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordRole" xml:space="preserve">
+    <value>复制记录 - 系统中已有的角色</value>
+    <comment>Duplication of Record - Role exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordServer" xml:space="preserve">
+    <value>复制记录 - 系统中已有的代码或说明</value>
+    <comment>Duplication of Record - Code or Description exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordTechnician" xml:space="preserve">
+    <value>复制记录 - 系统中已有Technician ID</value>
+    <comment>Duplication of Record - Technician ID exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordTechnicianRole" xml:space="preserve">
+    <value>复制记录 - 系统中已有Technician Role</value>
+    <comment>Duplication of Record - Technician Role exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordTemp" xml:space="preserve">
+    <value>此用户帐号等待审批或有效日期在临时清单</value>
+    <comment>This User Account is waiting for approval or effective date on Temporary List</comment>
+  </data>
+  <data name="DuplicationRecordUser" xml:space="preserve">
+    <value>复制记录 - 系统中已有的用户帐号</value>
+    <comment>Duplication of Record - User ID exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordUserGroup" xml:space="preserve">
+    <value>复制记录 - 系统中已有的组码</value>
+    <comment>Duplication of Record - Group Code exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordUserSectionOwner" xml:space="preserve">
+    <value>复制记录 - 系统中已有的分部门帐号</value>
+    <comment>Duplication of Record - Section ID exists in the system</comment>
+  </data>
+  <data name="EmailEmployeeUpdateMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; &lt;LastDate&gt; has just been &lt;TransactionType&gt;. &lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up required.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的, &lt;br&gt;&lt;br&gt;雇员 &lt;EmployeeID&gt; - &lt;EmployeeName&gt; &lt;LastDate&gt;的资料已经被&lt;TransactionType2&gt;. &lt;br&gt;&lt;br&gt;如您需要跟进, 请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;登入.&lt;br&gt;&lt;EmployeeDetail2&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear All, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; &lt;LastDate&gt; has just been &lt;TransactionType&gt;. &lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up required.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailEmployeeUpdateSubject" xml:space="preserve">
+    <value>&lt;TransactionType&gt; 员工 &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+    <comment>&lt;TransactionType&gt; of Employee Information &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</comment>
+  </data>
+  <data name="EmailFirstLevelApproverInfo" xml:space="preserve">
+    <value>&lt;B&gt;应用软件所有者审批讯息&lt;/B&gt;&lt;br&gt;应用软件所有者 : &lt;Approver1ID&gt;&lt;br&gt;应用软件所有者备注 : &lt;Approver1Remark&gt;&lt;br&gt;日期 : &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</value>
+    <comment>&lt;B&gt;Application Owner Approval Information&lt;/B&gt;&lt;br&gt;Application Owner Approval: &lt;Approver1ID&gt;&lt;br&gt;Application Owner Remarks: &lt;Approver1Remark&gt;&lt;br&gt;Date (by Application Owner): &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="EmailNewAccountMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account has been created.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;UserName&gt;, &lt;br&gt;&lt;br&gt; 敬请通知您的户口已被建立 .&lt;br&gt;&lt;br&gt; 您的用户ID和密码如下. &lt;br&gt;&lt;br&gt; 用户 ID : &lt;UserID&gt;&lt;br&gt; 密码 : &lt;Password&gt;&lt;br&gt;&lt;br&gt;请按此键&lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; 登入 .&lt;br&gt;&lt;br&gt; 此敬,&lt;br&gt; 管理员&lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account has been created.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailNewAccountMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account has been created.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;UserName&gt;, &lt;br&gt;&lt;br&gt; 敬请通知您的帐号已建立 .&lt;br&gt;&lt;br&gt; 您的用户帐号和密码如下. &lt;br&gt;&lt;br&gt; 用户 ID : &lt;UserID&gt;&lt;br&gt; 密码 : &lt;Password&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt; 管理员&lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your account has been created.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailNewAccountSubject" xml:space="preserve">
+    <value>您的 UAM登录资料</value>
+    <comment>Your Login information to User Access Management Portal</comment>
+  </data>
+  <data name="EmailNewAccountSubjectApp" xml:space="preserve">
+    <value>您的 &lt;App&gt;登录 的资料</value>
+    <comment>Your Login information to &lt;App&gt;</comment>
+  </data>
+  <data name="EmailRequesterApprovedMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been approved.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;您申请的&lt;App&gt;新用户访问权已经被批准. &lt;br&gt;&lt;br&gt; 登录资料 &lt;br&gt; 用户 ID : &lt;UserID&gt;&lt;br&gt; 用户姓名 : &lt;UserName&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo2&gt;此敬,&lt;br&gt; 管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been approved.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailRequesterApprovedSubject" xml:space="preserve">
+    <value>Request is Approved for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</value>
+    <comment>Request is Approved for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</comment>
+  </data>
+  <data name="EmailRequesterRejectedMessage" xml:space="preserve">
+    <value>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been rejected by &lt;Approver&gt;.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to delete/resubmit the request.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Reason : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Creator&gt;, &lt;br&gt;&lt;br&gt; 您申请的的&lt;App&gt;新/更新用户访问权限申请已被&lt;Approver&gt;拒绝.  &lt;br&gt; 请按  &lt;a href='&lt;domain&gt;'&gt; 这 &lt;/a&gt; 以删除/重新呈报申请. &lt;br&gt;&lt;br&gt; 登录资料 &lt;br&gt; 用户 ID : &lt;UserID&gt;&lt;br&gt; 用户姓名 : &lt;UserName&gt;&lt;br&gt; 原因 : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt; 管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been rejected by &lt;Approver&gt;.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to delete/resubmit the request.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;Reason: &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailRequesterRejectedSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt;的&lt;App&gt;申请未被批准</value>
+    <comment>Request is Rejected for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</comment>
+  </data>
+  <data name="EmailRequired" xml:space="preserve">
+    <value>请输入邮箱信息</value>
+    <comment>Please enter Email information</comment>
+  </data>
+  <data name="EmailResetPasswordMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your password has been reset.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;UserName&gt;, &lt;br&gt;&lt;br&gt; 您的密码已经被重设.&lt;br&gt;&lt;br&gt; 您的新用户ID 和 密码 如下.&lt;br&gt;&lt;br&gt;用户 ID : &lt;UserID&gt;&lt;br&gt; 密码 : &lt;Password&gt;&lt;br&gt;&lt;br&gt; 请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; 登入.&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt; 管理员 &lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your password has been reset.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailResetPasswordMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your password has been reset.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;UserName&gt;, &lt;br&gt;&lt;br&gt; 敬请通知您的用户ID和密码已被重设.&lt;br&gt;&lt;br&gt;您的新用户ID 和 密码 如下 .&lt;br&gt;&lt;br&gt; 用户 ID : &lt;UserID&gt;&lt;br&gt; 密码 : &lt;Password&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt; 管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;We are pleased to inform you that your password has been reset.&lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailResetPasswordSubject" xml:space="preserve">
+    <value>UAM网站密码重设</value>
+    <comment>Reset Password for User Access Management Portal</comment>
+  </data>
+  <data name="EmailResetPasswordSubjectApp" xml:space="preserve">
+    <value>&lt;APP&gt;密码重设/Reset Password</value>
+    <comment>Reset Password for &lt;App&gt;</comment>
+  </data>
+  <data name="EmailSecondLevelApproverInfo" xml:space="preserve">
+    <value>第二层批准资料&lt;br&gt; 
+批准者 : &lt;Approver2ID&gt;&lt;br&gt;
+日期 :&lt;Approver2Date&gt;&lt;br&gt; 
+备注 :&lt;Approver2Remark&gt;&lt;br&gt;&lt;br&gt;</value>
+    <comment>Second Level Approval Information&lt;br&gt;Approver: &lt;Approver2ID&gt;&lt;br&gt;Date:&lt;Approver2Date&gt;&lt;br&gt;Remark:&lt;Approver2Remark&gt;&lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="EmailUserApprovalTwoMessage_EPS" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System. Details of this request is in the attached PDF document for your review. &lt;br&gt;&lt;br&gt;You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request.&lt;br&gt;&lt;br&gt;&lt;EPS&gt;&lt;br&gt;Please respond to this email before &lt;CutoffDate&gt;.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;First Level Approval Information&lt;br&gt;Approver : &lt;Approver1ID&gt;&lt;br&gt;Date :&lt;Approver1Date&gt;&lt;br&gt;Remark :&lt;Approver1Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+亲爱的/Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;您的UAM系统有一个待批的新\更新用户访问权限申请.&lt;br&gt; 您申请的细节在所附PDF文件以供您审查.&lt;br&gt;您可以登入查看详细 &lt;a href='&lt;domain&gt;'&gt;请按此键&lt;/a&gt; &lt;br&gt;&lt;br&gt;您也可以按下面的链接登录批准或拒绝申请.&lt;br&gt;&lt;br&gt;&lt;EPS2&gt;&lt;br&gt;请于&lt;CutoffDate&gt; 之前回复.&lt;br&gt;&lt;br&gt;用户 : &lt;UserID&gt;&lt;br&gt;用户姓名 : &lt;UserName&gt;&lt;br&gt; 
+申请人姓名 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;第一层批准人信息 &lt;br&gt;批准人 : &lt;Approver1ID&gt;&lt;br&gt;日期  :&lt;Approver1Date&gt;&lt;br&gt;备注  :&lt;Approver1Remark&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System. Details of this request is in the attached PDF document for your review. &lt;br&gt;&lt;br&gt;You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request.&lt;br&gt;&lt;EPS&gt;&lt;br&gt;Please respond to this email before &lt;CutoffDate&gt;.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;First Level Approval Information&lt;br&gt;Approver: &lt;Approver1ID&gt;&lt;br&gt;Date:&lt;Approver1Date&gt;&lt;br&gt;Remark:&lt;Approver1Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailUserApprovalTwoSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt;  申请批准</value>
+    <comment>Approval  to &lt;App&gt; for User &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="EmailUserApprovalMessage_EPS" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.  Details of this request is in the attached PDF document for your review. &lt;br&gt;&lt;br&gt;You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request.&lt;br&gt;&lt;br&gt;&lt;EPS&gt;&lt;br&gt;Please respond to this email before &lt;CutoffDate&gt;.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;
+UAM系统有一个待批的创建或更新用户访问权.&lt;br&gt; 申请资料在此电子邮件所附的PDF文件供您审查.&lt;br&gt;请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;以登入查看资料.&lt;br&gt;&lt;br&gt;您也可以按下面的链接批准或拒绝申请.&lt;br&gt;&lt;br&gt;&lt;EPS2&gt;&lt;br&gt;请于&lt;CutoffDate&gt;之前回复.&lt;br&gt;&lt;br&gt;登入资料&lt;br&gt;&lt;br&gt;用户 : &lt;UserID&gt;&lt;br&gt;用户姓名 : &lt;UserName&gt;&lt;br&gt;申请者姓名 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.  Details of this request is in the attached PDF document for your review. &lt;br&gt;&lt;br&gt;You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request.&lt;br&gt;&lt;EPS&gt;&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailUserApprovalSubject" xml:space="preserve">
+    <value>员工&lt;UserID&gt; - &lt;UserName&gt;  &lt;App&gt; 访问被批准</value>
+    <comment>Approval  to &lt;App&gt; for User &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="EmailUserApprovedMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your request to create or update user's access rights in &lt;App&gt; has been approved&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Reason : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Requester&gt;, &lt;br&gt;&lt;br&gt; 您所申请的&lt;App&gt;用户访问权限更改已经被批准.
+&lt;br&gt;&lt;br&gt;登入Login Information&lt;br&gt;&lt;br&gt;用户ID : &lt;UserID&gt;&lt;br&gt;员工姓名 : &lt;UserName&gt;&lt;br&gt;理由 : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;
+Your request to create or update user's access rights in 
+&lt;App&gt; has been approved&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;Reason: &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailUserApprovedSubject" xml:space="preserve">
+    <value>员工&lt;UserID&gt; - &lt;UserName&gt;  &lt;App&gt; 访问申请已经被批准</value>
+    <comment>Request is Approved for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</comment>
+  </data>
+  <data name="EmailUserUpdateMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;,&lt;br&gt;&lt;br&gt;Please re-login to &lt;App&gt; to retrieve the updated user settings.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;UserName&gt;,&lt;br&gt;&lt;br&gt;请重新登入 &lt;App&gt;  以获取已更新的用户设置.&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;UserName&gt;,&lt;br&gt;&lt;br&gt;Please re-login to &lt;App&gt; to retrieve the updated user settings.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailUserUpdateSubjectApp" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt;&lt;App&gt;更新</value>
+    <comment>&lt;App&gt; Update for &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="EmailWaitSecondApprover" xml:space="preserve">
+    <value>申请已被提交于上层申批.&lt;br&gt;&lt;br&gt;</value>
+    <comment>Request has been sent for the next level approval&lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="EmployeeIDRequired" xml:space="preserve">
+    <value>请输入员工帐户信息</value>
+    <comment>Please enter Employee ID information</comment>
+  </data>
+  <data name="EmployeeNameRequired" xml:space="preserve">
+    <value>请输入员工姓名</value>
+    <comment>Please enter Employee Name information</comment>
+  </data>
+  <data name="ErrorLine01" xml:space="preserve">
+    <value>对不起. 您也许会因为下列的原因而无法进入系统</value>
+    <comment>Sorry, you may have difficulty to access the system due to one of these possibilities:</comment>
+  </data>
+  <data name="ErrorLine02" xml:space="preserve">
+    <value>因流量过高可能会有中断</value>
+    <comment>There may be a timeout due to high traffic</comment>
+  </data>
+  <data name="ErrorLine03" xml:space="preserve">
+    <value>解决: 请稍后再试</value>
+    <comment>Resolution: Please try again later</comment>
+  </data>
+  <data name="ErrorLine04" xml:space="preserve">
+    <value>您的会话已经过期</value>
+    <comment>Your session has been expired</comment>
+  </data>
+  <data name="ErrorLine05" xml:space="preserve">
+    <value>解决: 请重新登录系统</value>
+    <comment>Resolution: Please re-login to the system</comment>
+  </data>
+  <data name="ErrorLine06" xml:space="preserve">
+    <value>页面浏览不正确</value>
+    <comment>Improper page navigation</comment>
+  </data>
+  <data name="ErrorLine07" xml:space="preserve">
+    <value>解决 : 请用适当的方式来浏览页面</value>
+    <comment>Resolution: Please navigate between pages in a proper way</comment>
+  </data>
+  <data name="ErrorLine08" xml:space="preserve">
+    <value>发生意外错误</value>
+    <comment>An unexpected error occured</comment>
+  </data>
+  <data name="ErrorLine09" xml:space="preserve">
+    <value>解决:请向我们报告</value>
+    <comment>Resolution: Please report to us</comment>
+  </data>
+  <data name="ErrorLine10" xml:space="preserve">
+    <value>如果经过几轮尝试，问题仍然存在，希望你能向我们报告这个问题，不胜感</value>
+    <comment>Should the problem still exists after a few rounds of trying, we would appreciate if you could report this issue to us.</comment>
+  </data>
+  <data name="ExistingUserSetupConfirmation" xml:space="preserve">
+    <value>是否要检查现有的用户设置？</value>
+    <comment>Do you want to check the existing user setup?</comment>
+  </data>
+  <data name="ExpiredEditSession" xml:space="preserve">
+    <value>您的页面编辑会话已过期</value>
+    <comment>Your session to edit this page has been expired</comment>
+  </data>
+  <data name="FailedServer" xml:space="preserve">
+    <value>警告！无法为一个或多个服务器建立连接. 请让管理员检查服务器列表.</value>
+    <comment>Warning! Failed to established connection for one or more servers. Please ask Administrator to check the Server List.</comment>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>请联系管理员员重置您的密码</value>
+    <comment>Please kindly contact the administrator to reset your password</comment>
+  </data>
+  <data name="GridNoRecord" xml:space="preserve">
+    <value>未找到相关记录</value>
+    <comment>There is no record found</comment>
+  </data>
+  <data name="GroupRequired" xml:space="preserve">
+    <value>请输入集团资料</value>
+    <comment>Please enter Group information</comment>
+  </data>
+  <data name="HODRequired" xml:space="preserve">
+    <value>请选择部门负责人信息</value>
+    <comment>Please select HOD information</comment>
+  </data>
+  <data name="InactiveConfirmation" xml:space="preserve">
+    <value>是否要停用这些记录？</value>
+    <comment>Do you want to deactivate this record?</comment>
+  </data>
+  <data name="InvalidDate" xml:space="preserve">
+    <value>无效日期</value>
+    <comment>Invalid Date</comment>
+  </data>
+  <data name="JoinedDateFormat" xml:space="preserve">
+    <value>请用dd/mmm/yyyy格式输入 入职日期</value>
+    <comment>Please enter Joined Date in dd/mmm/yyyy format</comment>
+  </data>
+  <data name="LevelRangeRequired" xml:space="preserve">
+    <value>请输入 1到999之间层级,不能有小数点</value>
+    <comment>Please enter Level between 1 and 999 and no decimal point is allowed</comment>
+  </data>
+  <data name="LevelRequired" xml:space="preserve">
+    <value>请输入层级信息</value>
+    <comment>Please enter Level information</comment>
+  </data>
+  <data name="LockLine01" xml:space="preserve">
+    <value>该记录已被锁，不能编辑</value>
+    <comment>This record is being locked for editing by</comment>
+  </data>
+  <data name="LockLine02" xml:space="preserve">
+    <value>自</value>
+    <comment>Since</comment>
+  </data>
+  <data name="LoginInvalid" xml:space="preserve">
+    <value>您的用户帐号或密码不正确</value>
+    <comment>Your User ID or Password is incorrect</comment>
+  </data>
+  <data name="NewPasswordRequired" xml:space="preserve">
+    <value>请输入新密码</value>
+    <comment>Please enter New Password information</comment>
+  </data>
+  <data name="OrgStructRequired" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="ParentRequired" xml:space="preserve">
+    <value>请选择一个主菜单</value>
+    <comment>Please select a parent.</comment>
+  </data>
+  <data name="ParentValidate" xml:space="preserve">
+    <value>新的菜单不能是现有的子菜单</value>
+    <comment>New Parent cannot be an existing sub-menu.</comment>
+  </data>
+  <data name="PasswordChanged" xml:space="preserve">
+    <value>密码更改成功</value>
+    <comment>Password changed successfully</comment>
+  </data>
+  <data name="PasswordIncorrect" xml:space="preserve">
+    <value>密码不正确</value>
+    <comment>Password is incorrect</comment>
+  </data>
+  <data name="PasswordRequired" xml:space="preserve">
+    <value>请输入密码</value>
+    <comment>Please enter Password information</comment>
+  </data>
+  <data name="PhoneNoRequired" xml:space="preserve">
+    <value>请输入电话号码</value>
+    <comment>Please enter Phone No</comment>
+  </data>
+  <data name="PositionRequired" xml:space="preserve">
+    <value>请选择职位信息</value>
+    <comment>Please select Position information</comment>
+  </data>
+  <data name="PositionTypeRequired" xml:space="preserve">
+    <value>请选择职位类别信息</value>
+    <comment>Please select Position Type information</comment>
+  </data>
+  <data name="ReactivateUserConfirmation" xml:space="preserve">
+    <value>是否要重新恢复该记录？</value>
+    <comment>Do you want to reactivate this record?</comment>
+  </data>
+  <data name="RegularExpressionValidatorEmail" xml:space="preserve">
+    <value>请输入一个有效的邮箱</value>
+    <comment>Please enter a valid email</comment>
+  </data>
+  <data name="RegularExpressionValidatorNumbers" xml:space="preserve">
+    <value>只能输入数字</value>
+    <comment>Please enter only numbers</comment>
+  </data>
+  <data name="RegularExpressionValidatorPassword" xml:space="preserve">
+    <value>密码必须是6至12位字符， 请输入以下字符范围a-z，A-Z，0-9. 不允许有间距</value>
+    <comment>Password must be between 6 and 12 characters and consists the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</comment>
+  </data>
+  <data name="RegularExpressionValidatorURL" xml:space="preserve">
+    <value>请输入以下字符范围a-z，A-Z，0-9. 不允许有间距</value>
+    <comment>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</comment>
+  </data>
+  <data name="RemarkRejectionRequired" xml:space="preserve">
+    <value>请输入备注. &lt;br&gt;拒绝申请时必须输入备注.</value>
+    <comment>Please enter remark. &lt;br&gt;Remark is mandatory on Rejection.</comment>
+  </data>
+  <data name="ReportingToRequired" xml:space="preserve">
+    <value>请选择汇报对象</value>
+    <comment>Please select Reporting To information</comment>
+  </data>
+  <data name="ResetPasswordCompletion" xml:space="preserve">
+    <value>密码已重置并发送电邮给用户</value>
+    <comment>Password has been reset and emailed to the user</comment>
+  </data>
+  <data name="ResetPasswordConfirmation" xml:space="preserve">
+    <value>是否要为该用户重置密码？</value>
+    <comment>Do you want to reset password for this user?</comment>
+  </data>
+  <data name="RevokeConfirmation" xml:space="preserve">
+    <value>是否要撤销所选目标？</value>
+    <comment>Do you want to revoke the selected object(s)?</comment>
+  </data>
+  <data name="SelectObject" xml:space="preserve">
+    <value>请选择目标</value>
+    <comment>Please select Object(s)</comment>
+  </data>
+  <data name="SelectObjectAndUserOrGroup" xml:space="preserve">
+    <value>请选择目标和用户/组</value>
+    <comment>Please select Object(s) and User(s) / Group(s)</comment>
+  </data>
+  <data name="SequenceNoRequired" xml:space="preserve">
+    <value>请输入 1和999之间序列号,无小数点</value>
+    <comment>Please enter Sequence No. between 1 and 999 and no decimal point is allowed</comment>
+  </data>
+  <data name="SessionExpiration" xml:space="preserve">
+    <value>您的编辑记录会话已过期</value>
+    <comment>Your session to edit this record has been expired</comment>
+  </data>
+  <data name="SessionExtension" xml:space="preserve">
+    <value>是否要延续您的会话？</value>
+    <comment>Do you want to extend your session?</comment>
+  </data>
+  <data name="ShortNameRequired" xml:space="preserve">
+    <value>请输入简称</value>
+    <comment>Please enter Short Name information</comment>
+  </data>
+  <data name="SpecialCodeRequired" xml:space="preserve">
+    <value>请输入特殊代码</value>
+    <comment>Please enter Special Code information</comment>
+  </data>
+  <data name="UnlockConfirmation" xml:space="preserve">
+    <value>是否要解锁记录？</value>
+    <comment>Do you want to unlock the record(s)?</comment>
+  </data>
+  <data name="UserIDRequired" xml:space="preserve">
+    <value>请输入用户帐号</value>
+    <comment>Please enter User ID information</comment>
+  </data>
+  <data name="UserNameRequired" xml:space="preserve">
+    <value>请输入用户姓名</value>
+    <comment>Please enter User Name information</comment>
+  </data>
+  <data name="UserPassword" xml:space="preserve">
+    <value>用户密码是 &lt;Password&gt;</value>
+    <comment>User Password is &lt;Password&gt;</comment>
+  </data>
+  <data name="ValidateApproverDelegatee" xml:space="preserve">
+    <value>审批者和被委任者不能是同一人</value>
+    <comment>Selected Delegatee cannot be the same user as Approver</comment>
+  </data>
+  <data name="EmployeeInformationRequired" xml:space="preserve">
+    <value>请在申请之前先向HR请求输入员工的详细资料</value>
+    <comment>Please request HR to fill in all the employee details before applying request.</comment>
+  </data>
+  <data name="HelpRequired" xml:space="preserve">
+    <value>请咨询IT获取帮助信息</value>
+    <comment>Please check with IT for the Help details</comment>
+  </data>
+  <data name="EmailNewDelegationMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;You have been assigned to handle the &lt;DelegationType&gt; task for &lt;RequesterName&gt; within below period: &lt;br&gt;&lt;br&gt;Period: &lt;FromDate&gt; to  &lt;ToDate&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;您已被受权为 &lt;RequesterName&gt;执行&lt;DelegationType2&gt; 任务 &lt;br&gt;&lt;br&gt;受权期 : &lt;FromDate&gt; 至&lt;ToDate&gt;&lt;br&gt;&lt;br&gt; 
+请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; 登入 .&lt;br&gt;&lt;br&gt; 此敬,&lt;br&gt; 管理员&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;You have been assigned to handle the &lt;DelegationType&gt; task for &lt;RequesterName&gt; within below period: &lt;br&gt;&lt;br&gt;Period: &lt;FromDate&gt; to  &lt;ToDate&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailNewDelegationSubject" xml:space="preserve">
+    <value>UAM的授权类型 &lt;DelegationType&gt;</value>
+    <comment>Delegation &lt;DelegationType&gt; on User Access Management</comment>
+  </data>
+  <data name="EmailStopDelegationMessage" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;Your assignment to handle the &lt;DelegationType&gt; task for &lt;RequesterName&gt; within below period: &lt;br&gt;&lt;br&gt;Period: &lt;FromDate&gt; to  &lt;ToDate&gt;&lt;br&gt;&lt;br&gt;has been cancelled.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;您被受权为&lt;RequesterName&gt;执行&lt;DelegationType2&gt;任务已经失效/被取消. &lt;br&gt;&lt;br&gt; 授权期: &lt;FromDate&gt;至&lt;ToDate&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt; 管理员&lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;Your assignment to handle the &lt;DelegationType&gt; task for &lt;RequesterName&gt; within below period: &lt;br&gt;&lt;br&gt;Period: &lt;FromDate&gt; to  &lt;ToDate&gt;&lt;br&gt;&lt;br&gt;has been cancelled.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailStopDelegationSubject" xml:space="preserve">
+    <value>Cancellation of Delegation &lt;DelegationType&gt; on User Access Management</value>
+    <comment>Cancellation of Delegation &lt;DelegationType&gt; on User Access Management</comment>
+  </data>
+  <data name="FullNameRequired" xml:space="preserve">
+    <value>请输入员工姓名</value>
+    <comment>Please enter Employee Name information</comment>
+  </data>
+  <data name="DatabaseAssignment" xml:space="preserve">
+    <value>该数据库目前已分配给用户（S）.设置为非活跃状态只能在数据库不在使用时才可操作.</value>
+    <comment>The database is currently assigned to user(s). Set to Inactive status only can be done if the database is not in used.</comment>
+  </data>
+  <data name="UserRoleAssignment" xml:space="preserve">
+    <value>此用户任务已分配. 仅在用户任务不在使用时才可以设置为非活跃状态</value>
+    <comment>The user role is currently assigned to user(s). Set to Inactive status only can be done if the user role is not in used.</comment>
+  </data>
+  <data name="InvalidDatePeriod" xml:space="preserve">
+    <value>日期超出系统范围</value>
+    <comment>The date is out of system acceptance</comment>
+  </data>
+  <data name="DuplicationRecordRequest" xml:space="preserve">
+    <value>复制记录 - 系统中已有的申请</value>
+    <comment>Duplication of Record - Request exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordRequestItem" xml:space="preserve">
+    <value>复制记录 - 系统中已有的申请项目</value>
+    <comment>Duplication of Record - Request Item exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordRequestItemDetail" xml:space="preserve">
+    <value>复制记录 - 系统中已有的申请项目明细</value>
+    <comment>Duplication of Record - Request Item Detail exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordRequestItemRemark" xml:space="preserve">
+    <value>复制记录 - 系统中已有的申请项目备注</value>
+    <comment>Duplication of Record - Request Item Remark exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordItemCategory" xml:space="preserve">
+    <value>复制记录 - 系统中已有的项目类别</value>
+    <comment>Duplication of Record - Item Category exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordItemCustomDropDown" xml:space="preserve">
+    <value>复制记录 - 系统中已有的自定义项目下拉式列表</value>
+    <comment>Duplication of Record - Item Custom Drop Down exists in the system</comment>
+  </data>
+  <data name="BTBankRequired" xml:space="preserve">
+    <value>请输入银行信息</value>
+    <comment>Please enter Bank information</comment>
+  </data>
+  <data name="BTCompanyRequired" xml:space="preserve">
+    <value>请输入公司信息</value>
+    <comment>Please enter Company information</comment>
+  </data>
+  <data name="BTRightsRequired" xml:space="preserve">
+    <value>请输入用户权限信息</value>
+    <comment>Please enter Rights information</comment>
+  </data>
+  <data name="ItemCategoryRequired" xml:space="preserve">
+    <value>请选择项目类别</value>
+    <comment>Please select Item Category</comment>
+  </data>
+  <data name="TotalQuantityRequired" xml:space="preserve">
+    <value>请输入总量</value>
+    <comment>Please enter Total Quantity</comment>
+  </data>
+  <data name="EmailHODApproverInfo" xml:space="preserve">
+    <value>&lt;B&gt;部门负责人审批资料&lt;/B&gt;&lt;br&gt;部门负责人审批 : &lt;HODApproverID&gt;&lt;br&gt;部门负责人备注 : &lt;HODApproverRemark&gt;&lt;br&gt;日期 :&lt;HODApproverDate&gt;&lt;br&gt;&lt;br&gt;</value>
+    <comment>&lt;B&gt;HOD Approval Information&lt;/B&gt;&lt;br&gt;HOD Approval: &lt;HODApproverID&gt;&lt;br&gt;HOD Remarks: &lt;HODApproverRemark&gt;&lt;br&gt;Date (By HOD):&lt;HODApproverDate&gt;&lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="QuantityRequired" xml:space="preserve">
+    <value>请输入有效的所选项目数量</value>
+    <comment>Please enter valid Quantity for selected item</comment>
+  </data>
+  <data name="OfficialLastDateFormat" xml:space="preserve">
+    <value>请用dd/mmm/yyyy格式输入官方最后日期</value>
+    <comment>Please enter Official Last Date in dd/mmm/yyyy format</comment>
+  </data>
+  <data name="PhysicalLastDateFormat" xml:space="preserve">
+    <value>请用dd/mmm/yyyy格式输入最后工作日期</value>
+    <comment>Please enter Physical Last Date in dd/mmm/yyyy format</comment>
+  </data>
+  <data name="PhysicalOfficialLastDate" xml:space="preserve">
+    <value>最后工作日期必须早于或等于官方最后日期</value>
+    <comment>Physical Last Date must be earlier or the same with Official Last Date</comment>
+  </data>
+  <data name="OfficialLastDateRequired" xml:space="preserve">
+    <value>请输入官方最后日期</value>
+    <comment>Please enter Official Last Date</comment>
+  </data>
+  <data name="DuplicationRecordExitClearance" xml:space="preserve">
+    <value>复制记录 - 系统中已有的离职清单</value>
+    <comment>Duplication of Record - Exit Clearance exists in the system</comment>
+  </data>
+  <data name="EmailEmployeeUpdateFromGroupMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;The required information from &lt;group&gt; has been updated.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up required.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的, &lt;br&gt;&lt;br&gt;相关须要资料已经更新.&lt;br&gt;如您需要跟进, 请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; 登入.&lt;br&gt;&lt;EmployeeDetail2&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送。&lt;br&gt;请不要直接回复。</value>
+    <comment>Dear All, &lt;br&gt;&lt;br&gt;The required information from &lt;group&gt; has been updated.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up required.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address</comment>
+  </data>
+  <data name="ItemRequired" xml:space="preserve">
+    <value>请选择至少一个项目，并保存申请</value>
+    <comment>Please select at least 1 (one) item to submit the request</comment>
+  </data>
+  <data name="ChangeItemProviderConfirmation" xml:space="preserve">
+    <value>更改项目提供者将取代现有的项目明细. &lt;/BR&gt;您確認要继续？</value>
+    <comment>Changing Item Provider will replace the existing Item Details. &lt;/br&gt;Do you want to continue?</comment>
+  </data>
+  <data name="DuplicationRecordHandoverItem" xml:space="preserve">
+    <value>复制记录 - 系统中已有的交接项目</value>
+    <comment>Duplication of Record - Handover Item exists in the system</comment>
+  </data>
+  <data name="DuplicationRecordHandoverItemDetail" xml:space="preserve">
+    <value>复制记录 - 系统中已有的交接明细</value>
+    <comment>Duplication of Record - Handover Item Detail exists in the system</comment>
+  </data>
+  <data name="MultipleDeleteConfirmation" xml:space="preserve">
+    <value>是否要删除所选记录？</value>
+    <comment>Do you want to delete selected record?</comment>
+  </data>
+  <data name="SelectOneRecord" xml:space="preserve">
+    <value>请选择至少一个记录（行动）</value>
+    <comment>Please select at least one record to (action)</comment>
+  </data>
+  <data name="HandoverItemRequired" xml:space="preserve">
+    <value>请输入至少一个交接项目并保存</value>
+    <comment>Please enter at least one item to save the handover</comment>
+  </data>
+  <data name="AssetRequired" xml:space="preserve">
+    <value>请选择资产信息（网银、手机、移动计划、公司卡、停车位）</value>
+    <comment>Please select asset for Bank Token, Mobile Phone, Mobile Plan, Corporate Card or Card Park</comment>
+  </data>
+  <data name="EmailEmployeeResignationSubject" xml:space="preserve">
+    <value>离职申请通知  &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+    <comment>Notification of Resignation &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</comment>
+  </data>
+  <data name="DuplicationRecordUserItemProvider" xml:space="preserve">
+    <value>复制记录 - 系统中已有的项目提供者代码</value>
+    <comment>Duplication of Record - Item Provider Code exists in the system</comment>
+  </data>
+  <data name="EmailEmployeeTransferDeptSubject" xml:space="preserve">
+    <value>调动部门通知 &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+    <comment>Notification Transfer of Department &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</comment>
+  </data>
+  <data name="EmailEmployeeTransferonStaffReminder" xml:space="preserve">
+    <value>Dear &lt;EmployeeName&gt;,&lt;br&gt;&lt;br&gt;Please prepare not-in-use loan items to be returned to the following departments: Immediate Supervisor, IT Department, Corp Sec Department and HR&amp;amp;Admin Department by &lt;EmployeeCommencementDate&gt;.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+亲爱的 &lt;EmployeeName&gt;,&lt;br&gt;&lt;br&gt; 请把没有使用的项目归还到下列部门 :&lt;br&gt; 直属上司, IT 部门, 公司秘书部门和HR&amp;Admin部门.&lt;br&gt;&lt;br&gt;请在&lt;EmployeeCommencementDate&gt;之前归还所有项目. &lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;EmployeeName&gt;,&lt;br&gt;&lt;br&gt;Please prepare not-in-use loan items to be returned to the following deparments: Immediate Supervisor, IT Department, Corp Sec Department and HR&amp;amp;Admin Department by &lt;EmployeeCommencementDate&gt;.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="DuplicationRecordEmployeeTransferHistory" xml:space="preserve">
+    <value>复制记录 - 员工调动记录</value>
+    <comment>Duplication of Record Employee Transfer History</comment>
+  </data>
+  <data name="EmailItemRequestApprovedMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your item request has been approved.&lt;br&gt;&lt;br&gt;Request Information &lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;
+Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Request has been sent for the next level approval.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;
+This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;您的申请项目已经被批准.&lt;br&gt;&lt;br&gt;申请说明 &lt;br&gt;雇员 : &lt;UserID&gt;&lt;br&gt;雇员姓名 : &lt;UserName&gt;&lt;br&gt;申请号码 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo2&gt;申请已被提交于上层申批.&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理人&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your item request has been approved.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;&lt;br&gt;&lt;br&gt;Request has been sent for the next level approval&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailItemRequestApprovedSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt; 的申请项目已被批准</value>
+    <comment>Item Request is Approved for &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="EmailItemRequestRejectedMessage" xml:space="preserve">
+    <value>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;Your &lt;ItemRequestType&gt; item request has been rejected by &lt;Approver&gt; .&lt;br&gt;&lt;br&gt;
+Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to amend or delete your  whole request. &lt;br&gt;&lt;br&gt;Request Information &lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Reason : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail. &lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;您的 &lt;ItemRequestType&gt; 申请项目已被 &lt;Approver&gt;拒绝.&lt;br&gt;&lt;br&gt;请按  &lt;a href='&lt;domain&gt;'&gt; 这里 &lt;/a&gt; 以更新或删除您的申请. &lt;br&gt;&lt;br&gt;申请说明&lt;br&gt;员工 : &lt;UserID&gt;&lt;br&gt;员工姓名 : &lt;UserName&gt;&lt;br&gt;申请书 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;原因 : &lt;Remark&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理人 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;Your &lt;ItemRequestType&gt; item request has been rejected by &lt;Approver&gt;.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to amend or delete your  whole request.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;Reason: &lt;Remark&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailItemRequestRejectedSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt; 的申请项目未被批准</value>
+    <comment>Item Request is Rejected for &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="DuplicationRecordItem" xml:space="preserve">
+    <value>复制记录 - 系统中已有的项目</value>
+    <comment>Duplication of Record - Item exists in the system</comment>
+  </data>
+  <data name="EmailItemApprovalMessage_EPS" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your approval in UAM System. Details of this request is in the attached PDF document for your review.&lt;br&gt;&lt;br&gt;
+You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request. &lt;br&gt;&lt;br&gt;&lt;EPS&gt;&lt;br&gt;Please respond to this email before &lt;CutoffDate&gt;.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;UAM系统有一个待批的项目申请.&lt;br&gt; 申请资料在此电子邮件所附的PDF文件供您审查. &lt;br&gt;请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;以登入查看资料. &lt;br&gt;&lt;br&gt;您也可以按下面的链接批准或拒绝申请. &lt;br&gt;&lt;br&gt;&lt;EPS2&gt;&lt;br&gt;请在&lt;CutoffDate&gt;之前执行您的任务.&lt;br&gt;&lt;br&gt;申请说明&lt;br&gt;雇员 : &lt;UserID&gt;&lt;br&gt;雇员姓名 : &lt;UserName&gt;&lt;br&gt;申请号码 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;申请人姓名 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your approval in UAM System. Details of this request is in the attached PDF document for your review.&lt;br&gt;&lt;br&gt; You can login to view the details by &lt;a href='&lt;domain&gt;'&gt;clicking here&lt;/a&gt; or you may click on one of the links below to Approve or Reject the request. &lt;br&gt;&lt;EPS&gt;&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailItemApprovalSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt; 申请批准</value>
+    <comment>Approval  to Item Request for &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="EmailItemReviewMessage" xml:space="preserve">
+    <value>Dear &lt;Reviewer&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your review in UAM System.&lt;br&gt;&lt;br&gt;Request Information &lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Reviewer&gt;, &lt;br&gt;&lt;br&gt;UAM系统有一个待审查的项目申请 . &lt;br&gt;&lt;br&gt;申请说明 &lt;br&gt; 
+雇员 : &lt;UserID&gt;&lt;br&gt;雇员姓名 : &lt;UserName&gt;&lt;br&gt;申请号码 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;申请人姓名 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;登录.&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;
+管理人&lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Reviewer&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your review in UAM System.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailItemReviewSubject" xml:space="preserve">
+    <value>审核 &lt;UserID&gt; - &lt;UserName&gt; 的项目申请</value>
+    <comment>Review to Item Request for &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="EmailItemReviewRejectedMessage" xml:space="preserve">
+    <value>Dear  &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;This is to notify you the status of your item request. &lt;br&gt;&lt;ReviewedList&gt;
+&lt;RejectedList&gt;&lt;WholeRejectedMessage&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;  to amend or delete your rejected &lt;ItemRequestType&gt; Item Request for the request to proceed.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;&lt;br&gt; 
+Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;&lt;br&gt;
+Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail. &lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;-----------------------------------------------------------------------&lt;br&gt;
+敬爱的  &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;项目申请状态通知.&lt;br&gt;&lt;br&gt;&lt;ReviewedList2&gt;&lt;RejectedList2&gt;&lt;WholeRejectedMessage2&gt;&lt;br&gt;&lt;br&gt;
+请按此键&lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; 更改或删除被拒绝 &lt;ItemRequestType&gt;项目以继续执行您的申请.&lt;br&gt;&lt;br&gt;申请说明&lt;br&gt;&lt;br&gt;雇员 : &lt;UserID&gt;&lt;br&gt;雇员姓名 : &lt;UserName&gt;&lt;br&gt;申请号码 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Creator&gt;, &lt;br&gt;&lt;br&gt;This is to notify you the status of your item request.&lt;br&gt;&lt;ReviewedList&gt;&lt;RejectedList&gt;&lt;WholeRejectedMessage&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to amend or delete your rejected &lt;ItemRequestType&gt; Item Request for the request to proceed.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailItemReviewRejectedSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt; 的项目审核未被批准</value>
+    <comment>Item Review is Rejected for &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="EmailItemRequestItemProviderMessage" xml:space="preserve">
+    <value>Dear &lt;ItemProviderType&gt;, &lt;br&gt;&lt;br&gt;Below item request is already approved. &lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to view the item request.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Joined Date : &lt;JoinedDate&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;
+Item Type : &lt;ItemType&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;ItemProviderType2&gt;, &lt;br&gt;&lt;br&gt;以下申请项目已被批准.&lt;br&gt;请按此键&lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;查看.&lt;br&gt;&lt;br&gt;申请项目&lt;br&gt;雇员 : &lt;UserID&gt;&lt;br&gt;雇员姓名 : &lt;UserName&gt;&lt;br&gt;入职 日期 : &lt;JoinedDate&gt;&lt;br&gt;申请号码 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo2&gt;&lt;br&gt;此敬,&lt;br&gt;管理人 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;ItemProviderType&gt;, &lt;br&gt;&lt;br&gt;Below item request is already approved. Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to view the item request.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Joined Date: &lt;JoinedDate&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailItemRequestItemProviderSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt;  的申请项目已被批准</value>
+    <comment>Item Request is Approved for &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="EmailItemRequestDeleteItemProviderMessage" xml:space="preserve">
+    <value>Dear &lt;ItemProviderType&gt;, &lt;br&gt;&lt;br&gt;Below item request is deleted.&lt;br&gt;&lt;br&gt;Request Information &lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;
+Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator &lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;ItemProviderType&gt;, &lt;br&gt;&lt;br&gt;以下项目已被删除.&lt;br&gt;&lt;br&gt;申请说明 &lt;br&gt;雇员 : &lt;UserID&gt;&lt;br&gt;雇员姓名 : &lt;UserName&gt;&lt;br&gt;申请号码 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo2&gt;此敬,&lt;br&gt;管理人&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;ItemProviderType&gt;, &lt;br&gt;&lt;br&gt;Below item request is deleted &lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;&lt;br&gt;&lt;ApproverInfo&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailItemRequestDeleteItemProviderSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt; 的申请项目已被删除/Item Request is Deleted</value>
+    <comment>Item Request is Deleted for &lt;UserID&gt; - &lt;UserName&gt;</comment>
+  </data>
+  <data name="NoSystemRequestRequired" xml:space="preserve">
+    <value>此项目申请无需系统申请</value>
+    <comment>There's no System Request required for this Item Request</comment>
+  </data>
+  <data name="EmailEmployeeNewMessage" xml:space="preserve">
+    <value>Dear All, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; &lt;LastDate&gt; has just been &lt;TransactionType&gt;. &lt;br&gt;&lt;br&gt;Admin&lt;br&gt;Please fill in the extension and DID number for the employee through UAM.&lt;br&gt;&lt;br&gt;IT&lt;br&gt;Please fill in the AD Account and Email for the employee through UAM.&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up required.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的, &lt;br&gt;&lt;br&gt;雇员姓名 &lt;EmployeeID&gt; - &lt;EmployeeName&gt; &lt;LastDate&gt; 已在UAM完成 &lt;TransactionType2&gt;. &lt;br&gt;&lt;br&gt;Admin&lt;br&gt;请登入 UAM 输入雇员的分机号码和直播号码.&lt;br&gt;&lt;br&gt;IT&lt;br&gt;请登入UAM输入雇员的AD 户口和电邮.&lt;br&gt;&lt;br&gt;如您需要跟进, 请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; 登入.&lt;br&gt;&lt;EmployeeDetail2&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear All, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; &lt;LastDate&gt; has just been &lt;TransactionType&gt;. &lt;br&gt;&lt;br&gt;Admin&lt;br&gt;Please fill in the extension and DID number for the employee through UAM.&lt;br&gt;&lt;br&gt;IT&lt;br&gt;Please fill in the AD Account and Email for the employee through UAM.&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up required.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="DuplicationRecordMasterItem" xml:space="preserve">
+    <value>复制记录 - 系统中已有的项目代码</value>
+    <comment>Duplication of Record - Item Code exists in the system</comment>
+  </data>
+  <data name="EmailItemRequestFirstLevelApproverInfo" xml:space="preserve">
+    <value>&lt;B&gt;高层管理审批讯息 &lt;/B&gt;&lt;br&gt;管理层审批 : &lt;Approver1ID&gt;&lt;br&gt;管理层备注 : &lt;Approver1Remark&gt;&lt;br&gt;日期 : &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</value>
+    <comment>&lt;B&gt;Top Management Approval Information&lt;/B&gt;&lt;br&gt;Management Approval: &lt;Approver1ID&gt;&lt;br&gt;Management Remarks: &lt;Approver1Remark&gt;&lt;br&gt;Date (by Management): &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="TransferDateFormat" xml:space="preserve">
+    <value>请用dd/mmm/yyyy格式输入调动日期</value>
+    <comment>Please enter Transfer Date in dd/mmm/yyyy format</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;This is an acknowledgement of the  &lt;Transaction_Type&gt; of Handover Item for the following item(s):&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Handover By            : &lt;LastUpdated_By_Name&gt;&lt;BR&gt;Creation Date        : &lt;LastUpdated_Date&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;下列是&lt;Transaction_Type2&gt;交接项目的确认通知:&lt;BR&gt;&lt;BR&gt;&lt;B&gt;相关资料&lt;/B&gt;&lt;BR&gt;交接清单号码 : &lt;Handover_RefNo&gt;&lt;BR&gt;申请书号码  : &lt;Request_RefNo&gt;&lt;BR&gt; 交接人 : &lt;LastUpdated_By_Name&gt;&lt;BR&gt;日期 : &lt;LastUpdated_Date&gt;&lt;BR&gt;项目提供 : &lt;ItemProvider_desc2&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail2&gt;&lt;BR&gt;&lt;BR&gt;此敬,&lt;BR&gt;管理员&lt;BR&gt;&lt;BR&gt;此电邮为系统自动产生.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;This is an acknowledgement of the  &lt;Transaction_Type&gt; of Handover Item for the following item(s):&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Handover By            : &lt;LastUpdated_By_Name&gt;&lt;BR&gt;Creation Date        : &lt;LastUpdated_Date&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationSubject" xml:space="preserve">
+    <value>Acknowledgement of the &lt;Transaction_Type&gt; of Handover Item for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+    <comment>Acknowledgement of the &lt;Transaction_Type&gt; of Handover Item for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationToHRMessage" xml:space="preserve">
+    <value>Dear HR,&lt;BR&gt;&lt;BR&gt;There is an update of Handover Item Information to &lt;B&gt;Damaged&lt;/B&gt; or &lt;B&gt;Lost&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider : &lt;ItemProvider_desc2&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+亲爱的HR,&lt;BR&gt;&lt;BR&gt; &lt;B&gt;损坏&lt;/B&gt;\&lt;B&gt;遗失&lt;/B&gt;项目更新通知 .&lt;BR&gt;&lt;BR&gt;&lt;B&gt;详细说明 &lt;/B&gt;&lt;BR&gt; 交接清单号码 : &lt;Handover_RefNo&gt;&lt;BR&gt;申请号码 : &lt;Request_RefNo&gt;&lt;BR&gt; 项目提供者 : &lt;ItemProvider_desc2&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail2&gt;&lt;BR&gt;&lt;BR&gt;此敬,&lt;BR&gt;管理员 &lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear HR,&lt;BR&gt;&lt;BR&gt;There is an update of Handover Item Information to &lt;B&gt;Damaged&lt;/B&gt; or &lt;B&gt;Lost&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationPendingCollectionMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;Item(s) are  &lt;B&gt;Pending for your Collection&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt; 请到相关部门签收下列项目&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;详细资料&lt;/B&gt;&lt;BR&gt;交接清单号码 :  &lt;Handover_RefNo&gt;&lt;BR&gt;申请号码 : &lt;Request_RefNo&gt;&lt;BR&gt; 项目提供者 : &lt;ItemProvider_desc2&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail2&gt;&lt;BR&gt;&lt;BR&gt;此敬,&lt;BR&gt;管理员&lt;BR&gt;&lt;BR&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;Item(s) are  &lt;B&gt;Pending for your Collection&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationToHRSubject" xml:space="preserve">
+    <value>项目已经损坏或遗失 &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+    <comment>Item is Damaged or Lost, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationPendingCollectionSubject" xml:space="preserve">
+    <value>项目待收, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+    <comment>Item is Pending Collection, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</comment>
+  </data>
+  <data name="DuplicationRecordMasterItemCategory" xml:space="preserve">
+    <value>复制记录 - 系统中已有的项目类别</value>
+    <comment>Duplication of Record - Item Category exists in the system</comment>
+  </data>
+  <data name="ItemMobilePhoneBrandRequired" xml:space="preserve">
+    <value>请选择品牌</value>
+    <comment>Please select Brand information</comment>
+  </data>
+  <data name="ItemMobilePhoneCodeInvalid" xml:space="preserve">
+    <value>请输入以下字符范围a-z，A-Z，0-9. 不允许有间距</value>
+    <comment>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</comment>
+  </data>
+  <data name="ItemMobilePhoneCodeRequired" xml:space="preserve">
+    <value>请输入代码</value>
+    <comment>Please enter Code information</comment>
+  </data>
+  <data name="ItemMobilePhoneModelRequired" xml:space="preserve">
+    <value>请输入手机型号</value>
+    <comment>Please enter Model No information</comment>
+  </data>
+  <data name="ItemMobilePhoneProviderRequired" xml:space="preserve">
+    <value>请选择供应商信息</value>
+    <comment>Please select Provider information</comment>
+  </data>
+  <data name="ItemMobilePhoneStatusRequired" xml:space="preserve">
+    <value>请选择状态信息</value>
+    <comment>Please select Status information</comment>
+  </data>
+  <data name="ItemMobilePhoneCompanyRequired" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="ItemMobilePhoneIMEIRequired" xml:space="preserve">
+    <value>请输入IMEI＃</value>
+    <comment>Please enter IMEI# information</comment>
+  </data>
+  <data name="ItemMobilePlanAccountNoRequired" xml:space="preserve">
+    <value>请输入账户号码</value>
+    <comment>Please enter Account No information</comment>
+  </data>
+  <data name="ItemMobilePlanCodeInvalid" xml:space="preserve">
+    <value>请输入以下字符范围a-z，A-Z，0-9. 不允许有间距</value>
+    <comment>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</comment>
+  </data>
+  <data name="ItemMobilePlanCodeRequired" xml:space="preserve">
+    <value>请输入代码</value>
+    <comment>Please enter Code information</comment>
+  </data>
+  <data name="ItemMobilePlanCompanyRequired" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="ItemMobilePlanPhoneNoRequired" xml:space="preserve">
+    <value>请输入电话号码</value>
+    <comment>Please enter Phone No information</comment>
+  </data>
+  <data name="ItemMobilePlanProviderRequired" xml:space="preserve">
+    <value>请选择供应商信息</value>
+    <comment>Please select Provider information</comment>
+  </data>
+  <data name="ItemMobilePlanStatusRequired" xml:space="preserve">
+    <value>请选择状态信息</value>
+    <comment>Please select Status information</comment>
+  </data>
+  <data name="ItemMobilePlanDetailContractStatusRequired" xml:space="preserve">
+    <value>请选择合同信息</value>
+    <comment>Please select Contract information</comment>
+  </data>
+  <data name="ItemMobilePlanDetailInvalidDate" xml:space="preserve">
+    <value>日期无效</value>
+    <comment>Invalid date</comment>
+  </data>
+  <data name="ItemMobilePlanDetailInvalidPeriodEndDate" xml:space="preserve">
+    <value>结束日期必须大于开始日期</value>
+    <comment>End date must be greater than Start date</comment>
+  </data>
+  <data name="ItemMobilePlanDetailInvalidRecontractEligibilityDate" xml:space="preserve">
+    <value>重订合同日期必须大于开始日期</value>
+    <comment>Recontract date must be greater than Start date</comment>
+  </data>
+  <data name="ItemMobilePlanDetailPeriodStartDateRequired" xml:space="preserve">
+    <value>请输入起始信息</value>
+    <comment>Please enter Start information</comment>
+  </data>
+  <data name="ItemMobilePlanDetailPlanDescriptionRequired" xml:space="preserve">
+    <value>请输入服务信息</value>
+    <comment>Please enter Services information</comment>
+  </data>
+  <data name="ItemMobilePlanDetailStatusRequired" xml:space="preserve">
+    <value>请选择状态信息</value>
+    <comment>Please select Status information</comment>
+  </data>
+  <data name="ItemMobilePlanValueAddedCodeRequired" xml:space="preserve">
+    <value>请选择代码</value>
+    <comment>Please select Code information</comment>
+  </data>
+  <data name="ItemMobilePlanValueAddedInvalidDate" xml:space="preserve">
+    <value>日期无效</value>
+    <comment>Invalid date</comment>
+  </data>
+  <data name="ItemMobilePlanValueAddedInvalidPeriodEndDate" xml:space="preserve">
+    <value>结束日期必须大于开始日期</value>
+    <comment>End date must be greater than Start date</comment>
+  </data>
+  <data name="ItemMobilePlanValueAddedPeriodStartDateRequired" xml:space="preserve">
+    <value>请输入起始信息</value>
+    <comment>Please enter Start information</comment>
+  </data>
+  <data name="ItemMobilePhoneRemarkMaxChars" xml:space="preserve">
+    <value>请输入2000字符以内的文字</value>
+    <comment>Please enter text not more than 2000 characters.</comment>
+  </data>
+  <data name="ItemMobilePlanDetailPlanDescriptionMaxChars" xml:space="preserve">
+    <value>请输入2000字符以内的文字</value>
+    <comment>Please enter text not more than 2000 characters.</comment>
+  </data>
+  <data name="ItemMobilePlanDetailRemarkMaxChars" xml:space="preserve">
+    <value>请输入2000字符以内的文字</value>
+    <comment>Please enter text not more than 2000 characters.</comment>
+  </data>
+  <data name="ItemCarParkCarPlateNoRequired" xml:space="preserve">
+    <value>请输入车牌号码</value>
+    <comment>Please enter Car Plate# information</comment>
+  </data>
+  <data name="ItemCarParkCodeInvalid" xml:space="preserve">
+    <value>请输入以下字符范围a-z，A-Z，0-9. 不允许有间距</value>
+    <comment>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</comment>
+  </data>
+  <data name="ItemCarParkCodeRequired" xml:space="preserve">
+    <value>请输入代码</value>
+    <comment>Please enter Code information</comment>
+  </data>
+  <data name="ItemCarParkCompanyRequired" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="ItemCarParkDetailCarPlateNoRequired" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="ItemCarParkDetailInvalidDate" xml:space="preserve">
+    <value>请输入车牌号码</value>
+    <comment>Please enter Car Plate# information</comment>
+  </data>
+  <data name="ItemCarParkDetailInvalidPeriodEndDate" xml:space="preserve">
+    <value>无效日期</value>
+    <comment>Invalid date</comment>
+  </data>
+  <data name="ItemCarParkDetailIUCodeRequired" xml:space="preserve">
+    <value>结束日期必须大于开始日期</value>
+    <comment>End date must be greater than Start date</comment>
+  </data>
+  <data name="ItemCarParkDetailPeriodStartDateRequired" xml:space="preserve">
+    <value>请输入开始日期</value>
+    <comment>Please enter Start Date information</comment>
+  </data>
+  <data name="ItemCarParkDetailRemarkMaxChars" xml:space="preserve">
+    <value>请输入2000字符以内的文字</value>
+    <comment>Please enter text not more than 2000 characters.</comment>
+  </data>
+  <data name="ItemCarParkInvalidDate" xml:space="preserve">
+    <value>日期无效</value>
+    <comment>Invalid date</comment>
+  </data>
+  <data name="ItemCarParkInvalidPeriodEndDate" xml:space="preserve">
+    <value>结束日期必须大于开始日期</value>
+    <comment>End date must be greater than Start date</comment>
+  </data>
+  <data name="ItemCarParkIUCodeRequired" xml:space="preserve">
+    <value>请输入IU＃信息</value>
+    <comment>Please enter IU# information</comment>
+  </data>
+  <data name="ItemCarParkPeriodStartDateRequired" xml:space="preserve">
+    <value>请输入开始日期</value>
+    <comment>Please enter Start Date information</comment>
+  </data>
+  <data name="ItemCarParkRemarkMaxChars" xml:space="preserve">
+    <value>请输入2000字符以内的文字</value>
+    <comment>Please enter text not more than 2000 characters.</comment>
+  </data>
+  <data name="ItemCarParkStatusRequired" xml:space="preserve">
+    <value>请选择状态信息</value>
+    <comment>Please select Status information</comment>
+  </data>
+  <data name="DuplicationRecordItemCarPark" xml:space="preserve">
+    <value>复制记录， 代码或明细已存在</value>
+    <comment>Duplication of record, code or detail already exist.</comment>
+  </data>
+  <data name="DuplicationRecordItemMobilePhone" xml:space="preserve">
+    <value>复制记录，代码已存在</value>
+    <comment>Duplication of record, code already exist.</comment>
+  </data>
+  <data name="DuplicationRecordItemMobilePlan" xml:space="preserve">
+    <value>复制记录， 代码、明细或增值已存在</value>
+    <comment>Duplication of record, code or detail or value added already exist.</comment>
+  </data>
+  <data name="ItemMobilePlanInvalidPhoneNo" xml:space="preserve">
+    <value>请输入有效的数字</value>
+    <comment>Please enter a valid number</comment>
+  </data>
+  <data name="DuplicationRecordItemCorporateCard" xml:space="preserve">
+    <value>复制记录，代码已存在</value>
+    <comment>Duplication of record, code already exist.</comment>
+  </data>
+  <data name="ItemCorporateCardBankRequired" xml:space="preserve">
+    <value>请输入银行信息</value>
+    <comment>Please enter Bank information</comment>
+  </data>
+  <data name="ItemCorporateCardCardHolderNameRequired" xml:space="preserve">
+    <value>请输入持卡人姓名</value>
+    <comment>Please enter Card Holder Name information</comment>
+  </data>
+  <data name="ItemCorporateCardCardNoRequired" xml:space="preserve">
+    <value>请输入银行卡号信息</value>
+    <comment>Please enter Card No information</comment>
+  </data>
+  <data name="ItemCorporateCardCardTypeRequired" xml:space="preserve">
+    <value>请选择银行卡类型</value>
+    <comment>Please select Card Type information</comment>
+  </data>
+  <data name="ItemCorporateCardCodeInvalid" xml:space="preserve">
+    <value>请输入以下字符范围a-z，A-Z，0-9. 不允许有间距</value>
+    <comment>Please enter the following range of characters a-z, A-Z, 0-9 and spacing is not allowed</comment>
+  </data>
+  <data name="ItemCorporateCardCodeRequired" xml:space="preserve">
+    <value>请输入代码</value>
+    <comment>Please enter Code information</comment>
+  </data>
+  <data name="ItemCorporateCardCompanyRequired" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="ItemCorporateCardCreditLimitInvalid" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="ItemCorporateCardCreditLimitInvalidRange" xml:space="preserve">
+    <value>请输入信用卡信用额度币值</value>
+    <comment>Please enter currency value of Credit Limit information</comment>
+  </data>
+  <data name="ItemCorporateCardCreditLimitRequired" xml:space="preserve">
+    <value>请输入信用卡的信用额度</value>
+    <comment>Please enter Credit Limit information</comment>
+  </data>
+  <data name="ItemCorporateCardCurrencyRequired" xml:space="preserve">
+    <value>请输入货币信息</value>
+    <comment>Please enter Currency information</comment>
+  </data>
+  <data name="ItemCorporateCardDisplayedNameRequired" xml:space="preserve">
+    <value>请输入信用卡上显示的姓名</value>
+    <comment>Please enter Name Displayed in Card information</comment>
+  </data>
+  <data name="ItemCorporateCardExpiryDateRequired" xml:space="preserve">
+    <value>请输入信用卡有效期信息</value>
+    <comment>Please enter Expiry Date information</comment>
+  </data>
+  <data name="ItemCorporateCardRemarkMaxChars" xml:space="preserve">
+    <value>请输入2000字符以内的文字</value>
+    <comment>Please enter text not more than 2000 characters.</comment>
+  </data>
+  <data name="ItemCorporateCardStatusRequired" xml:space="preserve">
+    <value>请选择状态信息</value>
+    <comment>Please select Status information</comment>
+  </data>
+  <data name="ItemCorporateCardCardNoInvalid" xml:space="preserve">
+    <value>请输入有效银行卡号信息</value>
+    <comment>Please enter valid Card No information</comment>
+  </data>
+  <data name="ItemMobilePlanDetailDuplicateActive" xml:space="preserve">
+    <value>只允许一个激活计划. 请核实您的输入.</value>
+    <comment>Only one active plan is allowed. Please verify your entry.</comment>
+  </data>
+  <data name="CommentRequired" xml:space="preserve">
+    <value>请输入代码</value>
+    <comment>Please enter Code information</comment>
+  </data>
+  <data name="InvalidEndDate" xml:space="preserve">
+    <value>结束日期必须大于开始日期</value>
+    <comment>End date must be greater than start date</comment>
+  </data>
+  <data name="DefaultValueAddedRequired" xml:space="preserve">
+    <value>请选择默认值添加状态</value>
+    <comment>Please select Default Value Added status</comment>
+  </data>
+  <data name="DuplicationRecordItemBankToken" xml:space="preserve">
+    <value>复制记录， 网银已存在</value>
+    <comment>Duplication of record, bank token already exist</comment>
+  </data>
+  <data name="DuplicationRecordMasterBankTokenEntityDetail" xml:space="preserve">
+    <value>复制记录，网银实体明细已存在</value>
+    <comment>Duplication of record, Bank Token Entity Detail already exist</comment>
+  </data>
+  <data name="DuplicationRecordMasterBankTokenEntityGroup" xml:space="preserve">
+    <value>复制记录，网银实体组已存在</value>
+    <comment>Duplication of record, Bank Token Entity Group already exist</comment>
+  </data>
+  <data name="MasterBankTokenEntityDetailEntityRequired" xml:space="preserve">
+    <value>请选择公司信息</value>
+    <comment>Please select Company information</comment>
+  </data>
+  <data name="MasterBankTokenEntityGroupBankRequired" xml:space="preserve">
+    <value>请选择银行信息</value>
+    <comment>Please select Bank information</comment>
+  </data>
+  <data name="MasterBankTokenEntityGroupDescriptionRequired" xml:space="preserve">
+    <value>请输入公司集团信息</value>
+    <comment>Please enter Company Group information</comment>
+  </data>
+  <data name="MasterBankTokenEntityGroupStatusRequired" xml:space="preserve">
+    <value>请选择状态信息</value>
+    <comment>Please select Status information</comment>
+  </data>
+  <data name="MasterBankTokenEntityDetailEntityDuplicate" xml:space="preserve">
+    <value>请检查“公司”是否被多次选择</value>
+    <comment>Please check if Company is selected multiple times</comment>
+  </data>
+  <data name="ItemBankTokenBankRequired" xml:space="preserve">
+    <value>请选择银行信息</value>
+    <comment>Please select Bank information</comment>
+  </data>
+  <data name="ItemBankTokenEntityGroupRequired" xml:space="preserve">
+    <value>请选择公司集团信息</value>
+    <comment>Please select Company Group information</comment>
+  </data>
+  <data name="ItemBankTokenSerialNumberRequired" xml:space="preserve">
+    <value>请输入序列号信息</value>
+    <comment>Please enter Serial Number information</comment>
+  </data>
+  <data name="ItemBankTokenStatusRequired" xml:space="preserve">
+    <value>请选择状态信息</value>
+    <comment>Please select Status information</comment>
+  </data>
+  <data name="DuplicationRecordTelephoneNumber" xml:space="preserve">
+    <value>复制记录 - 分机号码已存在</value>
+    <comment>Duplication of Record - Ext No is exists in the system</comment>
+  </data>
+  <data name="AccessRightBankTokenRequired" xml:space="preserve">
+    <value>请选择网银访问权限</value>
+    <comment>Please select Bank Token Access Right</comment>
+  </data>
+  <data name="ExtNoInUsed" xml:space="preserve">
+    <value>该分机号码已使用，请选择其它分机号码</value>
+    <comment>Ext Number is in used. Please select another Ext Number</comment>
+  </data>
+  <data name="EmailRequestFulfillmentNotificationMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;This is an acknowledgement of the request fulfillment for the following item(s):&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Fulfilled By            : &lt;LastUpdated_By_Name&gt;&lt;BR&gt;Fulfilled Date        : &lt;LastUpdated_Date&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt; Item Description: &lt;Item_Description&gt;&lt;BR&gt; Remark: &lt;Remark&gt;&lt;BR&gt;&lt;BR&gt;&lt;RequestItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt; 敬请通知已收到下列申请项目 :&lt;BR&gt;&lt;BR&gt;&lt;B&gt; 详细资料 &lt;/B&gt;&lt;BR&gt; 申请书号码   : &lt;Request_RefNo&gt;&lt;BR&gt; 执行人            : &lt;LastUpdated_By_Name&gt;&lt;BR&gt; 执行日期       : &lt;LastUpdated_Date&gt;&lt;BR&gt; 项目提供者         : &lt;ItemProvider_desc&gt;&lt;BR&gt; 项目说明  : &lt;Item_Description&gt;&lt;BR&gt; 备注: &lt;Remark&gt;&lt;BR&gt;&lt;BR&gt;&lt;RequestItem_Detail2&gt;&lt;BR&gt;&lt;BR&gt;此敬,&lt;BR&gt; 管理员 &lt;BR&gt;&lt;BR&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;This is an acknowledgement of the request fulfillment for the following item(s):&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Fulfilled By            : &lt;LastUpdated_By_Name&gt;&lt;BR&gt;Fulfilled Date        : &lt;LastUpdated_Date&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt; Item Description: &lt;Item_Description&gt;&lt;BR&gt; Request Action: &lt;Request_Action&gt;&lt;BR&gt;Remark: &lt;Remark&gt;&lt;BR&gt;&lt;BR&gt;&lt;RequestItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailRequestFulfillmentNotificationSubject" xml:space="preserve">
+    <value>&lt;Employee_ID&gt; - &lt;Employee_Name&gt; 的申請完成通知</value>
+    <comment>Acknowledgement of the request fulfillment for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</comment>
+  </data>
+  <data name="PurchaseFormItemInvalid" xml:space="preserve">
+    <value>所有交接项目必须注明处理状态.</value>
+    <comment>All items in handover form must have Processing status.</comment>
+  </data>
+  <data name="BankNameRequired" xml:space="preserve">
+    <value>请输入银行名称</value>
+    <comment>Please enter Bank Name information</comment>
+  </data>
+  <data name="RoleRequired" xml:space="preserve">
+    <value>请输入任务信息</value>
+    <comment>Please enter Role information</comment>
+  </data>
+  <data name="EmailSupervisorNotificationMessage" xml:space="preserve">
+    <value>Dear &lt;Supervisor&gt;, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; has been activated.&lt;br&gt;Please submit item or system access request for the respective employee via UAM. &lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Supervisor&gt;, &lt;br&gt;&lt;br&gt;雇员&lt;EmployeeID&gt; - &lt;EmployeeName&gt; 已经可以在UAM系统开始启用.&lt;br&gt; 请登入UAM 为此雇员提交项目申请或者访问权限申请 . &lt;br&gt;  请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;登入 .&lt;br&gt;&lt;EmployeeDetail2&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Supervisor&gt;, &lt;br&gt;&lt;br&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; has been activated.&lt;br&gt;Please submit item or system access request for the respective employee via UAM. &lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;EmployeeDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailSupervisorNotificationSubject" xml:space="preserve">
+    <value>&lt;EmployeeID&gt; - &lt;EmployeeName&gt;的员工帐户已激活</value>
+    <comment>Employee has been activated &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</comment>
+  </data>
+  <data name="UpdateBankTokenStatus" xml:space="preserve">
+    <value>请更新状态（可用、丢失、损坏或已归还银行）</value>
+    <comment>Please update status to Available, Lost ,Damaged or Returned to Bank</comment>
+  </data>
+  <data name="DuplicationRecordRequestAction" xml:space="preserve">
+    <value>复制记录 - 申请动作已存在</value>
+    <comment>Duplication of Record - Request action already exists</comment>
+  </data>
+  <data name="EmailLoginInfoMessageApp" xml:space="preserve">
+    <value>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;Password : &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的  &lt;UserName&gt;, &lt;br&gt;&lt;br&gt; 您的户口和密码如下 .&lt;br&gt;&lt;br&gt; 用户  ID : &lt;UserID&gt;&lt;br&gt; 密码 : &lt;Password&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt; 管理员 &lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;UserName&gt;, &lt;br&gt;&lt;br&gt;Your User ID and Password are below.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;Password: &lt;Password&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailLoginInfoSubjectApp" xml:space="preserve">
+    <value>您的&lt;App&gt;登录资料/Your Login information to &lt;App&gt;</value>
+    <comment>Your Login information to &lt;App&gt;</comment>
+  </data>
+  <data name="RecordNotFound" xml:space="preserve">
+    <value>未找到记录</value>
+    <comment>Record is not found.</comment>
+  </data>
+  <data name="EmailITApprovedMessage" xml:space="preserve">
+    <value>Dear Limited Admin, &lt;br&gt;&lt;br&gt;Please follow up if installation and enabling of windows AD access are required for the approved request.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+亲爱的受限管理员 , &lt;br&gt;&lt;br&gt; 请跟进windows AD 访问权限安装及许可是否需要审批 .&lt;br&gt;&lt;br&gt;登入讯息&lt;br&gt;用户 ID : &lt;UserID&gt;&lt;br&gt; 用户姓名 : &lt;UserName&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear Limited Admin, &lt;br&gt;&lt;br&gt;Please follow up if installation and enabling of windows AD access are required for the approved request.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailITApprovedSubject" xml:space="preserve">
+    <value>&lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt; 申请已被批准</value>
+    <comment>Request is Approved for &lt;UserID&gt; - &lt;UserName&gt; to &lt;App&gt;</comment>
+  </data>
+  <data name="ResignationEmailOffWarning" xml:space="preserve">
+    <value>辞职通知已关闭. 此操作将不会发送通知给所有人.</value>
+    <comment>Resignation notification is turned off. This action will not send notifications to all.</comment>
+  </data>
+  <data name="ResignationEmailOnWarning" xml:space="preserve">
+    <value>这操作将发出辞职电邮通知.</value>
+    <comment>This action will send a resignation email notification.</comment>
+  </data>
+  <data name="GrantUAMApproverAccessConfirmation" xml:space="preserve">
+    <value>是否要继续给于UAM审批和申请访问权 ?</value>
+    <comment>Do you want to continue to grant UAM Approval and Requester access?</comment>
+  </data>
+  <data name="GrantUAMRequesterAccessConfirmation" xml:space="preserve">
+    <value>是否要继续给于UAM申请访问权 ?</value>
+    <comment>Do you want to continue to grant UAM Requester access?</comment>
+  </data>
+  <data name="RevokeUAMAccessConfirmation" xml:space="preserve">
+    <value>是否要继续撤销UAM访问？</value>
+    <comment>Do you want to continue to revoke UAM access?</comment>
+  </data>
+  <data name="EmailEmployeeAcknowledgementOfUpdateAccessMessage" xml:space="preserve">
+    <value>Dear &lt;Actor&gt;,&lt;br&gt;&lt;br&gt;Employee &lt;Employee_ID&gt; - &lt;Employee_Name&gt; access in &lt;System_Name&gt; has been &lt;Action&gt;.&lt;br&gt;&lt;br&gt;Role : &lt;Roles&gt;&lt;br&gt;Effective Date : &lt;Effective_Date&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Actor&gt;,&lt;br&gt;&lt;br&gt;雇员 &lt;Employee_ID&gt; - &lt;Employee_Name&gt;的 &lt;System_Name&gt; 访问已经被 &lt;Action2&gt;.&lt;br&gt;&lt;br&gt;任务 : &lt;Roles&gt;&lt;br&gt;生效日期 : &lt;Effective_Date&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;
+此敬,&lt;br&gt;管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Actor&gt;,&lt;br&gt;&lt;br&gt;Employee &lt;Employee_ID&gt; - &lt;Employee_Name&gt; access in &lt;System_Name&gt; has been &lt;Action&gt;.&lt;br&gt;&lt;br&gt;Role : &lt;Roles&gt;&lt;br&gt;Effective Date : &lt;Effective_Date&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailEmployeeAcknowledgementOfUpdateAccessSubject" xml:space="preserve">
+    <value>员工访问权限 确认&lt;Action&gt;  &lt;System_Name&gt; for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+    <comment>Acknowledgement of &lt;Action&gt; access in &lt;System_Name&gt; for &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</comment>
+  </data>
+  <data name="BankAccountNameRequired" xml:space="preserve">
+    <value>请输入银行帐户名称（此信息将用于创建RCS用户）</value>
+    <comment>Please enter Bank Account Name information (for RCS User creation)</comment>
+  </data>
+  <data name="EmailEmployeeResignationCancelSubject" xml:space="preserve">
+    <value>取消离职申请 &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</value>
+    <comment>Cancellation of Resignation &lt;EmployeeID&gt; - &lt;EmployeeName&gt;</comment>
+  </data>
+  <data name="EPSBody" xml:space="preserve">
+    <value>请于X月X日之前回复 &lt;CutoffDate&gt;.&lt;br&gt;
+Please respond to this email before &lt;CutoffDate&gt;.&lt;br&gt;</value>
+    <comment>Please respond to this email before &lt;CutoffDate&gt;</comment>
+  </data>
+  <data name="EPSFooter" xml:space="preserve">
+    <value>请在发送电邮之前确认您的答复.请留意您所提供的信息不可以有方括号.</value>
+    <comment>Please confirm your response before sending the email and take note that information filled-in should not contain the open/close square bracket. Upon sending this email your response will be processed by UAM and you will not require to login to the system.</comment>
+  </data>
+  <data name="EPSHeader" xml:space="preserve">
+    <value>UAM 申请回复&lt;br&gt;&lt;br&gt;请填写括号内的空白.&lt;br&gt;</value>
+    <comment>Respond to UAM Request&lt;br&gt;&lt;br&gt;
+Please fill in the blanks between the brackets. &lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="EPSGeneralError" xml:space="preserve">
+    <value>UAM is unable to process your approval in &lt;RequestType&gt; due to the following. &lt;br&gt;&lt;br&gt;
+
+&lt;Errors&gt;&lt;br&gt;&lt;br&gt;Please resubmit or contact support.&lt;br&gt;&lt;br&gt;&lt;RequestInfo&gt;&lt;br&gt;Best Regards,&lt;br&gt;
+Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail. &lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+UAM 无法执行您批准的 &lt;RequestType&gt; 申请. 下列是无法执行原因 :&lt;br&gt;&lt;br&gt;&lt;Errors2&gt;&lt;br&gt;&lt;br&gt;请重新呈报或联系负责人.&lt;br&gt;&lt;br&gt;
+&lt;RequestInfo2&gt;&lt;br&gt;此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt;此电邮为系统自动产生.&lt;br&gt;请不要直接回复.&lt;br&gt;</value>
+    <comment>UAM is unable to process your approval in &lt;RequestType&gt;  due to the following. &lt;br&gt;&lt;br&gt;
+&lt;Errors&gt;&lt;br&gt;&lt;br&gt;Please resubmit or contact support.&lt;br&gt;&lt;br&gt;&lt;RequestInfo&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationCancelMessage" xml:space="preserve">
+    <value>Dear Requester,&lt;BR&gt;&lt;BR&gt;Item(s) are  &lt;B&gt;Cancelled&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+亲爱的申请人,&lt;BR&gt;&lt;BR&gt;项目(s) 已被取消  &lt;B&gt;&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;详细资料&lt;/B&gt;&lt;BR&gt;交接项目清单号码 : &lt;Handover_RefNo&gt;&lt;BR&gt;申请参考号码 : &lt;Request_RefNo&gt;&lt;BR&gt;雇员姓名 : &lt;Employee_Name&gt;&lt;BR&gt;项目提供 : &lt;ItemProvider_desc2&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail2&gt;&lt;BR&gt;&lt;BR&gt;此敬,&lt;BR&gt;管理员&lt;BR&gt;&lt;BR&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear Requester,&lt;BR&gt;&lt;BR&gt;Item(s) are  &lt;B&gt;Cancelled&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Employee           : &lt;Employee_Name&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationCancelSubject" xml:space="preserve">
+    <value>项目取消/Item is Cancelled, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+    <comment>Item is Cancelled, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</comment>
+  </data>
+  <data name="InvalidApprovalStatus" xml:space="preserve">
+    <value>批准或拒批必须输入批准状态</value>
+    <comment>Approval status is mandatory and must be Approved or Rejected.</comment>
+  </data>
+  <data name="InvalidRequestStatus" xml:space="preserve">
+    <value>申请状态已被其他用户更新.</value>
+    <comment>Request status has been updated by another user.</comment>
+  </data>
+  <data name="RemarksRequired" xml:space="preserve">
+    <value>拒绝申请时必须输入备注.</value>
+    <comment>Remark is mandatory when a request is rejected.</comment>
+  </data>
+  <data name="InvalidUser" xml:space="preserve">
+    <value>您没有执行这项交易的权限.</value>
+    <comment>You do not have the necessary access right to perform the transaction.</comment>
+  </data>
+  <data name="LoginInfo" xml:space="preserve">
+    <value>以下是登录信息供您参考.&lt;br&gt;&lt;br&gt;
+员工 : &lt;UserID&gt;&lt;br&gt;员工姓名 : &lt;UserName&gt;&lt;br&gt;申请人 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;</value>
+    <comment>Below is the login information for your reference.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="RequestInfo" xml:space="preserve">
+    <value>以下是申请信息供您参考.&lt;br&gt;&lt;br&gt;
+员工 : &lt;UserID&gt;&lt;br&gt;员工姓名 : &lt;UserName&gt;&lt;br&gt;申请表 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;申请人 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;</value>
+    <comment>Below is the request information for your reference.&lt;br&gt;&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="ItemProviderRejectedMessage" xml:space="preserve">
+    <value>您申请的 &lt;ItemProviderType&gt; 项目已被 &lt;ActionBy&gt; 拒绝.</value>
+    <comment>&lt;br&gt;Your &lt;ItemProviderType&gt; item request has been rejected by &lt;ActionBy&gt;.</comment>
+  </data>
+  <data name="ItemProviderReviewedMessage" xml:space="preserve">
+    <value>您申请的 &lt;ItemProviderType&gt; 项目已被 &lt;ActionBy&gt; 审核</value>
+    <comment>&lt;br&gt;Your &lt;ItemProviderType&gt; item request has been reviewed by &lt;ActionBy&gt;.</comment>
+  </data>
+  <data name="WholeRejectedMessage" xml:space="preserve">
+    <value>&lt;br&gt;&lt;br&gt;因此您整个申请不被批准</value>
+    <comment>&lt;br&gt;&lt;br&gt;Thus your whole request is rejected.</comment>
+  </data>
+  <data name="EmailItemApprovalMessage" xml:space="preserve">
+    <value>Dear  &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your approval in UAM System&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID : &lt;UserID&gt;&lt;br&gt;Employee Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click&lt;a href='&lt;domain&gt;'&gt; here &lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator &lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的  &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;UAM系统有一个待审查的项目申请.&lt;br&gt;申请说明&lt;br&gt;员工 : &lt;UserID&gt;&lt;br&gt;员工姓名 : &lt;UserName&gt;&lt;br&gt;申请号码 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;申请人姓名 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;请按此键&lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;登入.&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;An item request is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;Request Information&lt;br&gt;Employee ID: &lt;UserID&gt;&lt;br&gt;Employee Name: &lt;UserName&gt;&lt;br&gt;Request Form: &lt;RequestRefNo&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailUserApprovalTwoMessage" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;First Level Approval Information&lt;br&gt;Approver : &lt;Approver1ID&gt;&lt;br&gt;Date :&lt;Approver1Date&gt;&lt;br&gt;Remark :&lt;Approver1Remark&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;您的UAM系统有一个待批的新建\更新用户访问权限申请. .&lt;br&gt;&lt;br&gt; 用户 ID: &lt;UserID&gt;&lt;br&gt; 用户姓名 : &lt;UserName&gt;&lt;br&gt; 申请人姓名 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;第一层批准人信息 &lt;br&gt; 批准人 : &lt;Approver1ID&gt;&lt;br&gt; 日期 :&lt;Approver1Date&gt;&lt;br&gt; 备注 :&lt;Approver1Remark&gt;&lt;br&gt;&lt;br&gt; 请按 &lt;a href='&lt;domain&gt;'&gt; 此键 &lt;/a&gt; 登录 .&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt; 管理人 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;First Level Approval Information&lt;br&gt;Approver: &lt;Approver1ID&gt;&lt;br&gt;Date:&lt;Approver1Date&gt;&lt;br&gt;Remark:&lt;Approver1Remark&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailUserApprovalMessage" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Approver&gt;, &lt;br&gt;&lt;br您的UAM系统有一个待批的新建\更新用户访问权限申请.&lt;br&gt;&lt;br&gt;登入资料&lt;br&gt;&lt;br&gt;用户 ID : &lt;UserID&gt;&lt;br&gt;用户姓名 : &lt;UserName&gt;&lt;br&gt;申请者姓名 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;请按 &lt;a href='&lt;domain&gt;'&gt;此键&lt;/a&gt; 登录&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送。&lt;br&gt;请不要直接回复。</value>
+    <comment>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;A request to create or update user's access rights in &lt;App&gt; is pending for your approval in UAM System.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;&lt;br&gt;User ID: &lt;UserID&gt;&lt;br&gt;User Name: &lt;UserName&gt;&lt;br&gt;Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailPasswordRequired" xml:space="preserve">
+    <value>请输入邮箱密码</value>
+    <comment>Please enter Email Password information</comment>
+  </data>
+  <data name="ForgotEmailPassword" xml:space="preserve">
+    <value>请注意，应用程序登录密码与您的Outlook邮箱的密码相同. 如果您忘记了您的Outlook邮箱密码，请联系邮箱管理员或IT人员重置.</value>
+    <comment>Please note that the application login password is similar as your Outlook Email password. If you have forgotten your Outlook Email password please contact the Email Administrator or IT Helpdesk to reset.</comment>
+  </data>
+  <data name="ConfirmFulfillment" xml:space="preserve">
+    <value>是否继续完成&lt;ItemDesc&gt; 项目申请 &lt;RequestRefNo&gt;?</value>
+    <comment>Do you want to proceed with fulfillment of item &lt;ItemDesc&gt; request &lt;RequestRefNo&gt;?</comment>
+  </data>
+  <data name="ContinueConfirmation" xml:space="preserve">
+    <value>该雇员已提出辞职. &lt;br&gt;是否要继续？</value>
+    <comment>This employee had tendered the resignation. &lt;br&gt; Do you want to continue?</comment>
+  </data>
+  <data name="DuplicationofRecord" xml:space="preserve">
+    <value>复制记录 - 已选项目</value>
+    <comment>Duplication of Record - Item is already selected</comment>
+  </data>
+  <data name="ExitClearanceConfirmation" xml:space="preserve">
+    <value>是否要设置为CLEAR？</value>
+    <comment>Do you want to set as CLEAR ?</comment>
+  </data>
+  <data name="FulfillmentDone" xml:space="preserve">
+    <value>申请完成.是否要打印？</value>
+    <comment>Request's fulfillment is done. Do you want to print?</comment>
+  </data>
+  <data name="NotSendEmailToITInfo" xml:space="preserve">
+    <value>供电邮通知不会被发送至IT，因为员工的邮箱尚未提供</value>
+    <comment>Email Notification to IT will not be sent because employee's e-mail still not provided.</comment>
+  </data>
+  <data name="PrintConfimation" xml:space="preserve">
+    <value>您确定要打印此用户的系统清单报告 ?</value>
+    <comment>Do you want to print Employee Access Rights Clearance report for this user?</comment>
+  </data>
+  <data name="RoleConfirmation" xml:space="preserve">
+    <value>请确认该用户的帐户类型：</value>
+    <comment>Please confirm the account type for the user:</comment>
+  </data>
+  <data name="ShowSystemRequest" xml:space="preserve">
+    <value>是否要继续设置访问权限？</value>
+    <comment>Do you want to continue to setup the access right?</comment>
+  </data>
+  <data name="UAMAccessConfirmation" xml:space="preserve">
+    <value>是否要继续授予UAM访问权？</value>
+    <comment>Do you want to continue give UAM access?</comment>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>批准</value>
+    <comment>Approved</comment>
+  </data>
+  <data name="DeleteTransferDept" xml:space="preserve">
+    <value>以下转换部门已经被删除.&lt;br&gt;</value>
+    <comment>The below Transfer of Department Information has been deleted.</comment>
+  </data>
+  <data name="ItemRequest" xml:space="preserve">
+    <value>项目要求/item request</value>
+    <comment>item request</comment>
+  </data>
+  <data name="NewTransferDept" xml:space="preserve">
+    <value>部门转换 : &lt;br&gt;</value>
+    <comment>There is a New Transfer of Department Information.</comment>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>未被批准</value>
+    <comment>Rejected</comment>
+  </data>
+  <data name="SystemRequest" xml:space="preserve">
+    <value>系统要求/system request</value>
+    <comment>system request</comment>
+  </data>
+  <data name="UpdateTransferDept" xml:space="preserve">
+    <value>更新部门转换 : &lt;br&gt;</value>
+    <comment>There is an Update Transfer of Department Information.</comment>
+  </data>
+  <data name="EmailEPSACKForItemRequest" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;This is an acknowledgement of your approval submitted via Email. &lt;br&gt;&lt;br&gt;Below item request has been &lt;ApprovalStatus&gt;&lt;br&gt;&lt;br&gt;Request Information &lt;br&gt;User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Request Form : &lt;RequestRefNo&gt;&lt;br&gt;Item Type : &lt;ItemType&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;
+Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;这是通过电子邮件的批准的确认电子邮件提交.&lt;br&gt;&lt;br&gt;下面项请求已&lt;ApprovalStatus2&gt;&lt;br&gt;&lt;br&gt;申请说明 &lt;br&gt;雇员 : &lt;UserID&gt;&lt;br&gt;雇员姓名 : &lt;UserName&gt;&lt;br&gt;申请号码 : &lt;RequestRefNo&gt;&lt;br&gt;项目类型 : &lt;ItemType2&gt;&lt;br&gt;申请人 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员 &lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;
+This is an acknowledgement email of your approval submitted via Email. Below item request has been &lt;ApprovalStatus&gt;.&lt;br&gt;&lt;br&gt;
+Request Information&lt;br&gt;
+Employee ID: &lt;UserID&gt;&lt;br&gt;
+Employee Name: &lt;UserName&gt;&lt;br&gt;
+Request Form: &lt;RequestRefNo&gt;&lt;br&gt;
+Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;
+Best Regards,&lt;br&gt;
+Administrator&lt;br&gt;&lt;br&gt;
+This is system generated e-mail.&lt;br&gt;
+Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailEPSACKForUserRequest" xml:space="preserve">
+    <value>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;This is an acknowledgement email of your approval submitted via Email. Below request to create or update user's access rights in &lt;App&gt; has been &lt;ApprovalStatus&gt;.&lt;br&gt;&lt;br&gt;Login Information&lt;br&gt;
+User ID : &lt;UserID&gt;&lt;br&gt;User Name : &lt;UserName&gt;&lt;br&gt;Requester Name : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+亲爱的 &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;这是确认您通过电子邮件&lt;ApprovalStatus2&gt;的创建或更新&lt;App&gt;的访问权已经完成.&lt;br&gt;&lt;br&gt;登入资料&lt;br&gt;员工 : &lt;UserID&gt;&lt;br&gt;员工姓名 : &lt;UserName&gt;&lt;br&gt;申请人 : &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Approver&gt;, &lt;br&gt;&lt;br&gt;
+This is an acknowledgement email of your approval submitted via Email. Below request to create or update user's access rights in &lt;App&gt; has been &lt;ApprovalStatus&gt;.&lt;br&gt;&lt;br&gt;
+Login Information&lt;br&gt;
+User ID: &lt;UserID&gt;&lt;br&gt;
+User Name: &lt;UserName&gt;&lt;br&gt;
+Requester Name: &lt;RequesterName&gt;&lt;br&gt;&lt;br&gt;
+Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;
+This is system generated e-mail.&lt;br&gt;
+Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="AutoCreateRequestRemarkLostDamage" xml:space="preserve">
+    <value>这项申请是从丢失/损坏报告自动创建。 原著申请参考编号为:</value>
+    <comment>This request is autocreated based on Lost/ Damage Report. Original Request Ref No :</comment>
+  </data>
+  <data name="LocationRequired" xml:space="preserve">
+    <value>请输入地点</value>
+    <comment>Please enter Location information</comment>
+  </data>
+  <data name="ContinueConfirmationMessage" xml:space="preserve">
+    <value>是否要继续?</value>
+  </data>
+  <data name="EmailLostItemReportAcknowledgeMessage" xml:space="preserve">
+    <value>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your &lt;ItemStatus&gt; item report has been &lt;Status&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Detail Information&lt;/b&gt;&lt;br&gt;Employee : &lt;EmployeeID&gt;-&lt;EmployeeName&gt;&lt;br&gt;Item : &lt;Item&gt;&lt;br&gt;Date : &lt;Date&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt; 您的&lt;ItemStatus2&gt;项目报告已经被&lt;Status2&gt;.
+&lt;br&gt;&lt;br&gt;&lt;b&gt;详细资料 &lt;/b&gt;&lt;br&gt;雇员 : &lt;EmployeeID&gt;-&lt;EmployeeName&gt;&lt;br&gt; 项目 : &lt;Item2&gt;&lt;br&gt;日期 : &lt;Date&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Requester&gt;, &lt;br&gt;&lt;br&gt;Your &lt;ItemStatus&gt; item report has been &lt;Status&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Detail&lt;/b&gt;&lt;br&gt;Employee : &lt;EmployeeID&gt;-&lt;EmployeeName&gt;&lt;br&gt;Item : &lt;Item&gt;Date : &lt;Date&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailLostItemReportAcknowledgeSubject" xml:space="preserve">
+    <value>&lt;Status&gt;的&lt;ItemStatus&gt;项目 &lt;EmployeeID&gt;-&lt;EmployeeName&gt;</value>
+    <comment>&lt;Status&gt; of &lt;ItemStatus&gt; Item &lt;EmployeeID&gt;-&lt;EmployeeName&gt;</comment>
+  </data>
+  <data name="EmailLostItemReportSubmitMessage" xml:space="preserve">
+    <value>Dear &lt;ItemProvider&gt;, &lt;br&gt;&lt;br&gt;There is a &lt;ItemStatus&gt; item report.&lt;br&gt;
+Please acknowledge this report via UAM.&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Employee : &lt;EmployeeID&gt;-&lt;EmployeeName&gt;&lt;br&gt;Item : &lt;Item&gt;&lt;br&gt;Date : &lt;Date&gt;&lt;br&gt;Remarks : &lt;Remarks&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+Dear &lt;ItemProvider&gt;, &lt;br&gt;&lt;br&gt;您有一个 &lt;ItemStatus2&gt;  项目的报告.&lt;br&gt;请通过UAM确认此报告.&lt;br&gt; &lt;br&gt;请请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt;  登入.&lt;br&gt;&lt;br&gt; 雇员 : &lt;EmployeeID&gt;-&lt;EmployeeName&gt;&lt;br&gt; 项目 : &lt;Item2&gt;&lt;br&gt;日期 : &lt;Date&gt;&lt;br&gt; 备注 : &lt;Remarks&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;ItemProvider&gt;, &lt;br&gt;&lt;br&gt;There is a &lt;ItemStatus&gt; item report.&lt;br&gt;Please acknowledge this report via UAM.&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt;Employee : &lt;EmployeeID&gt;-&lt;EmployeeName&gt;&lt;br&gt;Item : &lt;Item&gt;Date : &lt;Date&gt;&lt;br&gt;Remarks : &lt;Remarks&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailLostItemReportSubmitSubject" xml:space="preserve">
+    <value>&lt;ItemStatus&gt;项目报告 &lt;EmployeeID&gt;-&lt;EmployeeName&gt;</value>
+    <comment>&lt;ItemStatus&gt; Item Report &lt;EmployeeID&gt;-&lt;EmployeeName&gt;</comment>
+  </data>
+  <data name="SelectBankTokenDetail" xml:space="preserve">
+    <value>请选择银行网银盾资料</value>
+    <comment>Please select Bank Token detail</comment>
+  </data>
+  <data name="EmailEmployeeTransferDeptMessage" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;&lt;TransactionType&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; will be transferred from &lt;EmployeeOldDepartment&gt; to &lt;EmployeeNewDepartment&gt;.&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up required. &lt;br&gt;&lt;br&gt;&lt;u&gt;Detail Information&lt;/u&gt;&lt;br&gt;&lt;br&gt;&lt;EmployeeTransferDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的,&lt;br&gt;&lt;br&gt;&lt;TransactionType2&gt;雇员 &lt;EmployeeID&gt; - &lt;EmployeeName&gt; 将从  &lt;EmployeeOldDepartment&gt; 转换到 &lt;EmployeeNewDepartment&gt;.&lt;br&gt;&lt;br&gt;如您需要跟进, 请按此键 &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; 登入. &lt;br&gt;&lt;br&gt;&lt;u&gt; 详细资料 &lt;/u&gt;&lt;br&gt;&lt;br&gt;&lt;EmployeeTransferDetail2&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear All,&lt;br&gt;&lt;br&gt;&lt;TransactionType&gt;Employee &lt;EmployeeID&gt; - &lt;EmployeeName&gt; will be transferred from &lt;EmployeeOldDepartment&gt; to &lt;EmployeeNewDepartment&gt;.&lt;br&gt;&lt;br&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login if any follow up required. &lt;br&gt;&lt;br&gt;&lt;u&gt;Detail Information&lt;/u&gt;&lt;br&gt;&lt;br&gt;&lt;EmployeeTransferDetail&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;&lt;CurrentUserID&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="SelectTokenNoOrBankAccessCode" xml:space="preserve">
+    <value>请选择银行网银盾号码/银行访问编号</value>
+    <comment>Please select token no/ bank access code</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationProcessingMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;&lt;ItemProvider_desc&gt; is processing your item&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+亲爱的&lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;&lt;ItemProvider_desc2&gt; 正在处理您的项目.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;详细说明&lt;/B&gt;&lt;BR&gt;交接清单号码 : &lt;Handover_RefNo&gt;&lt;BR&gt;申请号码 : &lt;Request_RefNo&gt;&lt;BR&gt;项目提供者 : &lt;ItemProvider_desc2&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail2&gt;&lt;BR&gt;&lt;BR&gt;此敬,&lt;BR&gt;管理员&lt;BR&gt;&lt;BR&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Employee_Name&gt;,&lt;BR&gt;&lt;BR&gt;&lt;ItemProvider_desc&gt; is processing your item&lt;/B&gt;.&lt;BR&gt;&lt;BR&gt;&lt;B&gt;Detail Information&lt;/B&gt;&lt;BR&gt;Handover Form No : &lt;Handover_RefNo&gt;&lt;BR&gt;Request  Form No   : &lt;Request_RefNo&gt;&lt;BR&gt;Item Provider           : &lt;ItemProvider_desc&gt;&lt;BR&gt;&lt;BR&gt;&lt;HandoverItem_Detail&gt;&lt;BR&gt;&lt;BR&gt;Best Regards,&lt;BR&gt;Administrator&lt;BR&gt;&lt;BR&gt;This is system generated e-mail.&lt;BR&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailHandoverItemNotificationProcessingSubject" xml:space="preserve">
+    <value>&lt;ItemProvider_desc&gt; is processing your item, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</value>
+    <comment>&lt;ItemProvider_desc&gt; is processing your item, &lt;Employee_ID&gt; - &lt;Employee_Name&gt;</comment>
+  </data>
+  <data name="MessageEnterRemark" xml:space="preserve">
+    <value>请输入备注</value>
+    <comment>Please enter remark.</comment>
+  </data>
+  <data name="ContinueToHandoverReturn" xml:space="preserve">
+    <value>您是否要继续处理归还 ?</value>
+    <comment>Do you want to continue to return process?</comment>
+  </data>
+  <data name="ContinueToProcessing" xml:space="preserve">
+    <value>您是否要继续处理新项目?</value>
+    <comment>Do you want to continue to processing new item?</comment>
+  </data>
+  <data name="EmailItemRequestCorpSecApproverInfo" xml:space="preserve">
+    <value>&lt;B&gt;公司秘书审批资料&lt;/B&gt;&lt;br&gt;公司秘书审批: &lt;Approver1ID&gt;&lt;br&gt;公司秘书备注: &lt;Approver1Remark&gt;&lt;br&gt;日期: &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</value>
+    <comment>&lt;B&gt;Corporate Secretary Information&lt;/B&gt;&lt;br&gt;Corporate Secretary Approval: &lt;Approver1ID&gt;&lt;br&gt;Corporate Secretary Remarks: &lt;Approver1Remark&gt;&lt;br&gt;Date (by Corporate Secretary): &lt;Approver1Date&gt;&lt;br&gt;&lt;br&gt;</comment>
+  </data>
+  <data name="ContinueSystemRequestConfirmation" xml:space="preserve">
+    <value>您是否要继续此系统申请?</value>
+    <comment>Do you want to continue with System Request?</comment>
+  </data>
+  <data name="DeleteBankTokenRequestConfirmation" xml:space="preserve">
+    <value>您是否要删除此银行网银盾申请 ?</value>
+    <comment>Do you want to delete this bank token request?</comment>
+  </data>
+  <data name="NoItemIssued" xml:space="preserve">
+    <value>没有项目可发放给此雇员</value>
+    <comment>No item is issued to this employee yet.</comment>
+  </data>
+  <data name="SubmitConfirmation" xml:space="preserve">
+    <value>您是否要提交此申请 ?</value>
+    <comment>Do you want to submit this request?</comment>
+  </data>
+  <data name="EmailExitReminderSubject" xml:space="preserve">
+    <value>Reminder of the employee's last day (&lt;Employee_ID&gt; - &lt;Employee_Name&gt;)</value>
+    <comment>Reminder of the employee's last day (&lt;Employee_ID&gt; - &lt;Employee_Name&gt;)</comment>
+  </data>
+  <data name="EmailExitReminderToEmployeeMessage" xml:space="preserve">
+    <value>Dear &lt;Employee_Name&gt;,&lt;br&gt;&lt;br&gt;Your last day of service is &lt;PhysicalLast_Day&gt;. Please prepare necessary loan items to be returned to the following departments: Immediate Supervisor, IT Department, Corp Sec Department and HR &amp; Admin Department. &lt;br&gt;&lt;br&gt;List of Issued Item &lt;br&gt; &lt;HandoverItems&gt;&lt;CheckList&gt;&lt;br&gt;&lt;B&gt;*please print this email*&lt;/B&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的 &lt;Employee_Name&gt;,&lt;br&gt;&lt;br&gt;您的最后工作日期是 &lt;PhysicalLast_Day&gt;.&lt;br&gt;&lt;br&gt;请归还所有签收项目到下列部门: &lt;br&gt;直属上司, IT 部门, 公司秘书部门和HR&amp;Admin部门. &lt;br&gt;&lt;br&gt;已签发项目清单 &lt;br&gt; &lt;HandoverItems2&gt;&lt;CheckList2&gt;&lt;br&gt;&lt;B&gt;*请打印这封电子邮件*&lt;/B&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear &lt;Employee_Name&gt;,&lt;br&gt;&lt;br&gt;Your last day of service is &lt;PhysicalLast_Day&gt;. Please prepare necessary loan items to be returned to the following deparments: Immediate Supervisor, IT Department, Corp Sec Department and HR &amp; Admin Department. &lt;br&gt;&lt;br&gt;List Of Issued Item &lt;br&gt; &lt;HandoverItems&gt;&lt;CheckList&gt;&lt;br&gt;&lt;B&gt;*please print this email*&lt;/B&gt;&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;</comment>
+  </data>
+  <data name="EmailExitReminderToOthersMessage" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;Last day of service of &lt;Employee_Name&gt; will be on &lt;PhysicalLast_Day&gt;. Please perform UAM exit clearance and ensure all issued items to be returned.&lt;br&gt;&lt;br&gt;List of Issued Item &lt;br&gt;&lt;HandoverItems&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt; 
+Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;
+-----------------------------------------------------------------------&lt;br&gt;
+敬爱的,&lt;br&gt;&lt;br&gt;&lt;Employee_Name&gt; 的最后工作日期是 &lt;PhysicalLast_Day&gt;. &lt;br&gt;请在UAM执行离职交接并确保所有发放项目已经归还.&lt;br&gt;&lt;br&gt;已签发项目列表 &lt;br&gt;&lt;HandoverItems2&gt;请按此键&lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; 登入.&lt;br&gt;&lt;br&gt; 此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear All,&lt;br&gt;&lt;br&gt;Last day of service of &lt;Employee_Name&gt; will be on &lt;PhysicalLast_Day&gt;. Please perform UAM exit clearance and ensure all issued items to be returned.&lt;br&gt;&lt;br&gt;List Of Issued Item &lt;br&gt;&lt;HandoverItems&gt;Please click &lt;a href='&lt;domain&gt;'&gt;here&lt;/a&gt; to login.&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;</comment>
+  </data>
+  <data name="EmployeeIDRequiredSelect" xml:space="preserve">
+    <value>请选择雇员ID</value>
+    <comment>Please select Employee ID information</comment>
+  </data>
+  <data name="ItemTypeRequiredSelect" xml:space="preserve">
+    <value>请选择项目类型</value>
+    <comment>Please select Item Type information</comment>
+  </data>
+  <data name="CurrentDepartment" xml:space="preserve">
+    <value>现在的部门</value>
+    <comment>Current Department</comment>
+  </data>
+  <data name="NewDepartment" xml:space="preserve">
+    <value>新部门</value>
+  </data>
+  <data name="EmailItemRequestDeleteFailMessage" xml:space="preserve">
+    <value>Dear Limited Admin,&lt;br&gt;&lt;br&gt;Deleting the item request has failed when the employee was transfered to new department. Please see details below.&lt;br&gt;&lt;br&gt;&lt;b&gt;Request Information&lt;/b&gt;&lt;br&gt;Request Form: &lt;ref_no&gt;&lt;br&gt;Employee Name: &lt;emp_name&gt;&lt;br&gt;IT Status: &lt;it_status&gt;&lt;br&gt;Admin Status: &lt;admin_status&gt;&lt;br&gt;Corp.Sec. Status: &lt;corpsec_status&gt;&lt;br&gt;Form Status: &lt;form_status&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Employee Information&lt;/b&gt;&lt;br&gt;&lt;br&gt;Employee ID:&lt;emp_id&gt;&lt;br&gt;Employee Name:&lt;emp_name&gt; &lt;br&gt;Department:&lt;emp_dept_desc&gt;&lt;br&gt;Designation:&lt;emp_designation&gt;&lt;br&gt;&lt;br&gt;Transfer Department:&lt;transfer_dept&gt;&lt;br&gt;Transfer Designation:&lt;transfer_designation&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;-----------------------------------------------------------------------&lt;br&gt;
+敬爱的受限Admin,&lt;br&gt;&lt;br&gt;
+删除申请项目请失败,此雇员已经被转换到新的部门. 请看下面说明.&lt;br&gt;&lt;br&gt;申请说明 &lt;br&gt;&lt;br&gt;申请书: &lt;ref_no&gt;&lt;br&gt;员工姓名: &lt;emp_name&gt;&lt;br&gt;IT 状态: &lt;it_status&gt;&lt;br&gt;Admin 状
+态: &lt;admin_status&gt;&lt;br&gt;公司秘书状态: &lt;corpsec_status&gt;&lt;br&gt;交接项目状态: &lt;form_status&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;雇员资料&lt;/b&gt;&lt;br&gt;雇员工号:&lt;emp_id&gt;&lt;br&gt;雇员姓名:&lt;emp_name&gt;&lt;br&gt;部门:&lt;emp_dept_desc&gt;&lt;br&gt;职位:&lt;emp_designation&gt;&lt;br&gt;&lt;br&gt;转换部门:&lt;transfer_dept&gt;&lt;br&gt;转换职位:&lt;transfer_designation&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt; 此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear Limited Admin,&lt;br&gt;&lt;br&gt;Deleting the item request has failed when the employee was transfered to new department. Please see details below.&lt;br&gt;&lt;br&gt;&lt;b&gt;Request Information&lt;/b&gt;&lt;br&gt;&lt;br&gt;Request Form: &lt;ref_no&gt;&lt;br&gt;Employee Name: &lt;emp_name&gt;&lt;br&gt;IT Status: &lt;it_status&gt;&lt;br&gt;Admin Status: &lt;admin_status&gt;&lt;br&gt;Corp.Sec. Status: &lt;corpsec_status&gt;&lt;br&gt;Form Status: &lt;form_status&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Employee Information&lt;/b&gt;&lt;br&gt;&lt;br&gt;Employee ID:&lt;emp_id&gt;&lt;br&gt;Employee Name:&lt;emp_name&gt; &lt;br&gt;Department:&lt;emp_dept_desc&gt;&lt;br&gt;Designation:&lt;emp_designation&gt;&lt;br&gt;&lt;br&gt;Transfer Department:&lt;transfer_dept&gt;&lt;br&gt;Transfer Designation:&lt;transfer_designation&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailItemRequestDeleteFailSubject" xml:space="preserve">
+    <value>删除申请项目 &lt;ref_no&gt;失败</value>
+    <comment>Deleting the item request &lt;ref_no&gt; has failed</comment>
+  </data>
+  <data name="EmailSystemRequestUpdateFailMessage" xml:space="preserve">
+    <value>Dear Limited Admin,&lt;br&gt;&lt;br&gt;Updating the system access has failed when the employee was transfered to new department. Please see details below.&lt;br&gt;&lt;br&gt;&lt;b&gt;System Information&lt;/b&gt;&lt;br&gt;System Code: &lt;system_code&gt;&lt;br&gt;System Description: &lt;system_description&gt;&lt;br&gt;Organization Description: &lt;orgstruct_desc&gt;&lt;br&gt;Company Name:&lt;company_name&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Employee Information&lt;/b&gt;&lt;br&gt;Employee ID:&lt;emp_id&gt;&lt;br&gt;Employee Name:&lt;emp_name&gt;&lt;br&gt;Department:&lt;emp_dept_desc&gt;&lt;br&gt;Designation:&lt;emp_designation&gt;&lt;br&gt;&lt;br&gt;Transfer Department:&lt;transfer_dept&gt;&lt;br&gt;Transfer Designation:&lt;transfer_designation&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.&lt;br&gt;-----------------------------------------------------------------------&lt;br&gt;
+敬爱的受限Admin,&lt;br&gt;&lt;br&gt;删除申请项目请失败,此雇员已经被转换到新的部门. 
+请看下面说明.&lt;br&gt;&lt;br&gt;申请信息&lt;br&gt;&lt;br&gt;系统代码: &lt;system_code&gt;&lt;br&gt;系统描述: &lt;system_description&gt;&lt;br&gt;Organization Description: &lt;orgstruct_desc&gt;&lt;br&gt;公司名称:&lt;company_name&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;雇员资料&lt;/b&gt;&lt;br&gt;&lt;br&gt;雇员工号:&lt;emp_id&gt;&lt;br&gt;雇员姓名:&lt;emp_name&gt;&lt;br&gt; 部门:&lt;emp_dept_desc&gt;&lt;br&gt;职位:&lt;emp_designation&gt;&lt;br&gt;&lt;br&gt;转换部门:&lt;transfer_dept&gt;&lt;br&gt;转换职位:&lt;transfer_designation&gt;&lt;br&gt;&lt;br&gt;此敬,&lt;br&gt;管理员&lt;br&gt;&lt;br&gt;此电子邮件由系统所发送.&lt;br&gt;请不要直接回复.</value>
+    <comment>Dear Limited Admin,&lt;br&gt;&lt;br&gt;Updating the system access has failed when the employee was transfered to new department. Please see details below.&lt;br&gt;&lt;br&gt;&lt;b&gt;System Information&lt;/b&gt;&lt;br&gt;System Code: &lt;system_code&gt;&lt;br&gt;System Description: &lt;system_description&gt;&lt;br&gt;Organization Description: &lt;orgstruct_desc&gt;&lt;br&gt;Company Name:&lt;company_name&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Employee Information&lt;/b&gt;&lt;br&gt;Employee ID:&lt;emp_id&gt;&lt;br&gt;Employee Name:&lt;emp_name&gt;&lt;br&gt;Department:&lt;emp_dept_desc&gt;&lt;br&gt;Designation:&lt;emp_designation&gt;&lt;br&gt;&lt;br&gt;Transfer 
+Department:&lt;transfer_dept&gt;&lt;br&gt;Transfer Designation:&lt;transfer_designation&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt; This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmailSystemRequestUpdateFailSubject" xml:space="preserve">
+    <value>&lt;system_description&gt;访问更新失败</value>
+    <comment>Updating the access of &lt;system_description&gt; has failed</comment>
+  </data>
+  <data name="ItemRequestAutoApproved" xml:space="preserve">
+    <value>转换部门申请已被批准</value>
+    <comment>This item request is auto approved - Transfer of Department</comment>
+  </data>
+  <data name="JoinedDateRequired" xml:space="preserve">
+    <value>Please enter Joined Date</value>
+    <comment>Please enter Joined Date</comment>
+  </data>
+  <data name="ApproverCheck" xml:space="preserve">
+    <value>所选受托人不可以同时是申批人</value>
+    <comment>Selected Delegatee cannot be the same user as Approver</comment>
+  </data>
+  <data name="ApproverRequired" xml:space="preserve">
+    <value>请选择审批者</value>
+    <comment>Please select Approver</comment>
+  </data>
+  <data name="ContorlTypeRequired" xml:space="preserve">
+    <value>请选择项目控制类型</value>
+    <comment>Please select Control Type</comment>
+  </data>
+  <data name="DelegateeRequired" xml:space="preserve">
+    <value>请选择授权人</value>
+    <comment>Please select Delegatee</comment>
+  </data>
+  <data name="DelegationPeriodFromRequired" xml:space="preserve">
+    <value>请输入授权日期(从)</value>
+    <comment>Please enter Delegate Period From</comment>
+  </data>
+  <data name="DelegationPeriodToRequired" xml:space="preserve">
+    <value>请输入授权日期(至)</value>
+    <comment>Please enter Delegate Period To</comment>
+  </data>
+  <data name="DIDNoRequired" xml:space="preserve">
+    <value>请输入电话直拨号码</value>
+    <comment>Please enter DID No</comment>
+  </data>
+  <data name="ExtNoRequired" xml:space="preserve">
+    <value>请输入电话分机号码</value>
+    <comment>Please enter Ext No</comment>
+  </data>
+  <data name="HandlerRequired" xml:space="preserve">
+    <value>请选择处理者</value>
+    <comment>Please select Handler</comment>
+  </data>
+  <data name="IssuedDateRequired" xml:space="preserve">
+    <value>请输入签发日期</value>
+    <comment>Please enter Issued Date</comment>
+  </data>
+  <data name="ItemColumnRequired" xml:space="preserve">
+    <value>请选择项目竖列</value>
+    <comment>Please select Item Column</comment>
+  </data>
+  <data name="ItemFormRequired" xml:space="preserve">
+    <value>请选择项目形式</value>
+    <comment>Please select Item Form</comment>
+  </data>
+  <data name="ItemProviderRequired" xml:space="preserve">
+    <value>请选择项目供应</value>
+    <comment>Please select Item Provider</comment>
+  </data>
+  <data name="RequesterCheck" xml:space="preserve">
+    <value>所选受托人不可以同时是申请人</value>
+    <comment>Selected Delegatee cannot be the same user as Requester</comment>
+  </data>
+  <data name="RequesterRequired" xml:space="preserve">
+    <value>请选择申请人</value>
+    <comment>Please select Requester</comment>
+  </data>
+  <data name="RequestFilterRequired" xml:space="preserve">
+    <value>请筛选申请</value>
+    <comment>Please select Request Filter</comment>
+  </data>
+  <data name="StatusRequired" xml:space="preserve">
+    <value>请选择状态</value>
+    <comment>Please select Status</comment>
+  </data>
+  <data name="TotalQuantityRange" xml:space="preserve">
+    <value>请输入 1到999之间,没有小数点的总数量.</value>
+    <comment>Please enter Total Quantity between 1 and 999 and no decimal point is allowed</comment>
+  </data>
+  <data name="StopDelegationConfirmation" xml:space="preserve">
+    <value>是否要终止这个授权 ?</value>
+    <comment>Do you want to stop this delegation?</comment>
+  </data>
+  <data name="MessageReportLostApprove" xml:space="preserve">
+    <value>您是否要继续确认物件&lt;ItemDesc&gt;的&lt;ItemStatus&gt;状态?</value>
+    <comment>Do you want to proceed with Acknowledgement of &lt;ItemStatus&gt; item - &lt;ItemDesc&gt;?</comment>
+  </data>
+  <data name="MessageReportLostReject" xml:space="preserve">
+    <value>您确定要取消物件&lt;ItemDesc&gt;的&lt;ItemStatus&gt;状态?</value>
+    <comment>Do you want to proceed Cancellation of &lt;ItemStatus&gt; item - &lt;ItemDesc&gt;?</comment>
+  </data>
+  <data name="MessageSelectItemDate" xml:space="preserve">
+    <value>请选择日期</value>
+    <comment>Please select item date</comment>
+  </data>
+  <data name="MessageSelectItemStatus" xml:space="preserve">
+    <value>请选择项目状态</value>
+    <comment>Please select item status</comment>
+  </data>
+  <data name="DuplicationRecordEmailLog" xml:space="preserve">
+    <value>Duplication of Record - Email Log exists in the system (CN)</value>
+    <comment>Duplication of Record - Email Log exists in the system</comment>
+  </data>
+  <data name="EmailITUpdateADAccountSubject" xml:space="preserve">
+    <value>Lync account for &lt;EmpID&gt; - &lt;EmpName&gt; (CN)</value>
+    <comment>Lync account for &lt;EmpID&gt; - &lt;EmpName&gt;</comment>
+  </data>
+  <data name="EmailITUpdateADAccountMessage" xml:space="preserve">
+    <value>Dear IT, &lt;br&gt;&lt;br&gt;AD Account for &lt;EmpID&gt; - &lt;EmpName&gt; has been updated. Please follow up with Lync account setup if necessary.&lt;br&gt;&lt;br&gt;&lt;ADAccount&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address. &lt;br&gt;-----------------------------------------------------------------------&lt;br&gt;
+Dear IT, &lt;br&gt;&lt;br&gt;AD Account for &lt;EmpID&gt; - &lt;EmpName&gt; has been updated. Please follow up with Lync account setup if necessary.&lt;br&gt;&lt;br&gt;A&lt;ADAccount&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+  </data>
+  <data name="EmployeeImport_empty" xml:space="preserve">
+    <value>(empty)</value>
+    <comment>(empty)</comment>
+  </data>
+  <data name="EmployeeImport_IsUpdatedFromTo" xml:space="preserve">
+    <value>{0} is updated : from '{1}' to '{2}'</value>
+    <comment>{0} is updated : from '{1}' to '{2}'</comment>
+  </data>
+  <data name="EmployeeImport_notFoundInTheSystem" xml:space="preserve">
+    <value>{0} is not found in the system : {1}</value>
+    <comment>{0} is not found in the system : {1}</comment>
+  </data>
+  <data name="EmployeeImport_UAMInstanceFromTo" xml:space="preserve">
+    <value>UAM Instance from {0} to {1} : Need followup from HR</value>
+    <comment>UAM Instance from {0} to {1} : Need followup from HR</comment>
+  </data>
+  <data name="EmployeeImport_EmailNotificationMessage" xml:space="preserve">
+    <value>Dear HR,&lt;br&gt;&lt;br&gt;There is a new employee import data.&lt;br&gt;&lt;br&gt;Filename : &lt;FileName&gt;&lt;br&gt;Import Date : &lt;ImportDate&gt;&lt;br&gt;&lt;br&gt;&lt;Detail&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+    <comment>Dear HR,&lt;br&gt;&lt;br&gt;&lt;br&gt; There is a new employee import data.&lt;br&gt;&lt;br&gt;Filename : &lt;FileName&gt;&lt;br&gt;&lt;br&gt;Import Date : &lt;ImportDate&gt;&lt;br&gt;&lt;br&gt;&lt;Detail&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmployeeImport_EmailNotificationSubject" xml:space="preserve">
+    <value>Employee Import Notification (&lt;ImportDate&gt;, &lt;FileName&gt;)</value>
+    <comment>Employee Import Notification (&lt;ImportDate&gt;, &lt;FileName&gt;)</comment>
+  </data>
+  <data name="EmployeeImport_EmployeeChangesMessage" xml:space="preserve">
+    <value>There is an employee information change : &lt;br&gt;&lt;Fields&gt;.</value>
+    <comment>There is an employee information change : &lt;Fields&gt;.</comment>
+  </data>
+  <data name="EmployeeImport_EmployeeTransferChangesMessage" xml:space="preserve">
+    <value>There is a pending transfer department : &lt;br&gt;&lt;Fields&gt;.</value>
+    <comment>There is a pending transfer department : &lt;Fields&gt;.</comment>
+  </data>
+  <data name="EmployeeImport_FieldExceeds" xml:space="preserve">
+    <value>{0} exceeds {1} chars: {2}.</value>
+    <comment>{0} exceeds {1} chars: {2}.</comment>
+  </data>
+  <data name="EmployeeImport_FieldIsInvalid" xml:space="preserve">
+    <value>{0} is Invalid.</value>
+    <comment>{0} is Invalid.</comment>
+  </data>
+  <data name="EmployeeImport_FieldIsRequiredInExcel" xml:space="preserve">
+    <value>{0} is required in excel file.</value>
+    <comment>{0} is required in excel file.</comment>
+  </data>
+  <data name="EmployeeImport_EmployeeTransferNewMessage" xml:space="preserve">
+    <value>There is a new pending transfer department, need followup from HR.</value>
+    <comment>There is a new pending transfer department, need followup from HR.</comment>
+  </data>
+  <data name="EmployeeImport_TransferDepartmentIsCancelled" xml:space="preserve">
+    <value>There is a cancellation of transfer department</value>
+    <comment>There is a cancellation of transfer department</comment>
+  </data>
+  <data name="EmployeeImport_EmailCreationNewEmployeeMessage" xml:space="preserve">
+    <value>Dear All,&lt;br&gt;&lt;br&gt;This is to notify you, new employee(s) has been imported to UAM.&lt;br&gt;&lt;br&gt;HR&lt;br&gt;Please fill in Location for the employee through UAM.&lt;br&gt;&lt;br&gt;Admin&lt;br&gt;Please fill in the extension and DID number for the employee through UAM.&lt;br&gt;&lt;br&gt;IT&lt;br&gt;Please fill in the AD Account and Email for the employee through UAM.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;Detail&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</value>
+    <comment>Dear All,&lt;br&gt;&lt;br&gt;This is to notify you, new employee(s) has been imported to UAM.&lt;br&gt;&lt;br&gt;HR&lt;br&gt;Please fill in Location for the employee through UAM.&lt;br&gt;&lt;br&gt;Admin&lt;br&gt;Please fill in the extension and DID number for the employee through UAM.&lt;br&gt;&lt;br&gt;IT&lt;br&gt;Please fill in the AD Account and Email for the employee through UAM.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;Detail&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;Best Regards,&lt;br&gt;Administrator&lt;br&gt;&lt;br&gt;This is system generated e-mail.&lt;br&gt;Please do not reply to this e-mail address.</comment>
+  </data>
+  <data name="EmployeeImport_EmailCreationNewEmployeeSubject" xml:space="preserve">
+    <value>Creation Employee Notification (&lt;ImportDate&gt;, &lt;FileName&gt;)</value>
+    <comment>Creation Employee Notification (&lt;ImportDate&gt;, &lt;FileName&gt;)</comment>
+  </data>
+  <data name="EmployeeImport_LastDayIsUpdated" xml:space="preserve">
+    <value>There is an update to official last date, please update physical last date through UAM</value>
+    <comment>There is an update to official last date, please update physical last date through UAM</comment>
+  </data>
+  <data name="EmployeeImport_CancellationOfResignation" xml:space="preserve">
+    <value>There is a withdrawal of resignation. Exit clearance is cancelled </value>
+    <comment>There is a withdrawal of resignation. Exit clearance is cancelled</comment>
+  </data>
+  <data name="DuplicationRecordDepartment" xml:space="preserve">
+    <value>Duplication of Record -Department exists in the system</value>
+    <comment>Duplication of Record -Department exists in the system</comment>
+  </data>
+  <data name="EmployeeImport_ErrorNotification" xml:space="preserve">
+    <value>Employee Import Error Notification</value>
+    <comment>Employee Import Error Notification</comment>
+  </data>
+</root>
